@@ -1,0 +1,55 @@
+require "rails_helper"
+
+RSpec.describe "Provider recordings" do
+  let(:recordings) { Rails.root.join("spec/fixtures/files/providers") }
+
+  def key_findings(dir, key:)
+    Dir.glob(File.join(dir, "**", "*")).select { |path| File.file?(path) }.flat_map do |path|
+      text = File.binread(path)
+      reasons = []
+      reasons << "api_key=" if text.match?(/api_key=/i)
+      reasons << "X-Api-Key" if text.match?(/x-api-key/i)
+      reasons << "the configured key" if key.present? && text.include?(key.b)
+      reasons.map { |reason| "#{path}: #{reason}" }
+    end
+  end
+
+  def planted(text)
+    dir = Dir.mktmpdir
+    File.write(File.join(dir, "planted.json"), text)
+    yield dir
+  ensure
+    FileUtils.rm_rf(dir)
+  end
+
+  it "flags a planted api_key=" do
+    planted('{"next":"/v4/documents?api_key=abc"}') do |dir|
+      expect(key_findings(dir, key: nil)).to eq([ "#{dir}/planted.json: api_key=" ])
+    end
+  end
+
+  it "flags a planted X-Api-Key header" do
+    planted('{"headers":{"X-Api-Key":"abc"}}') do |dir|
+      expect(key_findings(dir, key: nil)).to eq([ "#{dir}/planted.json: X-Api-Key" ])
+    end
+  end
+
+  it "flags the configured key without printing it" do
+    planted('{"token":"s3cret-value"}') do |dir|
+      expect(key_findings(dir, key: "s3cret-value")).to eq([ "#{dir}/planted.json: the configured key" ])
+    end
+  end
+
+  it "holds no API key" do
+    expect(key_findings(recordings, key: ENV["REGULATIONS_GOV_API_KEY"])).to be_empty
+  end
+
+  it "gives every recording a sidecar naming its request" do
+    bodies = Dir.glob(recordings.join("**", "*.json")).reject { |path| path.end_with?(".meta.json") }
+
+    bodies.each do |body|
+      sidecar = JSON.parse(File.read(body.delete_suffix(".json") + ".meta.json"))
+      expect(sidecar).to include("source", "mode", "request_key", "http_status", "headers", "fetched_at")
+    end
+  end
+end

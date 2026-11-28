@@ -32,5 +32,18 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Install the PostgreSQL 18 client
+        run: |
+          sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-18
+          echo "/usr/lib/postgresql/18/bin" >> "$GITHUB_PATH"
+
+      - name: Check structure.sql against the migrations
+        run: |
+          mv db/structure.sql "$RUNNER_TEMP/structure.sql"
+          bin/rails db:create db:migrate
+          diff -u "$RUNNER_TEMP/structure.sql" db/structure.sql
+
       - name: Run bin/ci
         run: bin/ci

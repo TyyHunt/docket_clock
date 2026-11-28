@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+require_relative "../config/environment"
+
+api_key = ENV["REGULATIONS_GOV_API_KEY"].presence || abort("Set REGULATIONS_GOV_API_KEY to your api.data.gov key, then run bin/record again.")
+dir = Rails.root.join("spec/fixtures/files/providers", Time.now.utc.strftime("%Y-%m-%dT%H%MZ"))
+
+Sources::Recorder.new(
+  dir: dir,
+  agencies: Rails.application.config_for(:agencies).to_h.transform_keys(&:to_s),
+  transport: Sources::Transport::Live.new(api_key: api_key),
+  clock: -> { Time.now.utc }
+).call
+
+puts "Recorded #{Dir.glob(dir.join("**", "*.meta.json")).size} responses in #{dir.relative_path_from(Rails.root)}"

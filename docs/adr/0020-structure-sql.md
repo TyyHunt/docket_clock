@@ -16,4 +16,4 @@ db/schema.rb with triggers recreated by a rake task.
 
 ## Consequences
 
-structure.sql churns if pg_dump versions differ across machines, so the client major is pinned and checked.
+structure.sql churns if pg_dump versions differ across machines, so the client major is pinned and checked. Columns limited by an IN list are text, not varchar: PostgreSQL prints a varchar IN list differently once structure.sql has been loaded, so a machine set up by bin/setup would rewrite those lines in its next migration. CI moves structure.sql aside before migrating, because db:migrate on an empty database loads the schema file instead of running the migrations.

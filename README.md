@@ -32,3 +32,13 @@ This runs, in order: setup, RuboCop, bundler-audit, the importmap audit, Brakema
 
 - Fast specs: `bundle exec rspec --tag ~type:system`
 - Browser specs: `bundle exec rspec --tag type:system`. They need Chrome installed and skip with a message without it. The first run downloads Chrome for Testing 157, which [ADR 0018](docs/adr/0018-versions-and-gems.md) pins.
+
+## Record provider responses
+
+The specs never call the Federal Register or Regulations.gov. They read recordings in `spec/fixtures/files/providers`, which `bin/record` makes from live requests:
+
+```sh
+bin/record
+```
+
+It needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY` and sends it only in the `X-Api-Key` header. Each run writes one capture: both agencies' open comment periods from both websites, a full read of each Regulations.gov docket they belong to (catch-all dockets excepted), and the Federal Register documents those dockets cite that the first read missed. Every response is stored as returned, with a `.meta.json` sidecar naming its request, and a spec fails if any recording contains a key.

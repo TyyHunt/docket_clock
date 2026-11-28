@@ -1,0 +1,31 @@
+module Sources
+  class Fetch < ApplicationRecord
+    def self.record(source:, mode:, request_key:, fetched_at:, response:)
+      create!(
+        source: source,
+        mode: mode,
+        request_key: request_key,
+        fetched_at: fetched_at,
+        http_status: response.status,
+        rate_remaining: response.headers["x-ratelimit-remaining"],
+        **outcome(source, request_key, response)
+      )
+    end
+
+    def self.outcome(source, request_key, response)
+      return { status: "rate_limited" } if response.status == 429
+      return { status: "failed" } unless response.status == 200
+
+      sha256 = Digest::SHA256.hexdigest(response.body)
+      return { status: "unchanged" } if last_applied_sha256(source, request_key) == sha256
+
+      { status: "ok", body: response.body, body_sha256: sha256 }
+    end
+
+    def self.last_applied_sha256(source, request_key)
+      where(source: source, request_key: request_key).where.not(applied_at: nil).where.not(body_sha256: nil).order(fetched_at: :desc).pick(:body_sha256)
+    end
+
+    private_class_method :outcome, :last_applied_sha256
+  end
+end
