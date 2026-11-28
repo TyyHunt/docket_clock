@@ -62,6 +62,14 @@ RSpec.describe "Database constraints" do
       expect { fetch.update_columns(request_key: "/v4/dockets") }.to raise_error(ActiveRecord::StatementInvalid, /keeps its body/)
     end
 
+    { source: "federal_register", mode: "sweep", fetched_at: Time.utc(2026, 11, 29), body_sha256: "0" * 64 }.each do |column, value|
+      it "refuses an UPDATE of #{column} alone" do
+        fetch = insert
+
+        expect { fetch.update_columns(column => value) }.to raise_error(ActiveRecord::StatementInvalid, /keeps its body/)
+      end
+    end
+
     it "refuses a status change other than ok to malformed or regressed" do
       fetch = insert
 
@@ -78,6 +86,193 @@ RSpec.describe "Database constraints" do
       fetch.update_columns(applied_at: fetched_at)
 
       expect { fetch.update_columns(applied_at: fetched_at + 1.hour) }.to raise_error(ActiveRecord::StatementInvalid, /applied_at is set once/)
+    end
+  end
+
+  describe "claims" do
+    let(:fetch) { Sources::Fetch.create!(source: "regulations_gov", mode: "window", request_key: "/v4/documents", status: "ok", body: "{}", body_sha256: Digest::SHA256.hexdigest("{}"), fetched_at: Time.utc(2026, 11, 28, 23)) }
+
+    def insert(**attributes)
+      Dockets::Claim.create!({
+        source: "regulations_gov",
+        source_id: "CMS-2026-3533-0002",
+        agency: "CMS",
+        closes_at: Time.utc(2026, 12, 16, 4, 59, 59),
+        closes_precision: "day",
+        provider_modified_at: fetch.fetched_at,
+        fetched_at: fetch.fetched_at,
+        fetch_id: fetch.id
+      }.merge(attributes))
+    end
+
+    it "refuses an unknown source" do
+      expect { insert(source: "openfda") }.to raise_error(ActiveRecord::CheckViolation, /claims_source/)
+    end
+
+    it "refuses a second claim for the same source and id" do
+      insert
+
+      expect { insert }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses an unknown closing precision" do
+      expect { insert(closes_precision: "hour") }.to raise_error(ActiveRecord::CheckViolation, /claims_closes_precision/)
+    end
+
+    it "refuses a closing time without a precision" do
+      expect { insert(closes_precision: nil) }.to raise_error(ActiveRecord::CheckViolation, /claims_closes_at_with_precision/)
+    end
+
+    it "refuses a day-precision close that is not 11:59:59 p.m. Eastern" do
+      expect { insert(closes_at: Time.utc(2026, 12, 16, 0)) }.to raise_error(ActiveRecord::CheckViolation, /claims_day_closes_at_end_of_day/)
+    end
+
+    it "refuses an unknown closing note" do
+      expect { insert(closes_note: "guessed") }.to raise_error(ActiveRecord::CheckViolation, /claims_closes_note/)
+    end
+
+    it "refuses a fetch that does not exist" do
+      expect { insert(fetch_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+  end
+
+  describe "dockets, docket_claims, events and settings" do
+    let(:fetch) { Sources::Fetch.create!(source: "regulations_gov", mode: "window", request_key: "/v4/documents", status: "ok", body: "{}", body_sha256: Digest::SHA256.hexdigest("{}"), fetched_at: Time.utc(2026, 11, 28, 23)) }
+    let(:claim) { Dockets::Claim.create!(source: "regulations_gov", source_id: "CMS-2026-3533-0002", agency: "CMS", provider_modified_at: fetch.fetched_at, fetched_at: fetch.fetched_at, fetch_id: fetch.id) }
+
+    def docket(**attributes)
+      Dockets::Docket.create!({ key: "CMS-2026-3533", status: "hour_differs", rule: "D6" }.merge(attributes))
+    end
+
+    def link(**attributes)
+      Dockets::DocketClaim.create!({ docket_id: docket.id, claim_id: claim.id, link_method: "rg_docket" }.merge(attributes))
+    end
+
+    def event(**attributes)
+      Dockets::Event.create!({ docket_id: docket.id, kind: "docket.opened", payload: {}, occurred_at: Time.utc(2026, 11, 28, 23) }.merge(attributes))
+    end
+
+    it "refuses a second docket with the same key" do
+      docket
+
+      expect { docket }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses an unknown docket status" do
+      expect { docket(status: "pending") }.to raise_error(ActiveRecord::CheckViolation, /dockets_status/)
+    end
+
+    it "refuses a plan without a precision" do
+      expect { docket(plan_closes_at: Time.utc(2026, 12, 15, 22)) }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_with_precision/)
+    end
+
+    it "refuses an unknown plan precision" do
+      expect { docket(plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "hour") }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_precision/)
+    end
+
+    it "refuses a retired docket that names no successor" do
+      expect { docket(status: "retired") }.to raise_error(ActiveRecord::CheckViolation, /dockets_retired_into/)
+    end
+
+    it "refuses a successor on a docket that is not retired" do
+      successor = docket(key: "CMS-2026-3763")
+
+      expect { docket(retired_into_id: successor.id) }.to raise_error(ActiveRecord::CheckViolation, /dockets_retired_into/)
+    end
+
+    it "refuses a plan claim that does not exist" do
+      expect { docket(plan_claim_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+
+    it "refuses a successor docket that does not exist" do
+      expect { docket(status: "retired", retired_into_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+
+    it "refuses a second link between the same docket and claim" do
+      first = link
+
+      expect { Dockets::DocketClaim.create!(docket_id: first.docket_id, claim_id: claim.id, link_method: "fr_doc_num") }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses an unknown link method" do
+      expect { link(link_method: "title") }.to raise_error(ActiveRecord::CheckViolation, /docket_claims_link_method/)
+    end
+
+    it "refuses an unknown set-aside reason" do
+      expect { link(set_aside_reason: "looks_wrong") }.to raise_error(ActiveRecord::CheckViolation, /docket_claims_set_aside_reason/)
+    end
+
+    it "refuses a link to a docket that does not exist" do
+      expect { link(docket_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+
+    it "refuses a link to a claim that does not exist" do
+      expect { link(claim_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+
+    it "refuses deleting a claim that a docket links" do
+      link
+
+      expect { claim.delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
+    end
+
+    it "refuses deleting a claim that a docket plans against" do
+      docket(plan_claim_id: claim.id)
+
+      expect { claim.delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
+    end
+
+    it "refuses deleting a docket that a link names" do
+      written = link
+
+      expect { Dockets::Docket.find(written.docket_id).delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
+    end
+
+    it "refuses deleting a docket that an event names" do
+      written = event
+
+      expect { Dockets::Docket.find(written.docket_id).delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
+    end
+
+    it "refuses deleting a docket another docket was retired into" do
+      successor = docket(key: "CMS-2026-3763")
+      docket(status: "retired", retired_into_id: successor.id)
+
+      expect { successor.delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
+    end
+
+    it "refuses an unknown event kind" do
+      expect { event(kind: "docket.renamed") }.to raise_error(ActiveRecord::CheckViolation, /events_kind/)
+    end
+
+    it "refuses an event for a docket that does not exist" do
+      expect { event(docket_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+
+    it "refuses an UPDATE of an event" do
+      written = event
+
+      expect { written.update_columns(kind: "docket.retired") }.to raise_error(ActiveRecord::StatementInvalid, /events are append-only/)
+    end
+
+    it "refuses DELETE of an event" do
+      written = event
+
+      expect { written.delete }.to raise_error(ActiveRecord::StatementInvalid, /events are append-only/)
+    end
+
+    it "draws event ids from a sequence that caches one value" do
+      expect(ActiveRecord::Base.connection.select_value("SELECT cache_size FROM pg_sequences WHERE sequencename = 'events_id_seq'")).to eq(1)
+    end
+
+    it "refuses a second settings row" do
+      Dockets::Setting.create!
+
+      expect { Dockets::Setting.create! }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses a settings row with any id but 1" do
+      expect { Dockets::Setting.create!(id: 2) }.to raise_error(ActiveRecord::CheckViolation, /settings_one_row/)
     end
   end
 end

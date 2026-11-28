@@ -8,7 +8,7 @@ One FDA docket held a guidance, a notice, an extension and two extension request
 
 ## Decision
 
-A docket's key is the Regulations.gov docket id, or the catch-all docket plus frDocNum. docket_claims rows carry foreign keys, UNIQUE (docket_id, claim_id), a method CHECK (rg_docket, fr_doc_num) and a set-aside reason. Links use exact frDocNum only. A Federal Register claim with no Regulations.gov match waits unplaced. dockets.status is NOT NULL; plan_claim_id, retired_into_id and events.docket_id carry foreign keys with ON DELETE RESTRICT; CHECK ((plan_closes_at IS NULL) = (plan_precision IS NULL)).
+A docket's key is the Regulations.gov docket id, or the catch-all docket plus frDocNum. docket_claims rows carry foreign keys, UNIQUE (docket_id, claim_id), a link_method CHECK (rg_docket, fr_doc_num) and a set-aside reason. The column is link_method, not method, because an attribute named method would replace Ruby's Object#method on every link. Links use exact frDocNum only. A Federal Register claim with no Regulations.gov match waits unplaced. dockets.status is NOT NULL; plan_claim_id, retired_into_id and events.docket_id carry foreign keys with ON DELETE RESTRICT; CHECK ((plan_closes_at IS NULL) = (plan_precision IS NULL)).
 
 ## Alternatives rejected
 

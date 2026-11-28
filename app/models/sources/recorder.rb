@@ -2,6 +2,7 @@ module Sources
   class Recorder
     CATCH_ALL = /_FRDOC_\d{4}\z/
     MAX_PAGES = 20
+    FEDERAL_REGISTER_FIELDS = %w[document_number title type agencies publication_date comments_close_on dates html_url].freeze
 
     def initialize(dir:, agencies:, transport:, clock:)
       @dir = Pathname(dir)
@@ -15,10 +16,10 @@ module Sources
       published = @agencies.flat_map { |code, slug| federal_register_window(code, slug, today) }
       documents = @agencies.keys.flat_map { |code| regulations_gov_window(code, today) }
       documents += dockets(documents).flat_map { |docket| regulations_gov_sweep(docket) }
-      missing = documents.filter_map { |document| document.dig("attributes", "frDocNum") }.uniq - published
+      missing = documents.filter_map { |document| document.dig("attributes", "frDocNum") }.grep(/\A[A-Za-z0-9-]+\z/).uniq - published
 
       missing.each_slice(20).with_index(1) do |numbers, batch|
-        get("federal_register", "backfill", "backfill-#{batch}", "/api/v1/documents/#{numbers.join(",")}.json")
+        get("federal_register", "backfill", "backfill-#{batch}", query("/api/v1/documents/#{numbers.join(",")}.json", "fields[]" => FEDERAL_REGISTER_FIELDS))
       end
     end
 
@@ -26,7 +27,7 @@ module Sources
 
     def federal_register_window(code, slug, today)
       documents = pages("federal_register", "window", "window-#{code}", "results", 100) do |page|
-        query("/api/v1/documents.json", "conditions[agencies][]" => slug, "conditions[comment_date][gte]" => today, "per_page" => 100, "page" => page)
+        query("/api/v1/documents.json", "conditions[agencies][]" => slug, "conditions[comment_date][gte]" => today, "per_page" => 100, "page" => page, "fields[]" => FEDERAL_REGISTER_FIELDS)
       end
       documents.map { |document| document["document_number"] }
     end

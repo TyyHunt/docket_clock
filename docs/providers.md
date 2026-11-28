@@ -9,6 +9,7 @@ Each problem below must end up tied to a recorded fixture in `spec/fixtures/file
 - Window request, one per agency:
   `GET https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=<slug>&conditions[comment_date][gte]=<today, Eastern>&per_page=100`
   Agency slugs: `centers-for-medicare-medicaid-services`, `food-and-drug-administration`.
+  The app adds `&page=N` and names its fields with `fields[]` (document_number, title, type, agencies, publication_date, comments_close_on, dates, html_url), on this request and on backfill.
 - Backfill by number: `GET https://www.federalregister.gov/api/v1/documents/{n1,n2,...}.json`.
 - Paging: "you can only paginate through the first 2000 results".
 - Terms: "not an official legal edition of the Federal Register"; no NARA or OFR logos in the UI.

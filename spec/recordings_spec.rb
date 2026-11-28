@@ -2,6 +2,7 @@ require "rails_helper"
 
 RSpec.describe "Provider recordings" do
   let(:recordings) { Rails.root.join("spec/fixtures/files/providers") }
+  let(:bodies) { Dir.glob(recordings.join("**", "*.json")).reject { |path| path.end_with?(".meta.json") } }
 
   def key_findings(dir, key:)
     Dir.glob(File.join(dir, "**", "*")).select { |path| File.file?(path) }.flat_map do |path|
@@ -41,11 +42,13 @@ RSpec.describe "Provider recordings" do
   end
 
   it "holds no API key" do
+    skip "No recordings yet: run bin/record" if bodies.empty?
+
     expect(key_findings(recordings, key: ENV["REGULATIONS_GOV_API_KEY"])).to be_empty
   end
 
   it "gives every recording a sidecar naming its request" do
-    bodies = Dir.glob(recordings.join("**", "*.json")).reject { |path| path.end_with?(".meta.json") }
+    skip "No recordings yet: run bin/record" if bodies.empty?
 
     bodies.each do |body|
       sidecar = JSON.parse(File.read(body.delete_suffix(".json") + ".meta.json"))

@@ -4,6 +4,8 @@ RSpec.describe Sources::Recorder do
   let(:dir) { Pathname(Dir.mktmpdir) }
   let(:requests) { [] }
   let(:responses) { {} }
+  let(:fields) { "&fields[]=document_number&fields[]=title&fields[]=type&fields[]=agencies&fields[]=publication_date&fields[]=comments_close_on&fields[]=dates&fields[]=html_url" }
+  let(:federal_register_window) { "/api/v1/documents.json?conditions[agencies][]=centers-for-medicare-medicaid-services&conditions[comment_date][gte]=2026-11-28&per_page=100&page=1#{fields}" }
 
   let(:http) do
     lambda do |uri, _headers|
@@ -28,23 +30,23 @@ RSpec.describe Sources::Recorder do
     record(now: Time.utc(2026, 11, 29, 3))
 
     expect(requests).to eq([
-      "/api/v1/documents.json?conditions[agencies][]=centers-for-medicare-medicaid-services&conditions[comment_date][gte]=2026-11-28&per_page=100&page=1",
+      federal_register_window,
       "/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"
     ])
   end
 
   it "writes each body with a sidecar naming its request" do
-    responses["/api/v1/documents.json?conditions[agencies][]=centers-for-medicare-medicaid-services&conditions[comment_date][gte]=2026-11-28&per_page=100&page=1"] =
+    responses[federal_register_window] =
       [ 200, { "content-type" => "application/json" }, '{"results":[]}' ]
 
     record
 
     expect(dir.join("federal_register/window-CMS-1.json").read).to eq('{"results":[]}')
     sidecar = JSON.parse(dir.join("federal_register/window-CMS-1.meta.json").read)
+    expect(CGI.unescape(sidecar.delete("request_key"))).to eq(federal_register_window)
     expect(sidecar).to eq(
       "source" => "federal_register",
       "mode" => "window",
-      "request_key" => "/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Bcomment_date%5D%5Bgte%5D=2026-11-28&per_page=100&page=1",
       "http_status" => 200,
       "headers" => { "content-type" => "application/json" },
       "fetched_at" => "2026-11-28T23:00:00Z"
@@ -73,7 +75,7 @@ RSpec.describe Sources::Recorder do
 
   it "looks up Federal Register numbers the windows missed, 20 at a time" do
     numbers = Array.new(22) { |i| format("2026-%05d", 30000 + i) }
-    responses["/api/v1/documents.json?conditions[agencies][]=centers-for-medicare-medicaid-services&conditions[comment_date][gte]=2026-11-28&per_page=100&page=1"] =
+    responses[federal_register_window] =
       [ 200, {}, { results: [ { document_number: numbers.first } ] }.to_json ]
     responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] =
       rg_page(*numbers.map { |number| { docketId: "CMS_FRDOC_0001", frDocNum: number } }, { docketId: "CMS_FRDOC_0001", frDocNum: nil })
@@ -81,10 +83,19 @@ RSpec.describe Sources::Recorder do
     record
 
     expect(requests.grep(%r{\A/api/v1/documents/})).to eq([
-      "/api/v1/documents/#{numbers[1..20].join(",")}.json",
-      "/api/v1/documents/#{numbers[21]}.json"
+      "/api/v1/documents/#{numbers[1..20].join(",")}.json?#{fields.delete_prefix("&")}",
+      "/api/v1/documents/#{numbers[21]}.json?#{fields.delete_prefix("&")}"
     ])
     expect(dir.join("federal_register/backfill-2.meta.json")).to exist
+  end
+
+  it "looks up only numbers made of letters, digits and hyphens" do
+    responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] =
+      rg_page(*[ "2026-30001", "2026-30002 ", "2026/30003", "2026-30004,2026-30005" ].map { |number| { docketId: "CMS_FRDOC_0001", frDocNum: number } })
+
+    record
+
+    expect(requests.grep(%r{\A/api/v1/documents/})).to eq([ "/api/v1/documents/2026-30001.json?#{fields.delete_prefix("&")}" ])
   end
 
   it "keeps a failed response and stops paging" do

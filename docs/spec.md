@@ -20,7 +20,7 @@ Adding an agency is one line in `config/agencies.yml` plus two recordings.
 
 Full detail, sources and the problem list with fixture slots: `docs/providers.md`.
 
-- **Federal Register API v1.** No key. Window: `GET /api/v1/documents.json?conditions[agencies][]=<slug>&conditions[comment_date][gte]=<today Eastern>&per_page=100`. Backfill: `GET /api/v1/documents/{n1,n2}.json`. Hourly at minute 7. The hour of a deadline sits only in the `dates` prose.
+- **Federal Register API v1.** No key. Window: `GET /api/v1/documents.json?conditions[agencies][]=<slug>&conditions[comment_date][gte]=<today Eastern>&per_page=100`. Backfill: `GET /api/v1/documents/{n1,n2}.json`. Both name their fields with `fields[]` (document_number, title, type, agencies, publication_date, comments_close_on, dates, html_url), so a response holds what the parser reads whatever the defaults are (FR2). Hourly at minute 7. The hour of a deadline sits only in the `dates` prose.
 - **Regulations.gov API v4.** api.data.gov key in `X-Api-Key`, 1,000 requests an hour. Window: `GET /v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=<today Eastern>&page[size]=250&page[number]=N`. Sweep: `filter[docketId]=<id>`. Hourly at minute 37; sweep 03:17 Eastern. `commentEndDate` is UTC.
 - The two are records of one event kept by two agencies, cross-referenced by Federal Register document number. They are not independent measurements, and the README says so.
 
@@ -89,7 +89,7 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
 
 **docket_claims** (the stored link)
 - `docket_id`, `claim_id` NOT NULL, foreign keys ON DELETE RESTRICT; UNIQUE (`docket_id`, `claim_id`); index on `claim_id`.
-- `method` NOT NULL CHECK IN (`rg_docket`, `fr_doc_num`).
+- `link_method` NOT NULL CHECK IN (`rg_docket`, `fr_doc_num`) (ADR 0006 explains the name).
 - `set_aside_reason` CHECK IN (`gone`, `withdrawn`, `duplicate_posting`, `no_end_date`, `ends_before_start`).
 
 **events** (ADR 0009)

@@ -5,10 +5,10 @@ RSpec.describe Sources::Transport::Replay do
 
   after { FileUtils.rm_rf(dir) }
 
-  def write_recording(source:, request_key:, body:, status: 200, headers: {})
+  def write_recording(source:, request_key:, body:, status: 200, headers: {}, name: "window-CMS-1")
     dir.join(source).mkpath
-    dir.join(source, "window-CMS-1.json").write(body)
-    dir.join(source, "window-CMS-1.meta.json").write({ source: source, mode: "window", request_key: request_key, http_status: status, headers: headers, fetched_at: "2026-11-28T23:00:00Z" }.to_json)
+    dir.join(source, "#{name}.json").write(body)
+    dir.join(source, "#{name}.meta.json").write({ source: source, mode: "window", request_key: request_key, http_status: status, headers: headers, fetched_at: "2026-11-28T23:00:00Z" }.to_json)
   end
 
   it "returns the recorded response for a request key" do
@@ -30,6 +30,14 @@ RSpec.describe Sources::Transport::Replay do
 
     expect { described_class.new(dir).get("federal_register", "/v4/documents?filter%5BagencyId%5D=CMS") }
       .to raise_error(described_class::UnknownRequest)
+  end
+
+  it "refuses two recordings of the same request, naming both" do
+    write_recording(source: "regulations_gov", request_key: "/v4/documents?filter%5BagencyId%5D=CMS", body: '{"data":[]}')
+    write_recording(source: "regulations_gov", request_key: "/v4/documents?filter%5BagencyId%5D=CMS", body: "{", name: "window-CMS-1_injected")
+
+    expect { described_class.new(dir) }
+      .to raise_error(described_class::DuplicateRecording, %r{window-CMS-1_injected.meta.json repeats .*window-CMS-1.meta.json})
   end
 
   it "replays what the recorder wrote" do
