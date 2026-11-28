@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TyyHunt/docket_clock/docs/events/docket.v1.json",
+  "title": "Docket Clock event, version 1",
+  "description": "One event from GET /api/v1/events. Additive changes only within v1. The example below uses values read on 2026-11-27; the id and occurred_at are illustrative.",
+  "type": "object",
+  "required": ["id", "kind", "occurred_at", "docket", "previous"],
+  "additionalProperties": true,
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "description": "Cursor. Read with after=, never assume id = last + 1." },
+    "kind": { "enum": ["docket.opened", "docket.deadline_changed", "docket.status_changed", "docket.retired"] },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "docket": {
+      "type": "object",
+      "required": ["key", "agency", "status", "rule", "plan_closes_at", "plan_precision"],
+      "properties": {
+        "key": { "type": "string", "examples": ["CMS-2026-3533", "CMS_FRDOC_0001:2026-24024"] },
+        "agency": { "enum": ["CMS", "FDA"] },
+        "title": { "type": "string" },
+        "status": { "enum": ["agreed", "hour_differs", "conflict", "single_source", "no_date", "closed", "retired"] },
+        "rule": { "type": "string", "pattern": "^D[1-7]$" },
+        "plan_closes_at": { "type": ["string", "null"], "format": "date-time" },
+        "plan_precision": { "enum": ["instant", "day", null] },
+        "retired_into": { "type": ["string", "null"] }
+      }
+    },
+    "previous": {
+      "type": "object",
+      "required": ["status", "plan_closes_at"],
+      "properties": {
+        "status": { "type": ["string", "null"] },
+        "plan_closes_at": { "type": ["string", "null"], "format": "date-time" }
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": 212,
+      "kind": "docket.opened",
+      "occurred_at": "2026-11-27T20:37:00Z",
+      "docket": {
+        "key": "CMS-2026-3533",
+        "agency": "CMS",
+        "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
+        "status": "hour_differs",
+        "rule": "D6",
+        "plan_closes_at": "2026-12-15T22:00:00Z",
+        "plan_precision": "instant",
+        "retired_into": null
+      },
+      "previous": { "status": null, "plan_closes_at": null }
+    }
+  ]
+}

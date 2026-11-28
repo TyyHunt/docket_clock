@@ -1,0 +1,19 @@
+# ADR 0017: Test-first slices on recorded real responses
+
+Status: Accepted 2026-11-28.
+
+## Context
+
+Reviewers judge a repository built with an AI assistant by whether its author drove the tests. The history must show red before green, and the suite must be one its author trusts and can explain line by line.
+
+## Decision
+
+Every slice's first commit is its failing spec. config/ci.rb gains step 'Tests: RSpec', 'bundle exec rspec' (rails new -T removes the generated test step) next to the generated security steps. Recordings live in spec/fixtures/files/providers with .meta.json sidecars (file_fixture); synthetic cases end in _injected. The replay transport raises on a request with no recording, naming it; the live transport raises in test. A spec scans every recording and sidecar for api_key=, X-Api-Key and the configured key value. Rails fixtures cover users and api_tokens only; other specs build ClaimData values with plain helpers. The golden file is spec/golden/dockets.yml, at most 10 dockets, regenerated only with UPDATE_GOLDEN=1. constraints_spec runs one example per violation. System specs use driven_by :selenium, using: :headless_chrome, are tagged :system and skip with a printed reason when Chrome is missing; bin/ci runs the fast suite first (budget under 60 seconds, no example over 2 seconds), then :system, then :concurrency.
+
+## Alternatives rejected
+
+VCR cassettes; webmock stubs; factory_bot factories; Rails fixtures :all with the golden file under spec/fixtures.
+
+## Consequences
+
+Recordings are reviewed like code and carry real provider mess. A reviewer's fresh clone stays green without Chrome; CI runs everything.

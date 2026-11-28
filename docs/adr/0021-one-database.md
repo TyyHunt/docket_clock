@@ -1,0 +1,19 @@
+# ADR 0021: Solid Queue lives in the primary database
+
+Status: Accepted 2026-11-28.
+
+## Context
+
+Rails 8 generates separate cache, queue and cable databases for production. The design needs PostgreSQL as the only shared state, a sweep enqueued after the apply commit, and a demo reset that covers everything.
+
+## Decision
+
+Solid Queue and Solid Cache tables live in the primary database in every environment, using the single-database setup the Solid Queue README describes (confirm the steps on day 1). config.active_job.queue_adapter is :solid_queue in development and production and :test in test. Solid Cable is not used.
+
+## Alternatives rejected
+
+The generated multi-database production layout.
+
+## Consequences
+
+One structure.sql, one reset, one connection pool. Queue tables share the primary's load, which is trivial at this volume.
