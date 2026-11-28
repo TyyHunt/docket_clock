@@ -8,7 +8,7 @@ Rule 2: every gem earns its place. Ruby 4.0 is new and none of the test gems dec
 
 ## Decision
 
-Ruby 4.0.10 with a 15-minute day-1 time box, then Ruby 3.4.13 (both released 2026-11-18 with security fixes) if any gem needs a workaround; .ruby-version committed. Rails 8.1.4.1. PostgreSQL 18.7 in CI on ubuntu-24.04 (Chrome preinstalled on that runner image); bin/setup requires 17 or newer and prints one line if not. Rails defaults kept: Solid Queue, Solid Cache, Propshaft, importmap, turbo-rails, stimulus-rails, tailwindcss-rails, Brakeman, bundler-audit, rubocop-rails-omakase, config/ci.rb. Added: rspec-rails (the stated test framework), capybara and selenium-webdriver if -T leaves them out (keyboard and focus specs need a real browser). S1 includes one system smoke spec run green in Actions, on WSL2 and on macOS.
+Ruby 4.0.10 with a 15-minute day-1 time box, then Ruby 3.4.13 (both released 2026-11-18 with security fixes) if any gem needs a workaround; .ruby-version committed. Rails 8.1.4.1. PostgreSQL 18.7 in CI on ubuntu-24.04 (Chrome preinstalled on that runner image); bin/setup requires 17 or newer and prints one line if not. Rails defaults kept: Solid Queue, Solid Cache, Propshaft, importmap, turbo-rails, stimulus-rails, tailwindcss-rails, Brakeman, bundler-audit, rubocop-rails-omakase, config/ci.rb. Removed: the Dependabot configuration rails new writes; bundler-audit in bin/ci fails the build on a gem with a known vulnerability, and every version change is made by hand with its reason in this record. Added: rspec-rails (the stated test framework), capybara and selenium-webdriver if -T leaves them out (keyboard and focus specs need a real browser). S1 includes one system smoke spec run green in Actions, on WSL2 and on macOS.
 
 ## Alternatives rejected
 
@@ -16,4 +16,4 @@ faraday, faraday-retry, webmock, factory_bot_rails, json_schemer, packwerk; Post
 
 ## Consequences
 
-A structure.sql from pg_dump 18 may carry settings older servers reject (recalled, unverified), which is why 17 is the floor. Selenium Manager needs network on first use to fetch a driver.
+A structure.sql from pg_dump 18 may carry settings older servers reject (recalled, unverified), which is why 17 is the floor. Selenium Manager needs network on first use to fetch a driver and Chrome for Testing 157. System specs pin that browser in the driver registered in spec/support/chrome.rb, because Rails' driven_by :selenium picks the installed Chrome before its options block runs. The same driver passes --no-sandbox: Ubuntu 24.04, the CI runner's system, blocks the user namespaces a downloaded Chrome for Testing needs for its sandbox, and the browser only ever loads the app under test. The pin stays until a Capybara release fixes https://github.com/teamcapybara/capybara/issues/2865: Capybara 3.40.0 resets each session with Storage.clearDataForOrigin on origin "*", which Chrome 158 rejects.
