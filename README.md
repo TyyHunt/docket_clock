@@ -28,10 +28,11 @@ This installs the gems, prepares the database, builds the CSS and starts the app
 bin/ci
 ```
 
-This runs, in order: setup, RuboCop, bundler-audit, the importmap audit, Brakeman, the fast specs and the browser specs. GitHub Actions runs the same command on every pull request.
+This runs, in order: setup, RuboCop, bundler-audit, the importmap audit, Brakeman, the fast specs, the browser specs and the concurrency specs. GitHub Actions runs the same command on every pull request.
 
-- Fast specs: `bundle exec rspec --tag ~type:system`
+- Fast specs: `bundle exec rspec --tag '~type:system' --tag '~concurrency'`
 - Browser specs: `bundle exec rspec --tag type:system`. They need Chrome installed and skip with a message without it. The first run downloads Chrome for Testing 157, which [ADR 0018](docs/adr/0018-versions-and-gems.md) pins.
+- Concurrency specs: `bundle exec rspec --tag concurrency`. They prove on two database connections at once that docket events commit in id order, so a reader resuming after an id never misses one. They commit real rows and empty the tables afterwards.
 
 ## Record provider responses
 

@@ -39,6 +39,19 @@ module Dockets
     end
 
     def call
+      Claim.transaction do
+        Claim.with_connection do |connection|
+          connection.execute("SET LOCAL lock_timeout = '30s'")
+          connection.execute("SELECT pg_advisory_xact_lock(#{APPLY_LOCK_KEY})")
+        end
+        @now = Clock.now
+        write
+      end
+    end
+
+    private
+
+    def write
       rows = newest_per_claim(@claim_data.map { |data| row(data) })
       stored = stored_pairs(rows)
       matches = rows.select { |row| stored.key?(key(row)) }
@@ -49,6 +62,7 @@ module Dockets
       end
 
       applied = upsert(rows)
+      place(Claim.where(id: applied.values).where.not(rg_docket_id: nil).order(:source_id))
       skipped = rows.reject { |row| applied.key?(key(row)) }
       Result.new(
         applied: applied.values,
@@ -57,7 +71,66 @@ module Dockets
       )
     end
 
-    private
+    def place(claims)
+      claims.group_by(&:rg_docket_id).each do |docket_key, placed|
+        docket = Docket.find_by(key: docket_key)
+        previous = { status: docket&.status, plan_closes_at: docket&.plan_closes_at }
+        docket ||= Docket.create!(key: docket_key, agency: placed.first.agency, title: placed.first.title, status: "no_date", rule: "D1")
+        placed.each { |claim| docket.docket_claims.find_or_create_by!(claim: claim) { |link| link.link_method = "rg_docket" } }
+        evaluate(docket, previous)
+      end
+    end
+
+    def evaluate(docket, previous)
+      links = docket.docket_claims.includes(:claim)
+      result = DeadlinePolicy.call(links.map { |link| policy_link(link.claim) }, now: @now)
+      links.each { |link| link.update!(set_aside_reason: result.set_asides[link.claim_id]) }
+      docket.update!(
+        status: result.status,
+        rule: result.rule,
+        plan_claim_id: result.plan_claim_id,
+        plan_closes_at: result.plan_closes_at,
+        plan_precision: result.plan_precision,
+        evaluated_at: @now
+      )
+      kind = event_kind(docket, previous)
+      record(docket, kind, previous) if kind
+    end
+
+    def policy_link(claim)
+      DeadlinePolicy::Link.new(
+        claim_id: claim.id,
+        source: claim.source,
+        starts_at: claim.starts_at,
+        closes_at: claim.closes_at,
+        precision: claim.closes_precision,
+        withdrawn: claim.withdrawn,
+        gone: false,
+        duplicate_posting: false
+      )
+    end
+
+    def event_kind(docket, previous)
+      return "docket.opened" if previous[:status].nil?
+      return "docket.deadline_changed" if docket.plan_closes_at != previous[:plan_closes_at]
+
+      "docket.status_changed" if docket.status != previous[:status]
+    end
+
+    def record(docket, kind, previous)
+      Event.create!(docket_id: docket.id, kind: kind, occurred_at: @now, payload: {
+        docket: {
+          key: docket.key,
+          agency: docket.agency,
+          title: docket.title,
+          status: docket.status,
+          rule: docket.rule,
+          plan_closes_at: docket.plan_closes_at&.utc&.iso8601,
+          plan_precision: docket.plan_precision
+        },
+        previous: { status: previous[:status], plan_closes_at: previous[:plan_closes_at]&.utc&.iso8601 }
+      })
+    end
 
     def row(data)
       fetched_at = @fetch.fetched_at.utc.floor(6)

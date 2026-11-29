@@ -9,8 +9,9 @@ CI.run do
   step "Security: Importmap vulnerability audit", "bin/importmap audit"
   step "Security: Brakeman code analysis", "bin/brakeman --quiet --no-pager --exit-on-warn --exit-on-error"
 
-  step "Tests: RSpec", "bundle exec rspec --tag ~type:system"
+  step "Tests: RSpec", "bundle exec rspec --tag ~type:system --tag ~concurrency"
   step "Tests: System", "bundle exec rspec --tag type:system"
+  step "Tests: Concurrency", "bundle exec rspec --tag concurrency"
 
   # Optional: set a green GitHub commit status to unblock PR merge.
   # Requires the `gh` CLI and `gh extension install basecamp/gh-signoff`.

@@ -16,6 +16,8 @@ RSpec.configure do |config|
   config.use_transactional_fixtures = true
   config.filter_rails_from_backtrace!
 
+  config.include ActiveSupport::Testing::TimeHelpers
+
   config.before(:each, type: :system) do
     skip "Chrome is not installed" unless Chrome.installed?
     driven_by :headless_chrome_for_testing

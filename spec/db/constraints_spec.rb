@@ -145,7 +145,7 @@ RSpec.describe "Database constraints" do
     end
 
     def link(**attributes)
-      Dockets::DocketClaim.create!({ docket_id: docket.id, claim_id: claim.id, link_method: "rg_docket" }.merge(attributes))
+      Dockets::DocketClaim.new({ docket_id: docket.id, claim_id: claim.id, link_method: "rg_docket" }.merge(attributes)).tap { |link| link.save!(validate: false) }
     end
 
     def event(**attributes)

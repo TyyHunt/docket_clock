@@ -105,4 +105,90 @@ RSpec.describe Dockets::Apply do
 
     expect(stored.provider_modified_at).to eq(fetched_at)
   end
+
+  describe "placing claims on dockets" do
+    before { travel_to(fetched_at) }
+
+    def docket
+      Dockets::Docket.find_by!(key: "CMS-2026-3533")
+    end
+
+    def last_event
+      Dockets::Event.order(:id).last
+    end
+
+    it "opens the docket a Regulations.gov claim names and links the claim to it" do
+      Dockets.apply(fetch, [ claim_data ])
+
+      expect(docket).to have_attributes(agency: "CMS", title: "Medicare Program; Proposed Rule", status: "single_source", rule: "D4", plan_claim_id: stored.id, plan_closes_at: Time.utc(2026, 12, 16, 4, 59, 59), plan_precision: "instant", evaluated_at: fetched_at)
+      expect(Dockets::DocketClaim.where(docket_id: docket.id).pluck(:claim_id, :link_method)).to eq([ [ stored.id, "rg_docket" ] ])
+    end
+
+    it "writes docket.opened with the docket's state and no previous state" do
+      Dockets.apply(fetch, [ claim_data ])
+
+      expect(Dockets::Event.where(docket_id: docket.id).pluck(:kind, :occurred_at, :payload)).to eq([ [ "docket.opened", fetched_at, {
+        "docket" => { "key" => "CMS-2026-3533", "agency" => "CMS", "title" => "Medicare Program; Proposed Rule", "status" => "single_source", "rule" => "D4", "plan_closes_at" => "2026-12-16T04:59:59Z", "plan_precision" => "instant" },
+        "previous" => { "status" => nil, "plan_closes_at" => nil }
+      } ] ])
+    end
+
+    it "writes no event when a newer read leaves the docket as it was" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data ])
+
+      expect(Dockets::Event.pluck(:kind)).to eq([ "docket.opened" ])
+    end
+
+    it "writes docket.deadline_changed with the previous instant when the plan moves" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(closes_at: Time.utc(2026, 12, 23, 4, 59, 59), provider_modified_at: modified_at + 1.day) ])
+
+      expect(last_event.kind).to eq("docket.deadline_changed")
+      expect(last_event.payload).to include(
+        "docket" => include("plan_closes_at" => "2026-12-23T04:59:59Z"),
+        "previous" => { "status" => "single_source", "plan_closes_at" => "2026-12-16T04:59:59Z" }
+      )
+    end
+
+    it "writes docket.deadline_changed when the status and the instant both change" do
+      Dockets.apply(fetch, [ claim_data(closes_at: nil, closes_precision: nil, closes_raw: nil) ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day) ])
+
+      expect(last_event.kind).to eq("docket.deadline_changed")
+      expect(last_event.payload["previous"]).to eq("status" => "no_date", "plan_closes_at" => nil)
+    end
+
+    it "writes docket.status_changed when the demo clock passes the only deadline" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets::Setting.create!(demo_clock: Time.utc(2026, 12, 16, 5))
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data ])
+
+      expect(last_event.kind).to eq("docket.status_changed")
+      expect(last_event.payload).to include(
+        "docket" => include("status" => "closed", "rule" => "D2", "plan_closes_at" => "2026-12-16T04:59:59Z"),
+        "previous" => { "status" => "single_source", "plan_closes_at" => "2026-12-16T04:59:59Z" }
+      )
+    end
+
+    it "records why a link is set aside" do
+      Dockets.apply(fetch, [ claim_data(closes_at: nil, closes_precision: nil, closes_raw: nil) ])
+
+      expect(Dockets::DocketClaim.pluck(:set_aside_reason)).to eq([ "no_end_date" ])
+      expect(docket).to have_attributes(status: "no_date", rule: "D1")
+    end
+
+    it "clears the set-aside reason when a newer read gives an end date" do
+      Dockets.apply(fetch, [ claim_data(closes_at: nil, closes_precision: nil, closes_raw: nil) ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day) ])
+
+      expect(Dockets::DocketClaim.pluck(:set_aside_reason)).to eq([ nil ])
+    end
+
+    it "leaves a Federal Register claim unplaced when no docket holds its number" do
+      Dockets.apply(fetch, [ claim_data(source: "federal_register", source_id: "2026-21420", rg_docket_id: nil) ])
+
+      expect(Dockets::Docket.count).to eq(0)
+    end
+  end
 end
