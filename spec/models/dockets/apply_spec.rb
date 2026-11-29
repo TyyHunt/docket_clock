@@ -40,11 +40,10 @@ RSpec.describe Dockets::Apply do
     expect(stored).to have_attributes(provider_modified_at: modified_at, fetched_at: fetched_at, fetch_id: read.id, title: "Medicare Program; Proposed Rule")
   end
 
-  it "adds no rows when the same read is applied twice" do
-    read = fetch
-    Dockets.apply(read, [ claim_data ])
+  it "adds no rows when the same body is applied again from a second fetch row" do
+    Dockets.apply(fetch, [ claim_data ])
 
-    expect(Dockets.apply(read, [ claim_data ])).to eq(described_class::Result.new(applied: [], unchanged: 1, refused: 0))
+    expect(Dockets.apply(fetch, [ claim_data ])).to eq(described_class::Result.new(applied: [], unchanged: 1, refused: 0))
     expect(Dockets::Claim.count).to eq(1)
   end
 
@@ -79,7 +78,7 @@ RSpec.describe Dockets::Apply do
 
     Dockets.apply(stale, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005") ])
 
-    expect(stale.reload.status).to eq("regressed")
+    expect(stale.reload).to have_attributes(status: "regressed", applied_at: nil)
     expect(Dockets::Claim.count).to eq(1)
   end
 
@@ -106,6 +105,23 @@ RSpec.describe Dockets::Apply do
     expect(stored.provider_modified_at).to eq(fetched_at)
   end
 
+  it "records when the fetch was applied and what it held" do
+    travel_to(fetched_at + 2.hours)
+    Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS-2026-3533-0006", provider_modified_at: modified_at + 1.day) ])
+    read = fetch
+
+    Dockets.apply(read, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005"), claim_data(source_id: "CMS-2026-3533-0005"), claim_data(source_id: "CMS-2026-3533-0006") ])
+
+    expect(read.reload).to have_attributes(applied_at: fetched_at + 2.hours, records_seen: 4, records_applied: 1, records_unchanged: 1, records_refused: 1)
+  end
+
+  it "applies a response with no documents" do
+    read = fetch
+
+    expect(Dockets.apply(read, [])).to eq(described_class::Result.new(applied: [], unchanged: 0, refused: 0))
+    expect(read.reload.applied_at).to be_present
+  end
+
   describe "placing claims on dockets" do
     before { travel_to(fetched_at) }
 
@@ -115,6 +131,22 @@ RSpec.describe Dockets::Apply do
 
     def last_event
       Dockets::Event.order(:id).last
+    end
+
+    def links
+      Dockets::DocketClaim.where(docket_id: docket.id).map { |link| [ link.claim.source, link.link_method ] }
+    end
+
+    def federal_register_claim(**overrides)
+      claim_data(**{
+        source: "federal_register",
+        source_id: "2026-21420",
+        rg_docket_id: nil,
+        starts_at: nil,
+        closes_at: Time.utc(2026, 12, 15, 22),
+        closes_raw: "2026-12-15\nno later than 5 p.m. Eastern Standard Time on December 15, 2026.",
+        provider_modified_at: nil
+      }.merge(overrides))
     end
 
     it "opens the docket a Regulations.gov claim names and links the claim to it" do
@@ -183,6 +215,57 @@ RSpec.describe Dockets::Apply do
       Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day) ])
 
       expect(Dockets::DocketClaim.pluck(:set_aside_reason)).to eq([ nil ])
+    end
+
+    it "keys a catch-all docket's copy by the docket and its Federal Register number" do
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: "2026-21151") ])
+
+      expect(Dockets::Docket.pluck(:key)).to eq([ "CMS_FRDOC_0001:2026-21151" ])
+    end
+
+    it "leaves a catch-all copy with no Federal Register number unplaced" do
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: nil) ])
+
+      expect(Dockets::Docket.count).to eq(0)
+    end
+
+    it "links a Federal Register claim to the docket holding its number and plans against its hour" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ federal_register_claim ])
+
+      expect(links).to contain_exactly([ "regulations_gov", "rg_docket" ], [ "federal_register", "fr_doc_num" ])
+      expect(docket).to have_attributes(status: "hour_differs", rule: "D6", plan_closes_at: Time.utc(2026, 12, 15, 22))
+      expect(last_event.kind).to eq("docket.deadline_changed")
+    end
+
+    it "links a waiting Federal Register claim when a claim naming its number opens the docket" do
+      Dockets.apply(fetch, [ federal_register_claim ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data ])
+
+      expect(links).to contain_exactly([ "regulations_gov", "rg_docket" ], [ "federal_register", "fr_doc_num" ])
+      expect(Dockets::Event.pluck(:kind, :payload).map { |kind, payload| [ kind, payload.dig("docket", "status") ] }).to eq([ [ "docket.opened", "hour_differs" ] ])
+    end
+
+    it "links a Federal Register claim to every docket holding its number" do
+      Dockets.apply(fetch, [
+        claim_data(source_id: "CMS-2026-1111-0001", rg_docket_id: "CMS-2026-1111", fr_document_number: "2026-19913"),
+        claim_data(source_id: "CMS-2026-2222-0001", rg_docket_id: "CMS-2026-2222", fr_document_number: "2026-19913")
+      ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ federal_register_claim(source_id: "2026-19913", fr_document_number: "2026-19913") ])
+
+      expect(Dockets::Docket.where(id: Dockets::DocketClaim.where(link_method: "fr_doc_num").select(:docket_id)).pluck(:key)).to contain_exactly("CMS-2026-1111", "CMS-2026-2222")
+    end
+
+    it "evaluates a docket once when several claims in one batch join it" do
+      Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005") ])
+
+      expect(Dockets::Event.count).to eq(1)
+    end
+
+    it "leaves a Regulations.gov claim with no docket id unplaced" do
+      Dockets.apply(fetch, [ claim_data(rg_docket_id: nil) ])
+
+      expect(Dockets::Docket.count).to eq(0)
     end
 
     it "leaves a Federal Register claim unplaced when no docket holds its number" do

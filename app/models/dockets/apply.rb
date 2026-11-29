@@ -36,6 +36,7 @@ module Dockets
     def initialize(fetch, claim_data)
       @fetch = fetch
       @claim_data = claim_data
+      @opened = []
     end
 
     def call
@@ -62,26 +63,63 @@ module Dockets
       end
 
       applied = upsert(rows)
-      place(Claim.where(id: applied.values).where.not(rg_docket_id: nil).order(:source_id))
+      place(Claim.where(id: applied.values).order(:source_id))
       skipped = rows.reject { |row| applied.key?(key(row)) }
-      Result.new(
+      result = Result.new(
         applied: applied.values,
         unchanged: skipped.count { |row| pair(row) == stored[key(row)] },
         refused: skipped.count { |row| older?(row, stored) }
       )
+      @fetch.update!(
+        applied_at: @now,
+        records_seen: @claim_data.size,
+        records_applied: result.applied.size,
+        records_unchanged: result.unchanged,
+        records_refused: result.refused
+      )
+      result
     end
 
     def place(claims)
-      claims.group_by(&:rg_docket_id).each do |docket_key, placed|
-        docket = Docket.find_by(key: docket_key)
-        previous = { status: docket&.status, plan_closes_at: docket&.plan_closes_at }
-        docket ||= Docket.create!(key: docket_key, agency: placed.first.agency, title: placed.first.title, status: "no_date", rule: "D1")
-        placed.each { |claim| docket.docket_claims.find_or_create_by!(claim: claim) { |link| link.link_method = "rg_docket" } }
-        evaluate(docket, previous)
-      end
+      claims.flat_map { |claim| link(claim) }.uniq.each { |docket| evaluate(docket) }
     end
 
-    def evaluate(docket, previous)
+    def link(claim)
+      return link_by_number(claim) if claim.source == "federal_register"
+
+      docket_key = docket_key_for(claim)
+      return [] unless docket_key
+
+      docket = Docket.find_by(key: docket_key) || open_docket(docket_key, claim)
+      attach(docket, claim, "rg_docket")
+      waiting = Claim.find_by(source: "federal_register", source_id: claim.fr_document_number)
+      attach(docket, waiting, "fr_doc_num") if waiting
+      [ docket ]
+    end
+
+    def link_by_number(claim)
+      holders = DocketClaim.joins(:claim).where(claims: { fr_document_number: claim.fr_document_number })
+      Docket.where(id: holders.select(:docket_id)).to_a.each { |docket| attach(docket, claim, "fr_doc_num") }
+    end
+
+    def docket_key_for(claim)
+      return claim.rg_docket_id unless claim.rg_docket_id&.match?(CATCH_ALL)
+
+      "#{claim.rg_docket_id}:#{claim.fr_document_number}" if claim.fr_document_number
+    end
+
+    def open_docket(docket_key, claim)
+      docket = Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
+      @opened << docket.id
+      docket
+    end
+
+    def attach(docket, claim, link_method)
+      docket.docket_claims.find_or_create_by!(claim: claim) { |link| link.link_method = link_method }
+    end
+
+    def evaluate(docket)
+      previous = @opened.include?(docket.id) ? { status: nil, plan_closes_at: nil } : { status: docket.status, plan_closes_at: docket.plan_closes_at }
       links = docket.docket_claims.includes(:claim)
       result = DeadlinePolicy.call(links.map { |link| policy_link(link.claim) }, now: @now)
       links.each { |link| link.update!(set_aside_reason: result.set_asides[link.claim_id]) }
@@ -143,6 +181,8 @@ module Dockets
     end
 
     def stored_pairs(rows)
+      return {} if rows.empty?
+
       Claim.where([ :source, :source_id ] => rows.map { |row| key(row) })
         .pluck(:source, :source_id, :provider_modified_at, :fetched_at)
         .to_h { |source, source_id, modified_at, fetched_at| [ [ source, source_id ], [ modified_at.utc, fetched_at.utc ] ] }
