@@ -42,7 +42,7 @@ RSpec.describe Sources::Transport::Replay do
 
   it "replays what the recorder wrote" do
     http = ->(uri, _headers) { [ 200, {}, uri.host == "api.regulations.gov" ? '{"data":[]}' : '{"results":[]}' ] }
-    transport = Sources::Transport::Live.new(api_key: "test-key", http: http)
+    transport = Sources::Transport::Live.new(api_key: "testkey", http: http)
     Sources::Recorder.new(dir: dir, agencies: { "CMS" => "centers-for-medicare-medicaid-services" }, transport: transport, clock: -> { Time.utc(2026, 11, 28, 23) }).call
     request_key = "/v4/documents?#{URI.encode_www_form("filter[agencyId]" => "CMS", "filter[commentEndDate][ge]" => "2026-11-28", "page[size]" => 250, "page[number]" => 1)}"
 

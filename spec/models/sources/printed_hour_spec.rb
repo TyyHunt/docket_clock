@@ -22,6 +22,12 @@ RSpec.describe Sources::PrintedHour do
       closes_at: Time.utc(2026, 12, 15, 17), precision: "instant", note: nil },
     { label: "injected: 12 noon", close_on: "2026-12-15", dates: "by 12 noon Eastern Time on December 15, 2026.",
       closes_at: Time.utc(2026, 12, 16, 4, 59, 59), precision: "day", note: "time_not_read" },
+    { label: "injected: a meeting's hours in the close date's sentence", close_on: "2026-12-15", dates: "A public meeting will be held from 9 a.m. to 4 p.m. Eastern Time on December 15, 2026.",
+      closes_at: Time.utc(2026, 12, 16, 4, 59, 59), precision: "day", note: "time_not_read" },
+    { label: "injected: 12 a.m., which names the start of the day", close_on: "2026-12-15", dates: "by 12 a.m. Eastern Time on December 15, 2026.",
+      closes_at: Time.utc(2026, 12, 16, 4, 59, 59), precision: "day", note: "time_not_read" },
+    { label: "injected: an abbreviation between the hour and the date", close_on: "2026-12-15", dates: "no later than 5 p.m. Eastern Time (i.e. close of business) on December 15, 2026.",
+      closes_at: Time.utc(2026, 12, 15, 22), precision: "instant", note: nil },
     { label: "injected: a time in a sentence that names another date", close_on: "2026-12-15", dates: "A public meeting runs from 9 a.m. to 5 p.m. Eastern Time on January 5, 2027. Comments are due by December 15, 2026.",
       closes_at: Time.utc(2026, 12, 16, 4, 59, 59), precision: "day", note: nil }
   ]

@@ -102,6 +102,7 @@ CREATE TABLE public.claims (
     CONSTRAINT claims_closes_note CHECK ((closes_note = 'time_not_read'::text)),
     CONSTRAINT claims_closes_precision CHECK ((closes_precision = ANY (ARRAY['instant'::text, 'day'::text]))),
     CONSTRAINT claims_day_closes_at_end_of_day CHECK (((closes_precision IS DISTINCT FROM 'day'::text) OR (((closes_at AT TIME ZONE 'America/New_York'::text))::time without time zone = '23:59:59'::time without time zone))),
+    CONSTRAINT claims_modified_by_fetch CHECK ((provider_modified_at <= fetched_at)),
     CONSTRAINT claims_source CHECK ((source = ANY (ARRAY['federal_register'::text, 'regulations_gov'::text])))
 );
 
@@ -175,6 +176,7 @@ CREATE TABLE public.dockets (
     plan_claim_id bigint,
     retired_into_id bigint,
     evaluated_at timestamp with time zone,
+    CONSTRAINT dockets_plan_claim_with_instant CHECK (((plan_claim_id IS NULL) = (plan_closes_at IS NULL))),
     CONSTRAINT dockets_plan_precision CHECK ((plan_precision = ANY (ARRAY['instant'::text, 'day'::text]))),
     CONSTRAINT dockets_plan_with_precision CHECK (((plan_closes_at IS NULL) = (plan_precision IS NULL))),
     CONSTRAINT dockets_retired_into CHECK (((status = 'retired'::text) = (retired_into_id IS NOT NULL))),
@@ -256,6 +258,7 @@ CREATE TABLE public.fetches (
     applied_at timestamp with time zone,
     replayed_from_id bigint,
     fetched_at timestamp with time zone NOT NULL,
+    CONSTRAINT fetches_applied_when_ok CHECK (((applied_at IS NULL) OR (status = 'ok'::text))),
     CONSTRAINT fetches_body_by_status CHECK (((status = ANY (ARRAY['ok'::text, 'malformed'::text, 'regressed'::text])) = (body IS NOT NULL))),
     CONSTRAINT fetches_body_sha256 CHECK (((body IS NULL) OR ((body_sha256)::text = encode(sha256(body), 'hex'::text)))),
     CONSTRAINT fetches_mode CHECK ((mode = ANY (ARRAY['window'::text, 'sweep'::text, 'backfill'::text]))),
@@ -1544,6 +1547,7 @@ ALTER TABLE ONLY public.docket_claims
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261130105522'),
 ('20261129171842'),
 ('20261129171840'),
 ('20261128214451'),

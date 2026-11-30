@@ -5,7 +5,7 @@ module Sources
       raise Malformed, "missing meta" unless response.key?("meta")
 
       response.fetch("data").map { |document| claim(document) }
-    rescue JSON::ParserError, KeyError, ArgumentError => error
+    rescue *PARSE_ERRORS => error
       raise Malformed, error.message
     end
 
@@ -15,8 +15,8 @@ module Sources
 
       Dockets::ClaimData.new(
         source: "regulations_gov",
-        source_id: document.fetch("id"),
-        agency: attributes.fetch("agencyId"),
+        source_id: document.fetch("id") || raise(KeyError, "id is null"),
+        agency: attributes.fetch("agencyId") || raise(KeyError, "agencyId is null"),
         rg_docket_id: attributes.fetch("docketId"),
         fr_document_number: attributes.fetch("frDocNum"),
         title: attributes.fetch("title"),

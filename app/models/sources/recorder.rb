@@ -8,25 +8,32 @@ module Sources
     end
 
     def call
+      record
+    rescue StandardError, Interrupt
+      @dir.rmtree if @dir.exist?
+      raise
+    end
+
+    private
+
+    def record
       today = @clock.call.in_time_zone.to_date.iso8601
       published = @agencies.flat_map { |code, slug| window("federal_register", code, slug, today, "results") }.map { |document| document["document_number"] }
       documents = @agencies.flat_map { |code, slug| window("regulations_gov", code, slug, today, "data") }
       documents += dockets(documents).flat_map { |docket| pages("regulations_gov", "sweep", "sweep-#{docket}", "data") { |page| Requests.sweep(docket, page) } }
       missing = documents.filter_map { |document| document.dig("attributes", "frDocNum") }.grep(/\A[A-Za-z0-9-]+\z/).uniq - published
 
-      missing.each_slice(20).with_index(1) do |numbers, batch|
+      missing.sort.each_slice(20).with_index(1) do |numbers, batch|
         get("federal_register", "backfill", "backfill-#{batch}", Requests.backfill(numbers))
       end
     end
-
-    private
 
     def window(source, code, slug, today, list)
       pages(source, "window", "window-#{code}", list) { |page| Requests.window(source, code, slug, today, page) }
     end
 
     def dockets(documents)
-      documents.filter_map { |document| document.dig("attributes", "docketId") }.uniq.grep_v(Dockets::CATCH_ALL)
+      documents.filter_map { |document| document.dig("attributes", "docketId") }.uniq.grep(/\A[\w-]+\z/).grep_v(Dockets::CATCH_ALL)
     end
 
     def pages(source, mode, name, list)
@@ -37,6 +44,8 @@ module Sources
 
         items.concat(JSON.parse(response.body).fetch(list, []))
         break unless Requests.full_page?(source, response.body)
+      rescue JSON::ParserError
+        break
       end
       items
     end

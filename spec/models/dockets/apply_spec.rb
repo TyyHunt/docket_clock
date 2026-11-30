@@ -34,42 +34,62 @@ RSpec.describe Dockets::Apply do
 
   it "inserts a new claim with its version pair and fetch" do
     read = fetch
-    result = Dockets.apply(read, [ claim_data ])
+    Dockets.apply(read, [ claim_data ])
 
-    expect(result.applied).to eq([ stored.id ])
+    expect(read.records_applied).to eq(1)
     expect(stored).to have_attributes(provider_modified_at: modified_at, fetched_at: fetched_at, fetch_id: read.id, title: "Medicare Program; Proposed Rule")
   end
 
   it "adds no rows when the same body is applied again from a second fetch row" do
     Dockets.apply(fetch, [ claim_data ])
+    again = fetch
 
-    expect(Dockets.apply(fetch, [ claim_data ])).to eq(described_class::Result.new(applied: [], unchanged: 1, refused: 0))
+    Dockets.apply(again, [ claim_data ])
+
+    expect(again).to have_attributes(records_applied: 0, records_unchanged: 1, records_refused: 0)
     expect(Dockets::Claim.count).to eq(1)
+  end
+
+  it "counts a claim as unchanged when its body is applied again, though the provider and the clock stamp nanoseconds" do
+    nanoseconds = Rational(123_456_789, 1_000_000_000)
+    stamped = claim_data(provider_modified_at: modified_at + nanoseconds)
+    Dockets.apply(fetch(at: fetched_at + nanoseconds), [ stamped ])
+    again = fetch(at: fetched_at + nanoseconds)
+
+    Dockets.apply(again, [ stamped ])
+
+    expect(again).to have_attributes(records_applied: 0, records_unchanged: 1, records_refused: 0)
   end
 
   it "refuses an older read" do
     Dockets.apply(fetch, [ claim_data(provider_modified_at: modified_at + 1.day, title: "Newer"), claim_data(source_id: "CMS-2026-3533-0005") ])
 
-    result = Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(title: "Older"), claim_data(source_id: "CMS-2026-3533-0005") ])
+    older = fetch(at: fetched_at + 1.hour)
+    Dockets.apply(older, [ claim_data(title: "Older"), claim_data(source_id: "CMS-2026-3533-0005") ])
 
-    expect(result.refused).to eq(1)
+    expect(older.records_refused).to eq(1)
     expect(stored.title).to eq("Newer")
   end
 
   it "applies the same modify time from a newer fetch" do
     Dockets.apply(fetch, [ claim_data(title: "Before a silent edit") ])
 
-    result = Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(title: "After a silent edit") ])
+    newer = fetch(at: fetched_at + 1.hour)
+    Dockets.apply(newer, [ claim_data(title: "After a silent edit") ])
 
-    expect(result.applied).to eq([ stored.id ])
+    expect(newer.records_applied).to eq(1)
     expect(stored).to have_attributes(title: "After a silent edit", fetched_at: fetched_at + 1.hour)
   end
 
-  it "keeps the newest copy when a record repeats inside one batch" do
-    Dockets.apply(fetch, [ claim_data(title: "Second", provider_modified_at: modified_at + 1.hour), claim_data(title: "First") ])
+  it "keeps the newest copy when a record repeats inside one batch, wherever it sits" do
+    Dockets.apply(fetch, [
+      claim_data(title: "Oldest"),
+      claim_data(title: "Newest", provider_modified_at: modified_at + 2.hours),
+      claim_data(title: "Middle", provider_modified_at: modified_at + 1.hour)
+    ])
 
     expect(Dockets::Claim.count).to eq(1)
-    expect(stored.title).to eq("Second")
+    expect(stored.title).to eq("Newest")
   end
 
   it "marks a response regressed when every stored match is older, and applies nothing" do
@@ -86,10 +106,9 @@ RSpec.describe Dockets::Apply do
     Dockets.apply(fetch, [ claim_data(provider_modified_at: modified_at + 1.day, title: "Kept"), claim_data(source_id: "CMS-2026-3533-0005", title: "Old") ])
     mixed = fetch(at: fetched_at + 1.hour)
 
-    result = Dockets.apply(mixed, [ claim_data(title: "Stale"), claim_data(source_id: "CMS-2026-3533-0005", title: "New", provider_modified_at: modified_at + 2.days) ])
+    Dockets.apply(mixed, [ claim_data(title: "Stale"), claim_data(source_id: "CMS-2026-3533-0005", title: "New", provider_modified_at: modified_at + 2.days) ])
 
-    expect(mixed.reload.status).to eq("ok")
-    expect(result).to have_attributes(applied: [ stored("CMS-2026-3533-0005").id ], refused: 1)
+    expect(mixed.reload).to have_attributes(status: "ok", records_applied: 1, records_refused: 1)
     expect([ stored.title, stored("CMS-2026-3533-0005").title ]).to eq([ "Kept", "New" ])
   end
 
@@ -118,8 +137,9 @@ RSpec.describe Dockets::Apply do
   it "applies a response with no documents" do
     read = fetch
 
-    expect(Dockets.apply(read, [])).to eq(described_class::Result.new(applied: [], unchanged: 0, refused: 0))
-    expect(read.reload.applied_at).to be_present
+    Dockets.apply(read, [])
+
+    expect(read.reload).to have_attributes(applied_at: be_present, records_seen: 0, records_applied: 0)
   end
 
   describe "placing claims on dockets" do
@@ -191,7 +211,7 @@ RSpec.describe Dockets::Apply do
       expect(last_event.payload["previous"]).to eq("status" => "no_date", "plan_closes_at" => nil)
     end
 
-    it "writes docket.status_changed when the demo clock passes the only deadline" do
+    it "writes docket.status_changed when a read of its claim after the deadline closes the docket" do
       Dockets.apply(fetch, [ claim_data ])
       Dockets::Setting.create!(demo_clock: Time.utc(2026, 12, 16, 5))
       Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data ])
@@ -201,6 +221,27 @@ RSpec.describe Dockets::Apply do
         "docket" => include("status" => "closed", "rule" => "D2", "plan_closes_at" => "2026-12-16T04:59:59Z"),
         "previous" => { "status" => "single_source", "plan_closes_at" => "2026-12-16T04:59:59Z" }
       )
+    end
+
+    it "closes a docket whose deadline has passed when any later fetch applies, though none of its claims was read" do
+      Dockets.apply(fetch, [ claim_data ])
+      travel_to(Time.utc(2026, 12, 16, 5))
+
+      Dockets.apply(fetch(at: Time.utc(2026, 12, 16, 5)), [])
+
+      expect(docket).to have_attributes(status: "closed", rule: "D2", evaluated_at: Time.utc(2026, 12, 16, 5))
+      expect(last_event.kind).to eq("docket.status_changed")
+    end
+
+    it "does not evaluate a closed docket again" do
+      Dockets.apply(fetch, [ claim_data ])
+      travel_to(Time.utc(2026, 12, 16, 5))
+      Dockets.apply(fetch(at: Time.utc(2026, 12, 16, 5)), [])
+      travel_to(Time.utc(2026, 12, 17, 5))
+
+      Dockets.apply(fetch(at: Time.utc(2026, 12, 17, 5)), [])
+
+      expect(docket.evaluated_at).to eq(Time.utc(2026, 12, 16, 5))
     end
 
     it "records why a link is set aside" do
@@ -254,6 +295,28 @@ RSpec.describe Dockets::Apply do
       Dockets.apply(fetch(at: fetched_at + 1.hour), [ federal_register_claim(source_id: "2026-19913", fr_document_number: "2026-19913") ])
 
       expect(Dockets::Docket.where(id: Dockets::DocketClaim.where(link_method: "fr_doc_num").select(:docket_id)).pluck(:key)).to contain_exactly("CMS-2026-1111", "CMS-2026-2222")
+    end
+
+    it "drops a Federal Register link when the Regulations.gov claim's number is corrected" do
+      superseded = federal_register_claim(source_id: "2026-21402", fr_document_number: "2026-21402", closes_at: Time.utc(2026, 12, 1, 22))
+      Dockets.apply(fetch, [ claim_data(fr_document_number: "2026-21402") ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ superseded ])
+      Dockets.apply(fetch(at: fetched_at + 2.hours), [ claim_data(provider_modified_at: modified_at + 1.day) ])
+
+      Dockets.apply(fetch(at: fetched_at + 3.hours), [ superseded, federal_register_claim ])
+
+      expect(Dockets::DocketClaim.where(docket_id: docket.id).map { |link| [ link.claim.source_id, link.link_method ] })
+        .to contain_exactly([ "CMS-2026-3533-0002", "rg_docket" ], [ "2026-21420", "fr_doc_num" ])
+      expect(docket).to have_attributes(status: "hour_differs", rule: "D6", plan_closes_at: Time.utc(2026, 12, 15, 22))
+    end
+
+    it "moves a catch-all copy whose number is corrected to its new docket and re-plans the old one" do
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: "2026-21402") ])
+
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: "2026-21420", provider_modified_at: modified_at + 1.day) ])
+
+      expect(Dockets::Docket.order(:key).pluck(:key, :status)).to eq([ [ "CMS_FRDOC_0001:2026-21402", "no_date" ], [ "CMS_FRDOC_0001:2026-21420", "single_source" ] ])
+      expect(Dockets::DocketClaim.joins("JOIN dockets ON dockets.id = docket_claims.docket_id").pluck("dockets.key")).to eq([ "CMS_FRDOC_0001:2026-21420" ])
     end
 
     it "evaluates a docket once when several claims in one batch join it" do

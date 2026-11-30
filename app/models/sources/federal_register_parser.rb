@@ -7,21 +7,22 @@ module Sources
         agency = result.fetch("agencies").filter_map { |named| agencies[named["slug"]] }.first
         claim(result, agency) if agency
       end
-    rescue JSON::ParserError, KeyError => error
+    rescue *PARSE_ERRORS => error
       raise Malformed, error.message
     end
 
     def self.claim(result, agency)
+      number = result.fetch("document_number") || raise(KeyError, "document_number is null")
       close_on = result.fetch("comments_close_on")
       dates = result.fetch("dates")
       close = PrintedHour.call(close_on, dates) if close_on
 
       Dockets::ClaimData.new(
         source: "federal_register",
-        source_id: result.fetch("document_number"),
+        source_id: number,
         agency: agency,
         rg_docket_id: nil,
-        fr_document_number: result.fetch("document_number"),
+        fr_document_number: number,
         title: result.fetch("title"),
         document_type: result.fetch("type"),
         subtype: nil,

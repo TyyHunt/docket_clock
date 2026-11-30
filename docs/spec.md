@@ -28,10 +28,10 @@ Full detail, sources and the problem list with fixture slots: `docs/providers.md
 
 Two contexts as namespaced models (ADR 0001):
 
-- `Sources` (`app/models/sources/`): `Transport` (live `Net::HTTP`; replay from recordings), one client and parser per provider, `PrintedHour`, `Fetch`. Facade: `Sources.sync(source, mode)`.
+- `Sources` (`app/models/sources/`): `Transport` (live `Net::HTTP`; replay from recordings), `Requests` (every request key), `Recorder`, `Sync`, one parser per provider, `PrintedHour`, `Fetch`. Facade: `Sources.sync(source, mode)`.
 - `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`, `Dockets.missing_fr_numbers`, `Dockets.board(filters)`.
 
-`Sources` builds `ClaimData` and calls `Dockets.apply`. `Dockets` never sees a payload, a URL or a `Sources` constant. `spec/boundary_spec.rb` fails on `Net::HTTP` or `JSON.parse` outside `app/models/sources`, on `Sources::` in any other model, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
+`Sources` builds `ClaimData` and calls `Dockets.apply` with them and the fetch row they came from. `Dockets` never parses a payload, builds a URL or names a `Sources` constant, and touches the fetch row only to record the apply on it. `spec/boundary_spec.rb` fails on `Net::HTTP` or `JSON.parse` outside `app/models/sources`, on `Sources::` in any other model, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
 
 Processes:
 
@@ -66,7 +66,7 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
 - `status` NOT NULL CHECK IN (`ok`, `unchanged`, `failed`, `rate_limited`, `malformed`, `regressed`); `http_status`; `error`.
 - `body` bytea; `body_sha256` char(64); CHECK (`body` IS NULL OR `body_sha256` = encode(sha256(`body`), 'hex')); CHECK ((`status` IN (`ok`, `malformed`, `regressed`)) = (`body` IS NOT NULL)).
 - `records_seen`, `records_applied`, `records_unchanged`, `records_refused` integer default 0; `rate_remaining` (from `X-RateLimit-Remaining`).
-- `applied_at`; `replayed_from` references fetches; `fetched_at` NOT NULL.
+- `applied_at`, CHECK (`applied_at` IS NULL OR `status` = 'ok'); `replayed_from_id` references fetches; `fetched_at` NOT NULL.
 - Partial index (`source`, `request_key`, `fetched_at` DESC) WHERE `body_sha256` IS NOT NULL.
 - Trigger: DELETE raises. UPDATE raises if `body`, `body_sha256`, `source`, `request_key`, `mode` or `fetched_at` IS DISTINCT FROM the old value; if `status` changes other than from `ok` to `malformed` or `regressed`; or if `applied_at` changes once set.
 
@@ -76,14 +76,14 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
 - `starts_at`; `closes_at`; `closes_precision` CHECK IN (`instant`, `day`); CHECK ((`closes_at` IS NULL) = (`closes_precision` IS NULL)); CHECK (`closes_precision` IS DISTINCT FROM 'day' OR (`closes_at` AT TIME ZONE 'America/New_York')::time = TIME '23:59:59').
 - `closes_raw` text (the verbatim value and any printed sentence); `closes_note` CHECK IN (`time_not_read`).
 - `withdrawn` boolean NOT NULL default false; `gone_at`.
-- `provider_modified_at` NOT NULL; `fetched_at` NOT NULL; `fetch_id` NOT NULL references fetches.
+- `provider_modified_at` NOT NULL; `fetched_at` NOT NULL; CHECK (`provider_modified_at` <= `fetched_at`), the clamp; `fetch_id` NOT NULL references fetches.
 - Indexes: partial on `fr_document_number` WHERE NOT NULL; on `rg_docket_id`.
 
 **dockets** (ADR 0006)
 - `key` UNIQUE NOT NULL: the Regulations.gov docket id, or `<docket>:<frDocNum>` for a catch-all docket matching `/_FRDOC_\d{4}\z/`.
 - `agency`, `title`.
 - `status` NOT NULL CHECK IN (`agreed`, `hour_differs`, `conflict`, `single_source`, `no_date`, `closed`, `retired`); `rule` NOT NULL.
-- `plan_closes_at`, `plan_precision`, CHECK ((`plan_closes_at` IS NULL) = (`plan_precision` IS NULL)); `plan_claim_id` references claims.
+- `plan_closes_at`, `plan_precision`, CHECK ((`plan_closes_at` IS NULL) = (`plan_precision` IS NULL)); `plan_claim_id` references claims, CHECK ((`plan_claim_id` IS NULL) = (`plan_closes_at` IS NULL)).
 - `retired_into_id` references dockets; CHECK ((`status` = 'retired') = (`retired_into_id` IS NOT NULL)).
 - `evaluated_at`. Index (`status`, `plan_closes_at`).
 
@@ -107,24 +107,24 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
 1. `config/recurring.yml` enqueues `SyncJob("federal_register", "window")` at minute 7, `SyncJob("regulations_gov", "window")` at minute 37, and `SyncJob("regulations_gov", "sweep")` at `17 3 * * * America/New_York`.
 2. `limits_concurrency to: 1, key: "#{source}:#{mode}", duration: 15.minutes, on_conflict: :discard` drops an overlapping run of the same source and mode (ADR 0011).
 3. `Sources.sync` builds the requests: the window per agency; Federal Register backfill for the numbers `Dockets.missing_fr_numbers` returns, 20 at a time, singly after a failed batch, skipping a number for 24 hours after 3 straight failures; for a sweep, each open docket that is not a catch-all.
-4. `Transport#get`, 10-second timeouts, key in the `X-Api-Key` header only. Per request, one fetch row:
-   - timeout, connection error or 5xx: `failed`;
+4. `Transport#get`, 10-second timeouts and no resend, key in the `X-Api-Key` header only; a missing or malformed key raises before any request, without naming the key. Per request, one fetch row:
+   - timeout, connection error, unreadable response or 5xx: `failed`;
    - 429: `rate_limited`, and the run stops;
    - 200 whose SHA-256 equals the last body for that `request_key` that has `applied_at`: `unchanged`;
    - any other 200: `ok` with the body, inserted before parsing.
-   A run with a failed window request raises `Sources::Unavailable` after its other requests finish; `retry_on` retries it 3 times, polynomially longer (ADR 0012).
-5. The parser returns `ClaimData`; a missing `data`, `meta` or required attribute key marks the fetch `malformed` and applies nothing. Unknown keys are ignored. Federal Register bodies go through `PrintedHour` (section 7).
+   A run with a failed window request, or a body left unapplied because the apply lock timed out, raises `Sources::Unavailable` after its other requests finish; `retry_on` runs the job at most 3 times in all, polynomially longer apart (ADR 0012).
+5. The parser returns `ClaimData`; a body or document of the wrong shape (a missing `data`, `meta` or required key, a null id or agency, a date that does not parse) marks the fetch `malformed` and applies nothing. Unknown keys are ignored. Federal Register bodies go through `PrintedHour` (section 7).
 6. `Dockets.apply`, one transaction:
    1. `SET LOCAL lock_timeout = '30s'`; `SELECT pg_advisory_xact_lock(2664015410)` (`Dockets::APPLY_LOCK_KEY`).
    2. Collapse the batch to one value per (`source`, `source_id`), keeping the greatest version pair.
    3. Pre-read the stored pairs. If some keys match and every match is older, mark the fetch `regressed` and stop (ADR 0005).
    4. `INSERT ... ON CONFLICT (source, source_id) DO UPDATE SET ... WHERE (claims.provider_modified_at, claims.fetched_at) < (EXCLUDED.provider_modified_at, EXCLUDED.fetched_at) RETURNING id`. Omitted rows: equal pair counts as unchanged, older as refused.
-   5. Link. A Regulations.gov claim joins its docket (`rg_docket`). A catch-all copy of a number held in a specific docket joins that docket (`fr_doc_num`), and its emptied composite docket is retired into it. A Federal Register claim joins every docket holding its number (2026-19913 joins two); with none, it waits unplaced.
+   5. Link. A Regulations.gov claim joins its docket (`rg_docket`). A catch-all copy of a number held in a specific docket joins that docket (`fr_doc_num`), and its emptied composite docket is retired into it. A Federal Register claim joins every docket holding its number (2026-19913 joins two); with none, it waits unplaced. When a Regulations.gov claim's docket or cited number changes, its old link goes, and every docket it touched keeps only the Federal Register claims that docket's own claims cite.
    6. After a complete window read (ADR 0013), open claims the window missed queue a sweep of their dockets after commit. A complete sweep that misses a claim sets `gone_at`; a reappearing claim clears it.
    7. `DeadlinePolicy` runs on touched dockets and on dockets whose planned instant has passed by `Dockets::Clock.now`.
    8. A new docket, or a changed status or planned instant, inserts one event.
    9. Set `fetches.applied_at` and the counters. Commit releases the lock.
-7. Each run logs one line: source, mode, requests, ok, unchanged, failed, applied, refused.
+7. Each run logs one line: source, mode, requests, a count for each fetch status, applied, refused.
 8. The consumer polls `GET /api/v1/events?after=N`.
 
 ## 7. DeadlinePolicy
@@ -154,7 +154,7 @@ A `day` claim sits at 11:59:59 p.m. Eastern, the convention Regulations.gov's va
 /(\d{1,2})(?::(\d{2}))?\s*([ap])\.m\.\s+Eastern(?:\s+(?:Standard|Daylight))?\s+Time/
 ```
 
-Exactly one match gives an `instant` in America/New_York; the date sets the UTC offset and the zone words stay in `closes_raw`. No time words: `day`. A time the pattern misses ("midnight", another zone, two times): `day` plus `time_not_read`, shown as "A time is printed but was not read". The spec corpus holds the two real 5 p.m. sentences, 2026-21954's dateless "due by November 27, 2026", and `*_injected` variants.
+Exactly one match, with no other time word in those sentences, gives an `instant` in America/New_York; the date sets the UTC offset and the zone words stay in `closes_raw`. Sentences break only before a capital letter, so "i.e. close of business" stays in its sentence. No time words: `day`. A time the pattern misses or that is ambiguous ("midnight", "12 a.m.", another zone, two times, a meeting's hours): `day` plus `time_not_read`, shown as "A time is printed but was not read". The spec corpus holds the two real 5 p.m. sentences, 2026-21954's dateless "due by November 27, 2026", and `*_injected` variants.
 
 **Worked cases.**
 - FR 2026-21420 against CMS-2026-3533-0002: D6, plan Tuesday December 15 at 5:00 p.m. Eastern, 6 h 59 min 59 s before Regulations.gov closes.
@@ -203,7 +203,7 @@ Keyboard and WCAG 2.1 AA: native controls only; a skip link; one `:focus-visible
 ## 10. Failure states
 
 Data:
-- **Provider down**: `failed`; 3 retries; then the next hourly run. Last good claims stay.
+- **Provider down**: `failed`; up to 3 attempts; then the next hourly run. Last good claims stay.
 - **Rate limited**: `rate_limited`; the run stops; no retry inside the hour; the Sources page says when.
 - **Malformed or schema changed**: `malformed`, nothing applied, body kept; after a parser fix, `bin/rails sources:reparse[FETCH_ID]` applies it as a new fetch row naming the old one.
 - **Crash between store and apply**: the body has no `applied_at`, so the next identical read applies it.

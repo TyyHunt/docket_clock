@@ -3,6 +3,8 @@ require "rails_helper"
 RSpec.describe "Dockets::Apply lock", :concurrency do
   self.use_transactional_tests = false
 
+  before { truncate }
+
   let(:release) { Queue.new }
   let(:threads) { [] }
   let!(:docket) { Dockets::Docket.create!(key: "CMS-2026-3763", status: "no_date", rule: "D1") }
@@ -10,7 +12,14 @@ RSpec.describe "Dockets::Apply lock", :concurrency do
   after do
     release << true
     threads.each(&:join)
+  ensure
+    truncate
+  end
+
+  def truncate
     ActiveRecord::Base.with_connection do |connection|
+      raise "Refusing to empty #{connection.current_database}" unless connection.current_database.end_with?("_test")
+
       connection.execute("TRUNCATE events, docket_claims, dockets, claims, fetches RESTART IDENTITY CASCADE")
     end
   end
@@ -29,7 +38,7 @@ RSpec.describe "Dockets::Apply lock", :concurrency do
         release.pop
       end
     end
-    drawn.pop
+    drawn.pop(timeout: 5) || raise("The first writer drew no event id within 5 seconds")
   end
 
   def waiting_for_the_lock?
@@ -51,6 +60,10 @@ RSpec.describe "Dockets::Apply lock", :concurrency do
 
       Thread.pass
     end
+  end
+
+  def last_event_id_drawn
+    ActiveRecord::Base.with_connection { |connection| connection.select_value("SELECT last_value FROM events_id_seq") }
   end
 
   def event_ids_after(id)
@@ -82,6 +95,8 @@ RSpec.describe "Dockets::Apply lock", :concurrency do
     read = fetch
     second = in_thread { Dockets.apply(read, [ claim_data ]) }
     wait_until { waiting_for_the_lock? || !second.alive? }
+
+    expect(last_event_id_drawn).to eq(first_id)
 
     seen = read_until_both_commit
 

@@ -26,7 +26,7 @@ This installs the gems, prepares the database, builds the CSS and starts the app
 bin/jobs
 ```
 
-This starts the background worker. Every hour it reads both agencies' open comment periods, the Federal Register at minute 7 and Regulations.gov at minute 37, stores each response as it arrived before parsing it, and plans every docket's deadline from what both websites say. Regulations.gov needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY`. Each run logs one line with its counts.
+This starts the background worker. Every hour it reads both agencies' open comment periods, the Federal Register at minute 7 and Regulations.gov at minute 37, records every response, keeping each new body as it arrived before parsing it, and plans every docket's deadline from what both websites say. Regulations.gov needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY`. Each run logs one line with its counts.
 
 ## Test it
 
@@ -37,15 +37,15 @@ bin/ci
 This runs, in order: setup, RuboCop, bundler-audit, the importmap audit, Brakeman, the fast specs, the browser specs and the concurrency specs. GitHub Actions runs the same command on every pull request.
 
 - Fast specs: `bundle exec rspec --tag '~type:system' --tag '~concurrency'`
-- Browser specs: `bundle exec rspec --tag type:system`. They need Chrome installed and skip with a message without it. The first run downloads Chrome for Testing 157, which [ADR 0018](docs/adr/0018-versions-and-gems.md) pins.
+- Browser specs: `bundle exec rspec --tag type:system`. They need Chrome installed and skip with a message without it; GitHub Actions checks for Chrome first, so there they cannot skip. The first run downloads Chrome for Testing 157, which [ADR 0018](docs/adr/0018-versions-and-gems.md) pins.
 - Concurrency specs: `bundle exec rspec --tag concurrency`. They prove on two database connections at once that docket events commit in id order, so a reader resuming after an id never misses one. They commit real rows and empty the tables afterwards.
 
 ## Record provider responses
 
-The specs never call the Federal Register or Regulations.gov. They read recordings in `spec/fixtures/files/providers`, which `bin/record` makes from live requests:
+The specs never call the Federal Register or Regulations.gov; they use canned responses. `bin/record` saves live responses into `spec/fixtures/files/providers`:
 
 ```sh
 bin/record
 ```
 
-It needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY` and sends it only in the `X-Api-Key` header. Each run writes one capture: both agencies' open comment periods from both websites, a full read of each Regulations.gov docket they belong to (catch-all dockets excepted), and the Federal Register documents those dockets cite that the first read missed. Every response is stored as returned, with a `.meta.json` sidecar naming its request, and a spec fails if any recording contains a key. If any request raises, `bin/record` keeps nothing and asks you to run it again; its last line counts the responses that were not 200.
+It needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY` and sends it only in the `X-Api-Key` header. Each run writes one capture: both agencies' open comment periods from both websites, a full read of each Regulations.gov docket they belong to (catch-all dockets excepted), and the Federal Register documents those dockets cite that the first read missed. Every response is stored as returned, with a `.meta.json` sidecar naming its request, and a spec fails if any recording contains a key. If a request raises, or you stop it with Ctrl-C, `bin/record` keeps nothing and asks you to run it again; its last line counts the responses that were not 200.

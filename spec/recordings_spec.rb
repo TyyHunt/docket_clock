@@ -9,7 +9,7 @@ RSpec.describe "Provider recordings" do
       text = File.binread(path)
       reasons = []
       reasons << "api_key=" if text.match?(/api_key=/i)
-      reasons << "X-Api-Key" if text.match?(/x-api-key/i)
+      reasons << "X-Api-Key" if text.match?(/"x-api-key"\s*:/i)
       reasons << "the configured key" if key.present? && text.include?(key.b)
       reasons.map { |reason| "#{path}: #{reason}" }
     end
@@ -32,6 +32,12 @@ RSpec.describe "Provider recordings" do
   it "flags a planted X-Api-Key header" do
     planted('{"headers":{"X-Api-Key":"abc"}}') do |dir|
       expect(key_findings(dir, key: nil)).to eq([ "#{dir}/planted.json: X-Api-Key" ])
+    end
+  end
+
+  it "does not flag a response header that only names X-Api-Key" do
+    planted('{"access-control-allow-headers":"X-Api-Key, Content-Type"}') do |dir|
+      expect(key_findings(dir, key: nil)).to be_empty
     end
   end
 

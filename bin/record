@@ -11,8 +11,7 @@ begin
     transport: Sources::Transport::Live.new(api_key: api_key),
     clock: -> { Time.now.utc }
   ).call
-rescue StandardError => error
-  FileUtils.rm_rf(dir)
+rescue StandardError, Interrupt => error
   abort "Recording failed and nothing was kept (#{error.class}: #{error.message}). Run bin/record again."
 end
 

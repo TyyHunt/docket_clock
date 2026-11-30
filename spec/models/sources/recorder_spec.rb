@@ -4,6 +4,7 @@ RSpec.describe Sources::Recorder do
   let(:dir) { Pathname(Dir.mktmpdir) }
   let(:requests) { [] }
   let(:responses) { {} }
+  let(:failures) { {} }
   let(:fields) { "&fields[]=document_number&fields[]=title&fields[]=type&fields[]=agencies&fields[]=publication_date&fields[]=comments_close_on&fields[]=dates&fields[]=html_url" }
   let(:federal_register_window) { "/api/v1/documents.json?conditions[agencies][]=centers-for-medicare-medicaid-services&conditions[comment_date][gte]=2026-11-28&per_page=100&page=1#{fields}" }
 
@@ -11,6 +12,8 @@ RSpec.describe Sources::Recorder do
     lambda do |uri, _headers|
       key = CGI.unescape(uri.request_uri)
       requests << key
+      raise failures[key] if failures.key?(key)
+
       responses.fetch(key) { [ 200, {}, uri.host == "api.regulations.gov" ? '{"data":[]}' : '{"results":[]}' ] }
     end
   end
@@ -18,7 +21,7 @@ RSpec.describe Sources::Recorder do
   after { FileUtils.rm_rf(dir) }
 
   def record(now: Time.utc(2026, 11, 28, 23))
-    transport = Sources::Transport::Live.new(api_key: "test-key", http: http)
+    transport = Sources::Transport::Live.new(api_key: "testkey", http: http)
     described_class.new(dir: dir, agencies: { "CMS" => "centers-for-medicare-medicaid-services" }, transport: transport, clock: -> { now }).call
   end
 
@@ -96,6 +99,43 @@ RSpec.describe Sources::Recorder do
     record
 
     expect(requests.grep(%r{\A/api/v1/documents/})).to eq([ "/api/v1/documents/2026-30001.json?#{fields.delete_prefix("&")}" ])
+  end
+
+  it "looks up the missed numbers in sorted order, so a sync can ask for the same batches" do
+    responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] =
+      rg_page({ docketId: "CMS_FRDOC_0001", frDocNum: "2026-30002" }, { docketId: "CMS_FRDOC_0001", frDocNum: "2026-30001" })
+
+    record
+
+    expect(requests.grep(%r{\A/api/v1/documents/})).to eq([ "/api/v1/documents/2026-30001,2026-30002.json?#{fields.delete_prefix("&")}" ])
+  end
+
+  it "sweeps only docket ids made of letters, digits, hyphens and underscores" do
+    responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] =
+      rg_page({ docketId: "CMS-2026-3533" }, { docketId: "../CMS-2026-3534" }, { docketId: "CMS 2026 3535" })
+
+    record
+
+    expect(requests.grep(/docketId/)).to eq([ "/v4/documents?filter[docketId]=CMS-2026-3533&page[size]=250&page[number]=1" ])
+  end
+
+  it "keeps a 200 that is not JSON and stops reading that list" do
+    responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] =
+      [ 200, {}, "<html>Down for maintenance</html>" ]
+
+    record
+
+    expect(dir.join("regulations_gov/window-CMS-1.json").read).to eq("<html>Down for maintenance</html>")
+    expect(requests.grep(/page\[number\]=2/)).to be_empty
+  end
+
+  [ RuntimeError, Interrupt ].each do |error|
+    it "keeps nothing and raises when a request raises #{error}" do
+      failures["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] = error
+
+      expect { record }.to raise_error(error)
+      expect(dir).not_to exist
+    end
   end
 
   it "keeps a failed response and stops paging" do

@@ -16,7 +16,7 @@
       "properties": {
         "key": { "type": "string", "examples": ["CMS-2026-3533", "CMS_FRDOC_0001:2026-24024"] },
         "agency": { "enum": ["CMS", "FDA"] },
-        "title": { "type": "string" },
+        "title": { "type": ["string", "null"] },
         "status": { "enum": ["agreed", "hour_differs", "conflict", "single_source", "no_date", "closed", "retired"] },
         "rule": { "type": "string", "pattern": "^D[1-7]$" },
         "plan_closes_at": { "type": ["string", "null"], "format": "date-time" },

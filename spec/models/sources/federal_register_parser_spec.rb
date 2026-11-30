@@ -55,6 +55,20 @@ RSpec.describe Sources::FederalRegisterParser do
     expect { parse(result.except("dates")) }.to raise_error(Sources::Malformed, /dates/)
   end
 
+  it "raises Malformed when results is null" do
+    expect { described_class.call({ "results" => nil }.to_json) }.to raise_error(Sources::Malformed)
+  end
+
+  it "raises Malformed when the body is a list" do
+    expect { described_class.call("[]") }.to raise_error(Sources::Malformed)
+  end
+
+  { document_number: nil, agencies: nil, comments_close_on: "December 15" }.each do |field, value|
+    it "raises Malformed when a result's #{field} is #{value.inspect}" do
+      expect { parse(result(field => value)) }.to raise_error(Sources::Malformed)
+    end
+  end
+
   it "raises Malformed when the body is not JSON" do
     expect { described_class.call('{"count": 1, "results": [') }.to raise_error(Sources::Malformed)
   end

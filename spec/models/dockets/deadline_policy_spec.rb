@@ -139,6 +139,33 @@ RSpec.describe Dockets::DeadlinePolicy do
       expected: result("hour_differs", "D6", [ "2026-21420", "2026-12-15T22:00:00Z", "instant" ])
     },
     {
+      name: "D6: a Regulations.gov instant earlier than the Federal Register's is the plan (injected)",
+      now: "2026-11-28T23:00:00Z",
+      links: [
+        link("CMS-2026-3533-0002", "regulations_gov", "2026-12-15T21:00:00Z"),
+        link("2026-21420", "federal_register", "2026-12-15T22:00:00Z")
+      ],
+      expected: result("hour_differs", "D6", [ "CMS-2026-3533-0002", "2026-12-15T21:00:00Z", "instant" ])
+    },
+    {
+      name: "D2 tie: among the latest past instants the Federal Register is the plan, whatever the claim ids (injected)",
+      now: "2026-12-30T12:00:00Z",
+      links: [
+        link("a-regulations-gov-claim", "regulations_gov", "2026-12-29T04:59:59Z"),
+        link("z-federal-register-claim", "federal_register", "2026-12-29T04:59:59Z", precision: "day")
+      ],
+      expected: result("closed", "D2", [ "z-federal-register-claim", "2026-12-29T04:59:59Z", "day" ])
+    },
+    {
+      name: "D3 tie within one source: the lower claim id is the plan (injected)",
+      now: "2026-11-28T23:00:00Z",
+      links: [
+        link("CMS-2026-3533-0007", "regulations_gov", "2026-12-16T04:59:59Z"),
+        link("CMS-2026-3533-0002", "regulations_gov", "2026-12-16T04:59:59Z")
+      ],
+      expected: result("single_source", "D4", [ "CMS-2026-3533-0002", "2026-12-16T04:59:59Z", "instant" ])
+    },
+    {
       name: "D7: FDA-2026-D-11783 at 3:20 p.m. Eastern on November 27",
       now: "2026-11-27T20:20:00Z",
       links: [

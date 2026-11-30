@@ -76,6 +76,23 @@ RSpec.describe "Database constraints" do
       expect { fetch.update_columns(status: "failed") }.to raise_error(ActiveRecord::StatementInvalid, /status can only move/)
     end
 
+    it "refuses malformed to become regressed" do
+      fetch = insert
+      fetch.update_columns(status: "malformed")
+
+      expect { fetch.update_columns(status: "regressed") }.to raise_error(ActiveRecord::StatementInvalid, /status can only move/)
+    end
+
+    it "refuses applied_at on a fetch that is not ok" do
+      expect { insert(status: "failed", body: nil, body_sha256: nil, applied_at: fetched_at) }.to raise_error(ActiveRecord::CheckViolation, /fetches_applied_when_ok/)
+    end
+
+    it "refuses an applied fetch becoming malformed" do
+      fetch = insert(applied_at: fetched_at)
+
+      expect { fetch.update_columns(status: "malformed") }.to raise_error(ActiveRecord::CheckViolation, /fetches_applied_when_ok/)
+    end
+
     it "allows ok to become malformed or regressed" do
       expect { insert.update_columns(status: "malformed") }.not_to raise_error
       expect { insert.update_columns(status: "regressed") }.not_to raise_error
@@ -123,8 +140,24 @@ RSpec.describe "Database constraints" do
       expect { insert(closes_precision: nil) }.to raise_error(ActiveRecord::CheckViolation, /claims_closes_at_with_precision/)
     end
 
+    it "refuses a precision without a closing time" do
+      expect { insert(closes_at: nil) }.to raise_error(ActiveRecord::CheckViolation, /claims_closes_at_with_precision/)
+    end
+
     it "refuses a day-precision close that is not 11:59:59 p.m. Eastern" do
       expect { insert(closes_at: Time.utc(2026, 12, 16, 0)) }.to raise_error(ActiveRecord::CheckViolation, /claims_day_closes_at_end_of_day/)
+    end
+
+    it "refuses a day-precision close a microsecond before midnight Eastern" do
+      expect { insert(closes_at: Time.utc(2026, 12, 16, 4, 59, Rational(59_999_999, 1_000_000))) }.to raise_error(ActiveRecord::CheckViolation, /claims_day_closes_at_end_of_day/)
+    end
+
+    it "accepts a day-precision close at 11:59:59 p.m. Eastern Daylight Time" do
+      expect { insert(closes_at: Time.utc(2026, 7, 16, 3, 59, 59)) }.not_to raise_error
+    end
+
+    it "refuses a modify time later than the fetch time" do
+      expect { insert(provider_modified_at: fetch.fetched_at + 1.second) }.to raise_error(ActiveRecord::CheckViolation, /claims_modified_by_fetch/)
     end
 
     it "refuses an unknown closing note" do
@@ -163,11 +196,23 @@ RSpec.describe "Database constraints" do
     end
 
     it "refuses a plan without a precision" do
-      expect { docket(plan_closes_at: Time.utc(2026, 12, 15, 22)) }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_with_precision/)
+      expect { docket(plan_claim_id: claim.id, plan_closes_at: Time.utc(2026, 12, 15, 22)) }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_with_precision/)
+    end
+
+    it "refuses a precision without a plan" do
+      expect { docket(plan_precision: "instant") }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_with_precision/)
     end
 
     it "refuses an unknown plan precision" do
-      expect { docket(plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "hour") }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_precision/)
+      expect { docket(plan_claim_id: claim.id, plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "hour") }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_precision/)
+    end
+
+    it "refuses a plan claim without a planned instant" do
+      expect { docket(plan_claim_id: claim.id) }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_claim_with_instant/)
+    end
+
+    it "refuses a planned instant without a plan claim" do
+      expect { docket(plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "instant") }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_claim_with_instant/)
     end
 
     it "refuses a retired docket that names no successor" do
@@ -181,7 +226,7 @@ RSpec.describe "Database constraints" do
     end
 
     it "refuses a plan claim that does not exist" do
-      expect { docket(plan_claim_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+      expect { docket(plan_claim_id: 0, plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "instant") }.to raise_error(ActiveRecord::InvalidForeignKey)
     end
 
     it "refuses a successor docket that does not exist" do
@@ -217,7 +262,7 @@ RSpec.describe "Database constraints" do
     end
 
     it "refuses deleting a claim that a docket plans against" do
-      docket(plan_claim_id: claim.id)
+      docket(plan_claim_id: claim.id, plan_closes_at: Time.utc(2026, 12, 15, 22), plan_precision: "instant")
 
       expect { claim.delete }.to raise_error(ActiveRecord::StatementInvalid, /RestrictViolation/)
     end

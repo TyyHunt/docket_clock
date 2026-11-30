@@ -1,7 +1,5 @@
 module Dockets
   class Apply
-    Result = Data.define(:applied, :unchanged, :refused)
-
     UPSERT = <<~SQL
       INSERT INTO claims (
         source, source_id, agency, rg_docket_id, fr_document_number, title, document_type, subtype,
@@ -36,7 +34,6 @@ module Dockets
     def initialize(fetch, claim_data)
       @fetch = fetch
       @claim_data = claim_data
-      @opened = []
     end
 
     def call
@@ -59,42 +56,44 @@ module Dockets
 
       if matches.any? && matches.all? { |row| older?(row, stored) }
         @fetch.update!(status: "regressed")
-        return Result.new(applied: [], unchanged: 0, refused: 0)
+        return
       end
 
       applied = upsert(rows)
       place(Claim.where(id: applied.values).order(:source_id))
       skipped = rows.reject { |row| applied.key?(key(row)) }
-      result = Result.new(
-        applied: applied.values,
-        unchanged: skipped.count { |row| pair(row) == stored[key(row)] },
-        refused: skipped.count { |row| older?(row, stored) }
-      )
       @fetch.update!(
         applied_at: @now,
         records_seen: @claim_data.size,
-        records_applied: result.applied.size,
-        records_unchanged: result.unchanged,
-        records_refused: result.refused
+        records_applied: applied.size,
+        records_unchanged: skipped.count { |row| pair(row) == stored[key(row)] },
+        records_refused: skipped.count { |row| older?(row, stored) }
       )
-      result
     end
 
     def place(claims)
-      claims.flat_map { |claim| link(claim) }.uniq.each { |docket| evaluate(docket) }
+      touched = claims.flat_map { |claim| link(claim) }
+      passed = Docket.where(plan_closes_at: ..@now).where.not(status: %w[closed retired])
+      (touched + passed.to_a).uniq.each { |docket| evaluate(docket) }
     end
 
     def link(claim)
       return link_by_number(claim) if claim.source == "federal_register"
 
       docket_key = docket_key_for(claim)
-      return [] unless docket_key
+      docket = Docket.find_by(key: docket_key) || open_docket(docket_key, claim) if docket_key
+      left = DocketClaim.where(claim: claim, link_method: "rg_docket").where.not(docket_id: docket&.id)
+      dockets = Docket.where(id: left.select(:docket_id)).to_a
+      left.delete_all
+      attach(docket, claim, "rg_docket") if docket
+      (dockets + [ docket ]).compact.each { |held| link_cited(held) }
+    end
 
-      docket = Docket.find_by(key: docket_key) || open_docket(docket_key, claim)
-      attach(docket, claim, "rg_docket")
-      waiting = Claim.find_by(source: "federal_register", source_id: claim.fr_document_number)
-      attach(docket, waiting, "fr_doc_num") if waiting
-      [ docket ]
+    def link_cited(docket)
+      numbers = Claim.where(id: docket.docket_claims.where(link_method: "rg_docket").select(:claim_id)).select(:fr_document_number)
+      cited = Claim.where(source: "federal_register", source_id: numbers)
+      docket.docket_claims.where(link_method: "fr_doc_num").where.not(claim_id: cited.select(:id)).delete_all
+      cited.each { |claim| attach(docket, claim, "fr_doc_num") }
     end
 
     def link_by_number(claim)
@@ -109,9 +108,7 @@ module Dockets
     end
 
     def open_docket(docket_key, claim)
-      docket = Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
-      @opened << docket.id
-      docket
+      Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
     end
 
     def attach(docket, claim, link_method)
@@ -119,7 +116,7 @@ module Dockets
     end
 
     def evaluate(docket)
-      previous = @opened.include?(docket.id) ? { status: nil, plan_closes_at: nil } : { status: docket.status, plan_closes_at: docket.plan_closes_at }
+      previous = docket.evaluated_at ? { status: docket.status, plan_closes_at: docket.plan_closes_at } : { status: nil, plan_closes_at: nil }
       links = docket.docket_claims.includes(:claim)
       result = DeadlinePolicy.call(links.map { |link| policy_link(link.claim) }, now: @now)
       links.each { |link| link.update!(set_aside_reason: result.set_asides[link.claim_id]) }

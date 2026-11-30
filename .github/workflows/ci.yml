@@ -5,9 +5,13 @@ on:
   push:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   ci:
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
 
     services:
       postgres:
@@ -44,6 +48,9 @@ jobs:
           mv db/structure.sql "$RUNNER_TEMP/structure.sql"
           bin/rails db:create db:migrate
           diff -u "$RUNNER_TEMP/structure.sql" db/structure.sql
+
+      - name: Check that Chrome is installed, so the browser specs cannot skip
+        run: google-chrome --version
 
       - name: Run bin/ci
         run: bin/ci

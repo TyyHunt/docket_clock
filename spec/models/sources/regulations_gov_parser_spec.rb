@@ -77,6 +77,26 @@ RSpec.describe Sources::RegulationsGovParser do
     expect { parse(document(commentEndDate: "12/16/2026")) }.to raise_error(Sources::Malformed)
   end
 
+  it "raises Malformed when data is null" do
+    expect { described_class.call({ "data" => nil, "meta" => {} }.to_json) }.to raise_error(Sources::Malformed)
+  end
+
+  it "raises Malformed when the body is a list" do
+    expect { described_class.call("[]") }.to raise_error(Sources::Malformed)
+  end
+
+  it "raises Malformed when a document's id is null" do
+    expect { parse(document(id: nil)) }.to raise_error(Sources::Malformed, /id/)
+  end
+
+  it "raises Malformed when a document's attributes are null" do
+    expect { parse(document.merge("attributes" => nil)) }.to raise_error(Sources::Malformed)
+  end
+
+  it "raises Malformed when a document's agencyId is null" do
+    expect { parse(document(agencyId: nil)) }.to raise_error(Sources::Malformed, /agencyId/)
+  end
+
   it "raises Malformed when the body is not JSON" do
     expect { described_class.call('{"data": [') }.to raise_error(Sources::Malformed)
   end

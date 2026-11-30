@@ -13,12 +13,12 @@ module Sources
 
     def call
       today = Dockets::Clock.now.in_time_zone.to_date.iso8601
-      outcomes = []
       Rails.application.config_for(:agencies).each do |agency, slug|
-        outcomes << window(agency.to_s, slug, today)
-        return if outcomes.last == "rate_limited"
+        window(agency.to_s, slug, today)
+        return if @fetches.last.status == "rate_limited"
       end
-      raise Unavailable, "#{@source} window had a failed request" if outcomes.include?("failed")
+      unfinished = @fetches.any? { |fetch| fetch.status == "failed" || (fetch.status == "ok" && fetch.applied_at.nil?) }
+      raise Unavailable, "#{@source} window had a failed or unapplied read" if unfinished
     ensure
       log
     end
@@ -33,12 +33,13 @@ module Sources
         fetch = Fetch.record(**attributes, response: response)
         @fetches << fetch
         apply(fetch) if fetch.status == "ok"
-        return fetch.status unless %w[ok unchanged].include?(fetch.status) && Requests.full_page?(@source, response.body)
+        break unless %w[ok unchanged].include?(fetch.status) && Requests.full_page?(@source, response.body)
       rescue *Transport::Live::NETWORK_ERRORS => error
         @fetches << Fetch.record_error(**attributes, error: error)
-        return "failed"
+        break
+      rescue ActiveRecord::LockWaitTimeout
+        break
       end
-      "ok"
     end
 
     def apply(fetch)
@@ -49,9 +50,10 @@ module Sources
 
     def log
       statuses = @fetches.map(&:status)
+      counts = %w[ok unchanged malformed regressed rate_limited failed].map { |status| "#{status}=#{statuses.count(status)}" }
       Rails.logger.info(
-        "sync #{@source} #{@mode}: requests=#{@fetches.size} ok=#{statuses.count("ok")} unchanged=#{statuses.count("unchanged")} " \
-        "failed=#{statuses.count("failed")} applied=#{@fetches.sum(&:records_applied)} refused=#{@fetches.sum(&:records_refused)}"
+        "sync #{@source} #{@mode}: requests=#{@fetches.size} #{counts.join(" ")} " \
+        "applied=#{@fetches.sum(&:records_applied)} refused=#{@fetches.sum(&:records_refused)}"
       )
     end
   end
