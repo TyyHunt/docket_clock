@@ -17,7 +17,7 @@ module Claims
     Dockets::ClaimData.new(
       source: "federal_register", source_id: number, agency: "CMS", rg_docket_id: nil, fr_document_number: number,
       title: "Medicare Program; Proposed Rule", document_type: "Proposed Rule", subtype: nil, starts_at: nil,
-      closes_at: closes_at, closes_precision: precision, closes_raw: closes_at.to_date.iso8601, closes_note: nil, withdrawn: false, provider_modified_at: nil
+      closes_at: closes_at, closes_precision: precision, closes_raw: closes_at.in_time_zone("America/New_York").to_date.iso8601, closes_note: nil, withdrawn: false, provider_modified_at: nil
     ).with(**changes)
   end
 end

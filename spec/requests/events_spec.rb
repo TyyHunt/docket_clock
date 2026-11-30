@@ -54,10 +54,30 @@ RSpec.describe "Change feed page", type: :request do
     get "/events"
 
     expect(html).to have_no_css("#lag")
-    expect(html).to have_link("Sign in", href: "/session/new")
+    expect(html).to have_text("Sign in to see how far behind your tokens are.")
   end
 
-  it "links the pages from every page, and offers sign-in or sign-out" do
+  it "names each page in its title, in English" do
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    pages = {
+      "/" => "Docket Clock", "/events" => "Change feed | Docket Clock",
+      "/dockets/#{Dockets::Docket.sole.id}" => "CMS-2026-3533 | Docket Clock",
+      "/session/new" => "Sign in | Docket Clock", "/passwords/new" => "Forgot your password? | Docket Clock"
+    }
+
+    titles = pages.keys.map do |path|
+      get path
+      expect(html.find("html")["lang"]).to eq("en")
+      html.find("title", visible: false).text
+    end
+    sign_in
+    get "/api_tokens"
+
+    expect(titles).to eq(pages.values)
+    expect(html.find("title", visible: false).text).to eq("API tokens | Docket Clock")
+  end
+
+  it "links the pages from the nav, and offers sign-in or sign-out" do
     get "/"
     expect(html.all("nav a").map(&:text)).to eq([ "Board", "Change feed", "Sign in" ])
 

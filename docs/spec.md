@@ -112,7 +112,7 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
    - 429: `rate_limited`, and the run stops;
    - 200 whose SHA-256 equals the last body for that `request_key` that has `applied_at`: `unchanged`;
    - any other 200: `ok` with the body, inserted before parsing.
-   A run with a failed window request, or a body left unapplied because the apply lock timed out, raises `Sources::Unavailable` after its other requests finish; `retry_on` runs the job at most 3 times in all, polynomially longer apart (ADR 0012).
+   A run with a failed window request, or a body left unapplied because the apply lock timed out or the database refused it (PostgreSQL's jsonb has no NUL character, for one), raises `Sources::Unavailable` after its other requests finish; `retry_on` runs the job at most 3 times in all, polynomially longer apart (ADR 0012).
 5. The parser returns `ClaimData`; a body or document of the wrong shape (a missing `data`, `meta` or required key, a null id or agency, a date that does not parse) marks the fetch `malformed` and applies nothing. Unknown keys are ignored. Federal Register bodies go through `PrintedHour` (section 7).
 6. `Dockets.apply`, one transaction:
    1. `SET LOCAL lock_timeout = '30s'`; `SELECT pg_advisory_xact_lock(2664015410)` (`Dockets::APPLY_LOCK_KEY`).
@@ -151,10 +151,10 @@ A `day` claim sits at 11:59:59 p.m. Eastern, the convention Regulations.gov's va
 **PrintedHour** (ADR 0007): find the sentence in `dates` that spells the `comments_close_on` date (for example "December 15, 2026") and match
 
 ```
-/(\d{1,2})(?::(\d{2}))?\s*([ap])\.m\.\s+Eastern(?:\s+(?:Standard|Daylight))?\s+Time/
+/\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.m\.\s+Eastern(?:\s+(?:Standard|Daylight))?\s+Time/
 ```
 
-Exactly one match, with no other time word in those sentences, gives an `instant` in America/New_York; the date sets the UTC offset and the zone words stay in `closes_raw`. Sentences break only before a capital letter, so "i.e. close of business" stays in its sentence. No time words: `day`. A time the pattern misses or that is ambiguous ("midnight", "12 a.m.", another zone, two times, a meeting's hours): `day` plus `time_not_read`, shown as "A time is printed but was not read". The spec corpus holds the two real 5 p.m. sentences, 2026-21954's dateless "due by November 27, 2026", and `*_injected` variants.
+Exactly one match, with no other time word in those sentences, gives an `instant` in America/New_York; the date sets the UTC offset and the zone words stay in `closes_raw`. Sentences break only before a capital letter, so "i.e. close of business" stays in its sentence, and a date split across lines still matches. No time words anywhere in `dates`: `day`. A time the pattern misses or that is ambiguous ("midnight", "12 a.m.", "13 p.m.", "P.M.", another zone, two times, a meeting's hours, or a time an abbreviation such as "U.S." splits off from the date): `day` plus `time_not_read`, shown as "A time is printed but was not read". The spec corpus holds the two real 5 p.m. sentences, 2026-21954's dateless "due by November 27, 2026", and `*_injected` variants.
 
 **Worked cases.**
 - FR 2026-21420 against CMS-2026-3533-0002: D6, plan Tuesday December 15 at 5:00 p.m. Eastern, 6 h 59 min 59 s before Regulations.gov closes.
@@ -166,33 +166,33 @@ Exactly one match, with no other time word in those sentences, gives an `instant
 
 **Event payload**: `docs/events/docket.v1.json`. Each event carries `id`, `kind`, `occurred_at`, the docket's key, status, rule, planned instant and precision, and the previous status and instant.
 
-**Feed**: `GET /api/v1/events?after=0&limit=100` (1 to 500) returns `{"events": [...], "next_after": N, "head": M}`. The `after` a token sends is stored as `api_tokens.last_event_id`, the acknowledged cursor; lag is `head` minus it.
+**Feed**: `GET /api/v1/events?after=0&limit=100` (1 to 500) returns `{"events": [...], "next_after": N, "head": M}`, reading the head first and no event past it. The `after` a token sends must be at most the head (422 otherwise) and is stored as `api_tokens.last_event_id`, the acknowledged cursor; lag is `head` minus it. A blank parameter counts as absent.
 
 **Consumer**: `bin/consumer` runs `contrib/consumer/consumer.rb` (net/http, json, fileutils). It applies an event to its local copy only when the id exceeds that docket's stored id, then writes state and cursor through a temporary file and `File.rename`, and only then asks for more. It honours `Retry-After` and backs off up to 60 seconds. Specs inject HTTP: resume after restart, replay from 0 leaves the file byte-identical, 429, a kill before the rename.
 
 **Push webhooks**: not this week (ADR 0010); first in line afterwards.
 
-**Resources** (ADR 0014): `GET /api/v1/dockets?agency=&status=&after=&limit=` (keyset on id, default 50, maximum 200), `GET /api/v1/dockets/:id` (every link's raw value, precision, method, set-aside reason and fetch id), `GET /api/v1/events`. `Api::V1::BaseController < ActionController::API`. URL-versioned, additive change only. Curl examples in `docs/api.md`.
+**Resources** (ADR 0014): `GET /api/v1/dockets?agency=&status=&after=&limit=` (keyset on id, default 50, maximum 200), `GET /api/v1/dockets/:id` (every link's raw value, precision, method, set-aside reason and fetch id), `GET /api/v1/events`. `Api::V1::BaseController < ActionController::API`. URL-versioned, additive change only. The README lists each endpoint.
 
 **Errors**: `application/problem+json` (RFC 9457), `type` `about:blank`, `title` the HTTP phrase: 401 with `WWW-Authenticate: Bearer realm="api"`; 404 (unknown record or route under `/api/v1`); 422 (bad parameter); 429 with `Retry-After: 60`.
 
 **Auth** (ADR 0015): `authenticate_with_http_token`, SHA-256 digest lookup, `revoked_at IS NULL`. Tokens are created, shown once (`Cache-Control: no-store`), listed and revoked by signed-in users.
 
-**Rate limit**: `rate_limit to: 120, within: 1.minute, by: -> { current_api_token.id }, store: RATE_LIMIT_STORE, with: -> { render_problem(429, retry_after: 60) }` with an explicit memory store, so it also fires in test.
+**Rate limit**: `rate_limit to: 120, within: 1.minute, by: -> { @api_token.id }, scope: "api/v1", store: RATE_LIMIT_STORE, with: -> { render_problem(429, retry_after: 60) }` with an explicit memory store, so it also fires in test, and one scope, so a token's endpoints share one count.
 
 ## 9. Screens
 
 1. **Board** (`/`, readable signed out).
    - Replay banner with the capture clock and Previous and Next capture (signed in, demo only).
-   - Tiles: closing today, conflicts, hour differs, claims set aside.
+   - Tiles: closing today (plan still ahead on today's Eastern date), conflicts, hour differs, claims set aside (each claim once).
    - Filters: agency select, status select, text field, Apply.
-   - Table: plan-against instant in Eastern, docket, Federal Register value, Regulations.gov value, status in words with an icon. Below it: "Federal Register only: awaiting Regulations.gov".
+   - Table: open dockets by plan-against instant, then those with no date, then closed ones. Columns: plan-against instant in Eastern, docket, Federal Register value, Regulations.gov value, status in words with an icon. Below it: "Federal Register only: awaiting Regulations.gov".
    - Right column: the "Why this date" frame and source freshness.
    - Turbo Frame `board` wraps tiles and table; the form targets it with `data-turbo-action="advance"`, so filters live in the URL.
    - Turbo Frame `why_this_date`; docket links target it with `data-turbo-action="advance"`.
    - `turbo_refreshes_with method: :morph, scroll: :preserve`: Next capture POSTs, redirects 303 to the exact current URL, and the board morphs.
    - `filter_controller`: submits the text field 300 ms after typing; selects submit through Apply or Enter; writes "N dockets shown" to a `role="status"` region outside the frame.
-   - `panel_controller`: focuses the panel heading (`tabindex="-1"`) on `turbo:frame-load`; Esc (`keydown.esc@window`) closes and returns focus to the opener found by `data-docket-id`; on `turbo:frame-missing` shows "Could not load this docket. Open its page."
+   - `panel_controller`: focuses the panel heading (`tabindex="-1"`) on `turbo:frame-load`; Esc (`keydown.esc@window`), outside a form field, restores the placeholder from a Stimulus value and returns focus to the opener found by `data-docket-id`; on `turbo:frame-missing` shows "Could not load this docket. Open its page." as an alert.
 2. **Docket page** (`/dockets/:id`): the same partial, every link with its rule, the docket's events and its fetches. Works without JavaScript.
 3. **Sources** (`/sources`): last applied read per source, 24-hour status counts, failed job executions, the last 50 fetches; a fetch page shows the first 4 KB of body and an "Injected" badge where relevant.
 4. **Change feed** (`/events`): the last 100 events, the head id, each token's acknowledged cursor and lag.
@@ -217,7 +217,7 @@ Data:
 - **Endpoint disagreement**: the list endpoint only; `docs/providers.md` records the detail read.
 
 UI:
-- **Empty**: "No dockets match FDA and Conflict. Clear filters." Before any read: "No reads yet. Run bin/demo, or wait for the sync at minute 7."
+- **Empty**: "No dockets match these filters. Clear filters." Clear filters reloads the whole page, so the form clears too. Before any docket: "No dockets yet. They appear after the first Regulations.gov read."
 - **Stale**: three hours without an applied or unchanged read raises an amber banner naming the source and its last good read; values stay, marked "as of", because an old deadline is still the best plan.
 - **Error**: the 500 page, the frame-missing message, problem+json from the API.
 - **No permission**: signed out, Next capture and `/api_tokens` redirect to sign-in with "Sign in to replay captures"; the API answers 401.
@@ -228,12 +228,12 @@ UI:
 - Rails 8.1.4.1, generated with `rails new docket_clock -d postgresql --css tailwind -T --skip-kamal`.
 - PostgreSQL 18.7 in CI on `ubuntu-24.04`; `bin/setup` requires 17 or newer.
 - Rails defaults kept: Solid Queue and Solid Cache in the primary database (ADR 0021), Propshaft, importmap, turbo-rails, stimulus-rails, tailwindcss-rails, Brakeman, bundler-audit, rubocop-rails-omakase, `config/ci.rb` with an added RSpec step.
-- Added gems, one reason each: `rspec-rails` (the stated test framework); `capybara` and `selenium-webdriver` if `-T` leaves them out (keyboard and focus specs need a real browser).
+- Added gems, one reason each: `rspec-rails` (the stated test framework); `capybara` and `selenium-webdriver` if `-T` leaves them out (keyboard and focus specs need a real browser); `bcrypt` (the authentication generator's `has_secure_password` hashes people's passwords with it; API tokens use SHA-256, ADR 0015).
 - Rejected: faraday and faraday-retry (a small transport plus `retry_on`), webmock (the live transport raises in test), factory_bot_rails (fixtures plus `ClaimData` builders), json_schemer (a plain spec against `docs/events/docket.v1.json`), packwerk (the boundary spec), circuit breakers (hourly cadence and 3 retries cap load).
 
 ## 12. The demo
 
-`bin/setup && bin/demo`, offline, on macOS, Linux and WSL2. `bin/demo` refuses to run unless `RAILS_ENV` is development and the database name ends in `_development`, prints the database it will reset, replays every capture in order through `Sources.sync` with the replay transport and the demo clock set to each capture time, leaves the clock at the last one, starts Puma and `bin/jobs` with recurring tasks off, and prints a login, a token and the consumer command.
+`bin/setup --skip-server && bin/demo`, offline, on macOS, Linux and WSL2. `bin/demo` refuses to run unless `RAILS_ENV` is development and the database name ends in `_development`, prints the database it will reset, empties every app table (people and tokens included) and the consumer's state, replays every capture in order through `Sources.sync` with the replay transport and the demo clock set to each capture time (reporting a capture that lacks a request and going on), leaves the clock at the last one, prints a login, a token and the consumer command, and starts Puma with no job worker.
 
 Five minutes:
 1. The board. 2026-21420 reads "Hour differs"; its panel quotes the printed sentence, both raw values, rule D6 and both fetches.

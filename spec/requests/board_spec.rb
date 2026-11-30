@@ -18,7 +18,7 @@ RSpec.describe "Board", type: :request do
   end
 
   it "says there are no dockets before the first read" do
-    expect(board).to have_text("No dockets yet. They appear after the first sync reads both websites.")
+    expect(board).to have_text("No dockets yet. They appear after the first Regulations.gov read.")
     expect(board).to have_no_css("table")
   end
 
@@ -71,32 +71,46 @@ RSpec.describe "Board", type: :request do
     expect(page.find("turbo-frame#why_this_date").text.squish).to eq("Choose a docket to see why its date was chosen.")
   end
 
-  it "orders dockets by plan instant, with dockets that have none last" do
+  it "orders open dockets by plan instant, then dockets with none, then closed dockets" do
     read(
+      regulations_gov("CMS-2026-3699-0001", "CMS-2026-3699", Time.utc(2026, 11, 20, 4, 59, 59)),
       regulations_gov("CMS-2026-3702-0001", "CMS-2026-3702", Time.utc(2026, 12, 20, 4, 59, 59)),
       regulations_gov("CMS-2026-3701-0001", "CMS-2026-3701", Time.utc(2026, 12, 16, 4, 59, 59)),
       regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 18, 4, 59, 59)).with(closes_at: nil, closes_precision: nil, closes_raw: nil)
     )
 
-    expect(board.all("tbody tr th").map { |cell| cell.text[/CMS-\d+-\d+/] }).to eq(%w[CMS-2026-3701 CMS-2026-3702 CMS-2026-3700])
+    expect(board.all("tbody tr th").map { |cell| cell.text[/CMS-\d+-\d+/] }).to eq(%w[CMS-2026-3701 CMS-2026-3702 CMS-2026-3700 CMS-2026-3699])
   end
 
   it "filters by agency, status and text, and keeps the chosen filters in the form" do
     read(
-      regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)),
+      regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"),
       regulations_gov("FDA-2026-D-11783-0002", "FDA-2026-D-11783", Time.utc(2026, 12, 29, 4, 59, 59), agency: "FDA", title: "Guidance for Industry"),
       regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 20, 4, 59, 59), title: "Medicaid Program; Notice")
     )
+    read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)))
 
     expect(board(agency: "FDA").all("tbody tr").map { |tr| tr.text[/\w+-2026-[\w-]+/] }).to eq([ "FDA-2026-D-11783" ])
     expect(board(q: "medicaid").all("tbody tr").map { |tr| tr.text[/\w+-2026-\d+/] }).to eq([ "CMS-2026-3700" ])
+    expect(board(q: " medicaid ").all("tbody tr").map { |tr| tr.text[/\w+-2026-\d+/] }).to eq([ "CMS-2026-3700" ])
     expect(board(q: "d-11783").all("tbody tr").map { |tr| tr.text[/\w+-2026-[\w-]+/] }).to eq([ "FDA-2026-D-11783" ])
-    expect(board(status: "single_source", agency: "CMS").all("tbody tr").size).to eq(2)
+    expect(board(status: "single_source", agency: "CMS").all("tbody tr").map { |tr| tr.text[/\w+-2026-\d+/] }).to eq([ "CMS-2026-3700" ])
+    expect(board(q: "%").all("tbody tr")).to be_empty
+    expect(board(q: "_").all("tbody tr")).to be_empty
 
     page = board(agency: "FDA", status: "single_source", q: "guidance")
     expect(page).to have_select("Agency", selected: "FDA")
     expect(page).to have_select("Status", selected: "One source")
     expect(page).to have_field("Search", with: "guidance")
+  end
+
+  it "ignores an agency or status it does not offer, and a search that is not text" do
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+
+    expect(board(agency: "EPA", status: "retired").all("tbody tr").size).to eq(1)
+    expect(board(agency: [ "CMS" ], status: { a: "conflict" }).all("tbody tr").size).to eq(1)
+    get "/", params: { q: [ "x" ] }
+    expect(response).to have_http_status(:ok)
   end
 
   it "says when no docket matches the filters" do
@@ -117,21 +131,42 @@ RSpec.describe "Board", type: :request do
     expect(board.all("dl div").map { |tile| tile.text.squish }).to eq([ "Closing today 0", "Conflicts 1", "Hour differs 1", "Claims set aside 1" ])
   end
 
+  it "counts a claim set aside on two dockets once" do
+    read(
+      regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-19913"),
+      regulations_gov("CMS-2026-3701-0001", "CMS-2026-3701", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-19913")
+    )
+    read(federal_register("2026-19913", Time.utc(2026, 12, 15, 22), withdrawn: true))
+
+    expect(board.find("dl div", text: "Claims set aside").text.squish).to eq("Claims set aside 1")
+  end
+
   {
-    "January, under Eastern Standard Time" => Time.utc(2027, 1, 14, 17),
-    "July, under Eastern Daylight Time" => Time.utc(2026, 7, 15, 16)
-  }.each do |month, noon|
-    it "counts a docket closing at 11:59:59 p.m. Eastern as closing today, and one at midnight as not, in #{month}" do
-      travel_to(noon)
-      today = noon.in_time_zone("America/New_York")
+    "11:30 p.m. in January, under Eastern Standard Time" => Time.utc(2027, 1, 15, 4, 30),
+    "12:30 a.m. in January, under Eastern Standard Time" => Time.utc(2027, 1, 15, 5, 30),
+    "11:30 p.m. in July, under Eastern Daylight Time" => Time.utc(2026, 7, 16, 3, 30),
+    "12:30 a.m. in July, under Eastern Daylight Time" => Time.utc(2026, 7, 16, 4, 30)
+  }.each do |moment, now|
+    it "counts only a docket still closing on today's Eastern date at #{moment}" do
+      travel_to(now)
+      today = now.in_time_zone("America/New_York")
       read(
         regulations_gov("CMS-2026-3701-0001", "CMS-2026-3701", today.change(hour: 23, min: 59, sec: 59)),
         regulations_gov("CMS-2026-3702-0001", "CMS-2026-3702", today.tomorrow.beginning_of_day),
-        regulations_gov("CMS-2026-3703-0001", "CMS-2026-3703", today.change(hour: 9))
+        regulations_gov("CMS-2026-3703-0001", "CMS-2026-3703", today.tomorrow.change(hour: 9)),
+        regulations_gov("CMS-2026-3704-0001", "CMS-2026-3704", today.yesterday.change(hour: 23, min: 59, sec: 59))
       )
 
       expect(board.find("dl div", text: "Closing today").text.squish).to eq("Closing today 1")
     end
+  end
+
+  it "stops counting a docket as closing today once its plan has passed, before a sync closes it" do
+    travel_to(Time.utc(2026, 12, 15, 13))
+    read(regulations_gov("CMS-2026-3701-0001", "CMS-2026-3701", Time.utc(2026, 12, 15, 14)))
+    travel_to(Time.utc(2026, 12, 15, 19))
+
+    expect(board.find("dl div", text: "Closing today").text.squish).to eq("Closing today 0")
   end
 
   describe "freshness" do

@@ -33,7 +33,7 @@
   <div class="mt-6 2xl:grid 2xl:grid-cols-5 2xl:gap-8">
     <%= turbo_frame_tag "board", class: "block 2xl:col-span-3" do %>
       <% if @board.empty? %>
-        <p>No dockets yet. They appear after the first sync reads both websites.</p>
+        <p>No dockets yet. They appear after the first Regulations.gov read.</p>
       <% else %>
         <dl class="grid grid-cols-2 gap-4 sm:grid-cols-4">
           <div class="border rounded p-3"><dt>Closing today</dt> <dd class="text-xl font-bold"><%= @board.closing_today %></dd></div>
@@ -44,7 +44,7 @@
 
         <% dockets = @board.dockets.to_a %>
         <% if dockets.empty? %>
-          <p class="mt-6">No dockets match these filters. <%= link_to "Clear filters", root_path, class: "underline", data: { turbo_action: "advance" } %></p>
+          <p class="mt-6">No dockets match these filters. <%= link_to "Clear filters", root_path, class: "underline", data: { turbo_frame: "_top" } %></p>
         <% else %>
           <table class="mt-6 w-full text-left">
             <caption class="text-left font-semibold">Dockets by the time to plan against</caption>
@@ -89,8 +89,9 @@
     <% end %>
 
     <aside class="mt-8 2xl:mt-0 2xl:col-span-2">
-      <%= turbo_frame_tag "why_this_date", data: { controller: "panel", action: "turbo:frame-load->panel#focus keydown.esc@window->panel#close turbo:frame-missing->panel#missing" } do %>
-        <p>Choose a docket to see why its date was chosen.</p>
+      <% placeholder = "Choose a docket to see why its date was chosen." %>
+      <%= turbo_frame_tag "why_this_date", data: { controller: "panel", panel_placeholder_value: placeholder, action: "turbo:frame-load->panel#focus keydown.esc@window->panel#close turbo:frame-missing->panel#missing" } do %>
+        <p><%= placeholder %></p>
       <% end %>
 
       <h2 class="mt-8 font-semibold">Sources</h2>

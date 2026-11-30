@@ -61,7 +61,7 @@ RSpec.describe "Docket page", type: :request do
   end
 
   it "lists the docket's events and the fetches behind its claims" do
-    first = read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
     travel_to(Time.utc(2026, 11, 29, 2))
     second = read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 23, 4, 59, 59), provider_modified_at: Time.utc(2026, 11, 29, 1)))
 
@@ -72,7 +72,16 @@ RSpec.describe "Docket page", type: :request do
       "Nov 28, 2026, 9:00 p.m.: deadline changed, One source, plan Dec 22, 2026, 11:59:59 p.m."
     ])
     expect(page.all("#fetches li").map { |item| item.text.squish }).to eq([ "Fetch #{second.id}: Regulations.gov window, read Nov 28, 2026, 9:00 p.m., ok" ])
-    expect(first.id).not_to eq(second.id)
+  end
+
+  it "reads the fetches' columns it shows, not their bodies" do
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    queries = []
+    collect = ->(*, payload) { queries << payload[:sql] }
+
+    ActiveSupport::Notifications.subscribed(collect, "sql.active_record") { page_for("CMS-2026-3533") }
+
+    expect(queries.grep(/FROM "fetches"/)).to contain_exactly(satisfy { |sql| !sql.include?('"fetches".*') && !sql.include?("body") })
   end
 
   it "answers 404 for a docket that does not exist" do

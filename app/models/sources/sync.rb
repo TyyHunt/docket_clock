@@ -37,7 +37,7 @@ module Sources
       rescue *Transport::Live::NETWORK_ERRORS => error
         @fetches << Fetch.record_error(**attributes, error: error)
         break
-      rescue ActiveRecord::LockWaitTimeout
+      rescue ActiveRecord::StatementInvalid
         break
       end
     end

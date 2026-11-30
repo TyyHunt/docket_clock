@@ -8,7 +8,7 @@ The demo freezes time across Puma and the Solid Queue process, which Rails test 
 
 ## Decision
 
-Dockets::Clock.now reads a demo_clock settings row when present, else Time.current; DeadlinePolicy, Apply, jobs, the banner and views all use it, and nothing in app code calls travel_to. bin/demo writes the row, turns recurring tasks off, and refuses to run unless RAILS_ENV is development and the database name ends in _development, printing the database it will reset. Pure classes take now: explicitly; system and job specs use travel_to blocks.
+Dockets::Clock.now reads a demo_clock settings row when present, else Time.current; DeadlinePolicy, Apply, jobs, the banner and views all use it, and nothing in app code calls travel_to. bin/demo writes the row, starts no job worker, and refuses to run unless RAILS_ENV is development and the database name ends in _development, printing the database it will reset. Pure classes take now: explicitly; specs use travel_to, which TimeHelpers undoes after each example.
 
 ## Alternatives rejected
 

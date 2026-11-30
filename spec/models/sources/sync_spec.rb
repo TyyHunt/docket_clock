@@ -152,6 +152,19 @@ RSpec.describe Sources::Sync do
     expect(Sources::Fetch.order(:id).pluck(:applied_at)).to eq([ nil, Time.utc(2026, 11, 28, 23) ])
   end
 
+  it "goes on to the next agency when the database refuses a body's records, then raises Unavailable with the body still unapplied" do
+    responses[federal_register_window("centers-for-medicare-medicaid-services")] = [ 200, {}, { results: [
+      { document_number: "2026-21420", title: "Notice\u0000", type: "Notice", agencies: [ { slug: "centers-for-medicare-medicaid-services" } ], comments_close_on: "2026-12-15", dates: nil }
+    ] }.to_json ]
+
+    expect { sync("federal_register") }.to raise_error(Sources::Unavailable)
+    expect(stored).to eq([
+      [ federal_register_window("centers-for-medicare-medicaid-services"), "ok" ],
+      [ federal_register_window("food-and-drug-administration"), "ok" ]
+    ])
+    expect(Sources::Fetch.order(:id).pluck(:applied_at)).to eq([ nil, Time.utc(2026, 11, 28, 23) ])
+  end
+
   it "stops the run when the provider rate-limits it" do
     responses[regulations_gov_window("CMS")] = [ 429, {}, '{"error":{"code":"OVER_RATE_LIMIT"}}' ]
 

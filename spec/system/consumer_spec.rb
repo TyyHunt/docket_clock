@@ -4,11 +4,10 @@ require_relative "../../contrib/consumer/consumer"
 RSpec.describe "The feed consumer", type: :system do
   fixtures :users
 
-  it "reads the app's feed over HTTP into its state file, and resumes from its cursor" do
+  it "reads the app's feed over HTTP into its state file, and acknowledges its cursor" do
     travel_to(Time.utc(2026, 11, 28, 23))
     read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
     _token, secret = ApiToken.issue(user: users(:demo), name: "Consumer")
-    visit "/"
     server = Capybara.current_session.server
     state_path = File.join(Dir.mktmpdir, "state.json")
     out = StringIO.new

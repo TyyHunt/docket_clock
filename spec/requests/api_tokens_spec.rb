@@ -22,6 +22,7 @@ RSpec.describe "API tokens", type: :request do
 
     expect(response).to have_http_status(:created)
     expect(response.headers["Cache-Control"]).to eq("no-store")
+    expect(html).to have_css('meta[name="turbo-cache-control"][content="no-cache"]', visible: false)
     secret = html.find("[data-token]").text
     expect(secret).to match(/\A[A-Za-z0-9_-]{43}\z/)
     expect(ApiToken.sole).to have_attributes(user: users(:demo), name: "Consumer on my laptop", token_digest: Digest::SHA256.hexdigest(secret))
@@ -56,6 +57,26 @@ RSpec.describe "API tokens", type: :request do
     expect(token.reload.revoked_at).to eq(Time.utc(2026, 11, 28, 23))
     get "/api_tokens"
     expect(html.find("tbody tr").text.squish).to eq("Consumer Nov 28, 2026, 6:00 p.m. Never Revoked Nov 28, 2026, 6:00 p.m.")
+  end
+
+  it "keeps the first revocation time when a token is revoked again" do
+    travel_to(Time.utc(2026, 11, 28, 23))
+    token, = ApiToken.issue(user: users(:demo), name: "Consumer")
+    delete "/api_tokens/#{token.id}"
+    travel_to(Time.utc(2026, 11, 29, 1))
+
+    delete "/api_tokens/#{token.id}"
+
+    expect(response).to redirect_to("/api_tokens")
+    expect(token.reload.revoked_at).to eq(Time.utc(2026, 11, 28, 23))
+  end
+
+  it "dates a new token by the app's clock, as it dates use and revocation" do
+    Dockets::Setting.upsert({ id: 1, demo_clock: Time.utc(2026, 11, 27, 12) })
+
+    post "/api_tokens", params: { api_token: { name: "Consumer" } }
+
+    expect(ApiToken.sole.created_at).to eq(Time.utc(2026, 11, 27, 12))
   end
 
   it "cannot revoke another person's token" do

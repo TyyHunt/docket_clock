@@ -71,15 +71,29 @@ RSpec.describe Consumer do
     expect(state).to include("cursor" => 7)
   end
 
-  it "replays from 0 without changing a byte of its state file" do
+  it "replays from cursor 0 without changing its copy" do
     consumer.run(once: true)
-    before = File.binread(state_path)
+    dockets = state["dockets"]
+    File.write(state_path, JSON.generate(state.merge("cursor" => 0)))
     out.string = +""
 
-    consumer.run(once: true, from: 0)
+    consumer.run(once: true)
 
-    expect(File.binread(state_path)).to eq(before)
+    expect(state).to eq("cursor" => 4, "dockets" => dockets)
     expect(out.string).to eq("")
+  end
+
+  it "writes its state only when a page brings events" do
+    renames = 0
+    counting = lambda do |from, to|
+      renames += 1
+      File.rename(from, to)
+    end
+
+    consumer(rename: counting).run(once: true)
+    consumer(rename: counting).run(once: true)
+
+    expect(renames).to eq(2)
   end
 
   it "keeps its old state when killed before the rename, and reaches the same state after a restart" do
@@ -129,6 +143,35 @@ RSpec.describe Consumer do
 
     expect(sleeps).to eq([ 1, 2, 4, 8, 16, 32, 60 ])
     expect(state).to include("cursor" => 4)
+  end
+
+  it "backs off after a TLS error or a malformed status line" do
+    calls = 0
+    http = lambda do |uri, token|
+      calls += 1
+      raise OpenSSL::SSL::SSLError if calls == 1
+      raise Net::HTTPBadResponse if calls == 2
+
+      feed_http.call(uri, token)
+    end
+
+    consumer(http: http).run(once: true)
+
+    expect(sleeps).to eq([ 1, 2 ])
+    expect(state).to include("cursor" => 4)
+  end
+
+  it "stops when the server redirects, since the URL is not the app's" do
+    calls = 0
+    http = lambda do |uri, token|
+      calls += 1
+      next [ 302, { "location" => "https://localhost:3000/" }, "" ] if calls == 1
+
+      feed_http.call(uri, token)
+    end
+
+    expect { consumer(http: http).run(once: true) }
+      .to raise_error(RuntimeError, "The server answered 302; check DOCKET_CLOCK_TOKEN and DOCKET_CLOCK_URL.")
   end
 
   it "stops when the server refuses its token" do

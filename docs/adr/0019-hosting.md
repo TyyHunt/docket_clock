@@ -8,7 +8,7 @@ Ty's direction on his last portfolio project was a public GitHub repository firs
 
 ## Decision
 
-rails new ... --skip-kamal. A public GitHub repository whose bin/setup && bin/demo runs offline from recordings. The generated Dockerfile stays. Hosting is Ty's decision after day 7.
+rails new ... --skip-kamal. A public GitHub repository whose bin/setup --skip-server && bin/demo runs offline from recordings. The generated Dockerfile stays. Hosting is Ty's decision after day 7.
 
 ## Alternatives rejected
 

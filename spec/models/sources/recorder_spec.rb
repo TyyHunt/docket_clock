@@ -129,6 +129,23 @@ RSpec.describe Sources::Recorder do
     expect(requests.grep(/page\[number\]=2/)).to be_empty
   end
 
+  it "keeps a 200 whose JSON has another shape, and stops reading that list" do
+    responses[federal_register_window] = [ 200, {}, '{"results":null}' ]
+    responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] = [ 200, {}, '{"data":["x",1]}' ]
+
+    record
+
+    expect(dir.join("federal_register/window-CMS-1.json").read).to eq('{"results":null}')
+    expect(dir.join("regulations_gov/window-CMS-1.json").read).to eq('{"data":["x",1]}')
+  end
+
+  it "keeps nothing and raises when the terminal closes" do
+    failures[federal_register_window] = SignalException.new("HUP")
+
+    expect { record }.to raise_error(SignalException)
+    expect(dir).not_to exist
+  end
+
   [ RuntimeError, Interrupt ].each do |error|
     it "keeps nothing and raises when a request raises #{error}" do
       failures["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-28&page[size]=250&page[number]=1"] = error

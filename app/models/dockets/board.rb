@@ -14,11 +14,11 @@ module Dockets
     end
 
     def dockets
-      @dockets.includes(docket_claims: :claim).order(:plan_closes_at, :key)
+      @dockets.includes(docket_claims: :claim).order(Arel.sql("dockets.status = 'closed'"), :plan_closes_at, :key)
     end
 
     def closing_today
-      @dockets.where.not(status: "closed").closing_on(now.in_time_zone("America/New_York").to_date).count
+      @dockets.where("plan_closes_at > ?", now).closing_on(now.in_time_zone("America/New_York").to_date).count
     end
 
     def count(status)
@@ -26,7 +26,7 @@ module Dockets
     end
 
     def set_aside
-      DocketClaim.where(docket_id: @dockets.select(:id)).where.not(set_aside_reason: nil).count
+      DocketClaim.where(docket_id: @dockets.select(:id)).where.not(set_aside_reason: nil).distinct.count(:claim_id)
     end
 
     def awaiting

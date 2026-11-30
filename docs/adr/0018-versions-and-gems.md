@@ -1,4 +1,4 @@
-# ADR 0018: Current versions, Rails defaults, three added gems
+# ADR 0018: Current versions, Rails defaults, four added gems
 
 Status: Accepted 2026-11-28.
 

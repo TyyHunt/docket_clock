@@ -15,7 +15,8 @@ class ApiTokensController < ApplicationController
   end
 
   def destroy
-    Current.user.api_tokens.find(params[:id]).update!(revoked_at: Dockets::Clock.now)
+    token = Current.user.api_tokens.find(params[:id])
+    token.update!(revoked_at: token.revoked_at || Dockets::Clock.now)
     redirect_to api_tokens_path, status: :see_other
   end
 end

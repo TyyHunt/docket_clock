@@ -6,16 +6,14 @@ unless Demo.allowed?(Rails.env, database)
   abort "bin/demo empties its database, so it runs only in development on a database whose name ends in _development, not #{Rails.env} on #{database}."
 end
 
-puts "Emptying #{database}: its fetches, claims, dockets, links, events and settings, and the consumer's saved state."
-ActiveRecord::Base.with_connection do |connection|
-  connection.execute("TRUNCATE events, docket_claims, dockets, claims, fetches, settings RESTART IDENTITY CASCADE")
-end
-FileUtils.rm_f(Rails.root.join("tmp/consumer/state.json"))
-Demo.new.replay
+puts "Emptying #{database}: its people, tokens, fetches, claims, dockets, links, events and settings, and the consumer's saved state."
+demo = Demo.new
+demo.reset(Rails.root.join("tmp/consumer/state.json"))
+demo.replay
 Rails.application.load_seed
 _token, secret = ApiToken.issue(user: User.find_by!(email_address: "demo@example.com"), name: "bin/demo")
 puts "Sign in as demo@example.com with the password docket-clock-demo."
 puts "In another terminal, follow the change feed: DOCKET_CLOCK_TOKEN=#{secret} bin/consumer"
 puts "Starting the app at http://localhost:3000 with the clock at the last capture. No job runs, so nothing is read live."
 $stdout.flush
-exec "bin/rails", "server"
+exec({ "SOLID_QUEUE_IN_PUMA" => nil }, Rails.root.join("bin/rails").to_s, "server")

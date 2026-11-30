@@ -5,7 +5,7 @@ class ApiToken < ApplicationRecord
 
   def self.issue(user:, name:)
     secret = SecureRandom.urlsafe_base64(32)
-    [ create!(user: user, name: name, token_digest: digest(secret)), secret ]
+    [ create!(user: user, name: name, token_digest: digest(secret), created_at: Dockets::Clock.now), secret ]
   end
 
   def self.authenticate(secret)

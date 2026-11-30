@@ -21,7 +21,7 @@ Status of every record: accepted 2026-11-28. Format after Michael Nygard's ADRs:
 | [0015](0015-authentication.md) | Generator sessions for people, digested bearer tokens for programs |
 | [0016](0016-hotwire.md) | Two frames, morph refresh, two Stimulus controllers |
 | [0017](0017-tests.md) | Test-first slices on recorded real responses |
-| [0018](0018-versions-and-gems.md) | Current versions, Rails defaults, three added gems |
+| [0018](0018-versions-and-gems.md) | Current versions, Rails defaults, four added gems |
 | [0019](0019-hosting.md) | No hosting this week |
 | [0020](0020-structure-sql.md) | Schema format is structure.sql |
 | [0021](0021-one-database.md) | Solid Queue lives in the primary database |

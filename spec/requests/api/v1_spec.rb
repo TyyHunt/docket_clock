@@ -79,13 +79,54 @@ RSpec.describe "API v1", type: :request do
       expect(json).to eq("events" => [], "next_after" => ids[2], "head" => ids[2])
     end
 
-    [ { after: -1 }, { after: "abc" }, { limit: 0 }, { limit: 501 }, { limit: "1.5" } ].each do |params|
+    [ { after: -1 }, { after: "abc" }, { after: "9223372036854775808" }, { limit: 0 }, { limit: 501 }, { limit: "1.5" } ].each do |params|
       it "answers 422 for #{params}" do
         get "/api/v1/events", params: params, headers: headers
 
         problem(422, "Unprocessable Content")
         expect(json["detail"]).to match(/#{params.keys.first}/)
       end
+    end
+
+    it "answers 422 for an after past the head, and keeps the acknowledged cursor" do
+      get "/api/v1/events", params: { after: ids[2] + 1 }, headers: headers
+
+      problem(422, "Unprocessable Content")
+      expect(json["detail"]).to eq("after must be an integer in 0..#{ids[2]}")
+      expect(token.reload.last_event_id).to be_nil
+    end
+
+    it "sends events that match docs/events/docket.v1.json" do
+      schema = JSON.parse(Rails.root.join("docs/events/docket.v1.json").read)
+      docket = schema.dig("properties", "docket")
+
+      get "/api/v1/events", headers: headers
+
+      expect(json["events"].size).to eq(3)
+      json["events"].each do |event|
+        expect(event.keys).to include(*schema["required"])
+        expect(schema.dig("properties", "kind", "enum")).to include(event["kind"])
+        expect(docket["properties"].keys).to include(*event["docket"].keys)
+        expect(event["docket"].keys).to include(*docket["required"])
+        %w[agency status plan_precision].each { |key| expect(docket.dig("properties", key, "enum")).to include(event["docket"][key]) }
+        expect(event["docket"]["rule"]).to match(docket.dig("properties", "rule", "pattern"))
+        expect(event["previous"].keys).to match_array(schema.dig("properties", "previous", "required"))
+      end
+    end
+
+    it "stops at the head it reports, even when a newer event commits during the read" do
+      allow(Dockets::Event).to receive(:maximum).with(:id).and_return(ids[1])
+
+      get "/api/v1/events", headers: headers
+
+      expect(json["events"].map { |event| event["id"] }).to eq(ids[0..1])
+      expect(json).to include("next_after" => ids[1], "head" => ids[1])
+    end
+
+    it "treats a blank after or limit as absent" do
+      get "/api/v1/events", params: { after: "", limit: "" }, headers: headers
+
+      expect(json["events"].map { |event| event["id"] }).to eq(ids)
     end
   end
 
@@ -126,7 +167,14 @@ RSpec.describe "API v1", type: :request do
         get "/api/v1/dockets", params: params, headers: headers
 
         problem(422, "Unprocessable Content")
+        expect(json["detail"]).to match(/#{params.keys.first}/)
       end
+    end
+
+    it "treats blank filters and paging as absent" do
+      get "/api/v1/dockets", params: { agency: "", status: "", after: "", limit: "" }, headers: headers
+
+      expect(json["dockets"].map { |item| item["key"] }).to eq([ "CMS-2026-3533", "CMS-2026-3700", "FDA-2026-D-11783" ])
     end
 
     it "shows a docket with every link's raw value, precision, method, set-aside reason and fetch" do
@@ -164,5 +212,16 @@ RSpec.describe "API v1", type: :request do
 
     problem(429, "Too Many Requests")
     expect(response.headers["Retry-After"]).to eq("60")
+  end
+
+  it "counts the 120 a minute per token across every endpoint" do
+    other = { "Authorization" => "Bearer #{ApiToken.issue(user: users(:demo), name: "Spreadsheet").last}" }
+    120.times { get "/api/v1/events", headers: headers }
+
+    get "/api/v1/dockets", headers: headers
+    problem(429, "Too Many Requests")
+
+    get "/api/v1/dockets", headers: other
+    expect(response).to have_http_status(:ok)
   end
 end

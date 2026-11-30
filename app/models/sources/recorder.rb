@@ -9,7 +9,7 @@ module Sources
 
     def call
       record
-    rescue StandardError, Interrupt
+    rescue StandardError, SignalException
       @dir.rmtree if @dir.exist?
       raise
     end
@@ -42,9 +42,9 @@ module Sources
         response = get(source, mode, "#{name}-#{page}", yield(page))
         break unless response.status == 200
 
-        items.concat(JSON.parse(response.body).fetch(list, []))
+        items.concat(JSON.parse(response.body).fetch(list, []).grep(Hash))
         break unless Requests.full_page?(source, response.body)
-      rescue JSON::ParserError
+      rescue *PARSE_ERRORS
         break
       end
       items

@@ -74,9 +74,10 @@ CREATE TABLE public.api_tokens (
     last_event_id bigint,
     last_used_at timestamp with time zone,
     revoked_at timestamp with time zone,
-    created_at timestamp(6) without time zone NOT NULL,
-    updated_at timestamp(6) without time zone NOT NULL,
-    CONSTRAINT api_tokens_name CHECK ((btrim(name) <> ''::text)),
+    created_at timestamp with time zone NOT NULL,
+    updated_at timestamp with time zone NOT NULL,
+    CONSTRAINT api_tokens_last_event_id CHECK ((last_event_id >= 0)),
+    CONSTRAINT api_tokens_name CHECK ((name ~ '\S'::text)),
     CONSTRAINT api_tokens_token_digest CHECK ((token_digest ~ '^[0-9a-f]{64}$'::text))
 );
 
@@ -342,8 +343,8 @@ CREATE TABLE public.sessions (
     user_id bigint NOT NULL,
     ip_address character varying,
     user_agent character varying,
-    created_at timestamp(6) without time zone NOT NULL,
-    updated_at timestamp(6) without time zone NOT NULL
+    created_at timestamp with time zone NOT NULL,
+    updated_at timestamp with time zone NOT NULL
 );
 
 
@@ -861,8 +862,8 @@ CREATE TABLE public.users (
     id bigint NOT NULL,
     email_address character varying NOT NULL,
     password_digest character varying NOT NULL,
-    created_at timestamp(6) without time zone NOT NULL,
-    updated_at timestamp(6) without time zone NOT NULL
+    created_at timestamp with time zone NOT NULL,
+    updated_at timestamp with time zone NOT NULL
 );
 
 
@@ -1739,6 +1740,7 @@ ALTER TABLE ONLY public.docket_claims
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261130180056'),
 ('20261130113400'),
 ('20261130112847'),
 ('20261130112846'),

@@ -1,6 +1,8 @@
 require "rails_helper"
 
 RSpec.describe Demo do
+  include Claims
+
   let(:root) { Pathname(Dir.mktmpdir) }
   let(:out) { StringIO.new }
   let(:responses) { {} }
@@ -51,6 +53,35 @@ RSpec.describe Demo do
       "Replayed 2026-11-28T203700Z\n"
     )
     expect(Dockets::Docket.count).to eq(1)
+  end
+
+  it "reports a capture that lacks a request, and goes on" do
+    root.join("2026-11-27T203700Z").mkpath
+    capture("2026-11-28T203700Z", [ document("2026-12-23T04:59:59Z", "2026-11-28T12:00:00Z") ])
+
+    described_class.new(root: root, out: out).replay
+
+    expect(out.string).to match(
+      %r{\A2026-11-27T203700Z: No recording for federal_register /.+\n2026-11-27T203700Z: No recording for regulations_gov /.+\nReplayed 2026-11-27T203700Z\nReplayed 2026-11-28T203700Z\n\z}
+    )
+    expect(Dockets::Docket.count).to eq(1)
+  end
+
+  it "empties every table the app fills, people and tokens included, restarts the ids and deletes the consumer's state" do
+    travel_to(Time.utc(2026, 11, 28, 23))
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    user = User.create!(email_address: "someone@example.com", password: "a long passphrase")
+    ApiToken.issue(user: user, name: "bin/demo")
+    Session.create!(user: user)
+    Dockets::Setting.upsert({ id: 1, demo_clock: Time.current })
+    state = root.join("state.json").tap { |path| path.write("{}") }
+
+    described_class.new(root: root, out: out).reset(state)
+
+    expect([ Sources::Fetch, Dockets::Claim, Dockets::Docket, Dockets::DocketClaim, Dockets::Event, Dockets::Setting, ApiToken, Session, User ].map(&:count)).to all(eq(0))
+    expect(state).not_to exist
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    expect(Dockets::Event.sole.id).to eq(1)
   end
 
   it "says when there is no capture to replay" do

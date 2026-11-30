@@ -24,9 +24,8 @@ class Consumer
     @limit = limit
   end
 
-  def run(once: false, from: nil)
+  def run(once: false)
     state = File.exist?(@state_path) ? JSON.parse(File.read(@state_path)) : { "cursor" => 0, "dockets" => {} }
-    state["cursor"] = from if from
     failures = 0
 
     loop do
@@ -37,14 +36,13 @@ class Consumer
         page = JSON.parse(body)
         page["events"].each { |event| apply(state, event) }
         state["cursor"] = page["next_after"]
-        save(state)
-        next if page["events"].any?
+        next save(state) if page["events"].any?
         return if once
 
         @sleep.call(POLL_SECONDS)
       when 429
         @sleep.call(Integer(headers.fetch("retry-after", MAX_BACKOFF)))
-      when 400..499
+      when 300..499
         raise "The server answered #{status}; check DOCKET_CLOCK_TOKEN and DOCKET_CLOCK_URL."
       else
         @sleep.call([ 2**failures, MAX_BACKOFF ].min)
@@ -57,7 +55,7 @@ class Consumer
 
   def request(cursor)
     @http.call(URI("#{@base_url}/api/v1/events?after=#{cursor}&limit=#{@limit}"), @token)
-  rescue SystemCallError, IOError, SocketError, Timeout::Error
+  rescue SystemCallError, IOError, SocketError, Timeout::Error, OpenSSL::SSL::SSLError, Net::HTTPBadResponse
     [ nil, {}, nil ]
   end
 

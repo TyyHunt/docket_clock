@@ -342,8 +342,39 @@ RSpec.describe "Database constraints" do
       expect { insert(name: " ") }.to raise_error(ActiveRecord::CheckViolation, /api_tokens_name/)
     end
 
+    it "refuses a name of tabs and line breaks" do
+      expect { insert(name: "\t\n") }.to raise_error(ActiveRecord::CheckViolation, /api_tokens_name/)
+    end
+
+    it "refuses a negative acknowledged cursor" do
+      expect { insert(last_event_id: -1) }.to raise_error(ActiveRecord::CheckViolation, /api_tokens_last_event_id/)
+    end
+
     it "refuses a user that does not exist" do
       expect { insert(user_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
     end
+  end
+
+  describe "users and sessions" do
+    fixtures :users
+
+    it "refuses a second person with the same email address" do
+      expect { User.new(email_address: "demo@example.com", password: "a long passphrase").save!(validate: false) }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses a session for a person who does not exist" do
+      expect { Session.new(user_id: 0).save!(validate: false) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+  end
+
+  it "keeps every time in the app's tables with its zone" do
+    naive = ActiveRecord::Base.connection.select_values(<<~SQL)
+      SELECT table_name || '.' || column_name FROM information_schema.columns
+      WHERE table_schema = 'public' AND data_type = 'timestamp without time zone'
+        AND table_name NOT LIKE 'solid\\_%' AND table_name <> 'ar_internal_metadata'
+      ORDER BY 1
+    SQL
+
+    expect(naive).to be_empty
   end
 end
