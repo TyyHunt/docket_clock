@@ -24,6 +24,10 @@ This installs the gems, prepares the database, builds the CSS and starts the app
 
 The board at `/` lists every CMS and FDA docket with the time to plan against in Eastern time, what each website says, and the status in words: Agreed, Hour differs, Conflict, One source, No date or Closed. Tiles count the dockets closing today, the conflicts, the hour differences and the claims set aside. Filters narrow it by agency, status and text, and stay in the URL. Federal Register notices that no Regulations.gov docket cites yet are listed below the table as awaiting Regulations.gov. When a website has had no applied or unchanged read for three hours, an amber banner names it and says its values are as of its last good read; the board keeps showing them, because an old deadline is still the best plan.
 
+Each docket key opens a "Why this date" panel on the board. It gives the plan, the rule that chose it, and every claim behind it: the published wording, how the claim was linked, the rule that set it aside if one did, and the fetch it came from. The same panel heads the docket's own page at `/dockets/:id`, which also lists the docket's events and fetches and works without JavaScript.
+
+The board works from the keyboard. Search filters a moment after you stop typing. The agency and status selects wait for Apply or Enter, so changing a select never reloads the page on its own. A status message announces how many dockets are shown. Enter on a docket opens its panel with focus on the panel's heading, and Esc closes it and returns focus to the docket.
+
 ```sh
 bin/jobs
 ```

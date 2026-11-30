@@ -3,27 +3,6 @@ require "rails_helper"
 RSpec.describe "Board", type: :request do
   before { travel_to(Time.utc(2026, 11, 28, 23)) }
 
-  def read(*claims, source: "regulations_gov")
-    fetch = Sources::Fetch.create!(source: source, mode: "window", request_key: "/#{SecureRandom.hex(4)}", status: "ok", body: "{}", body_sha256: Digest::SHA256.hexdigest("{}"), fetched_at: Time.current)
-    Dockets.apply(fetch, claims)
-  end
-
-  def regulations_gov(id, docket, closes_at, **changes)
-    Dockets::ClaimData.new(
-      source: "regulations_gov", source_id: id, agency: "CMS", rg_docket_id: docket, fr_document_number: nil,
-      title: "Medicare Program; Proposed Rule", document_type: "Proposed Rule", subtype: nil, starts_at: nil,
-      closes_at: closes_at, closes_precision: "instant", closes_raw: closes_at.iso8601, closes_note: nil, withdrawn: false, provider_modified_at: nil
-    ).with(**changes)
-  end
-
-  def federal_register(number, closes_at, precision: "instant")
-    Dockets::ClaimData.new(
-      source: "federal_register", source_id: number, agency: "CMS", rg_docket_id: nil, fr_document_number: number,
-      title: "Medicare Program; Proposed Rule", document_type: "Proposed Rule", subtype: nil, starts_at: nil,
-      closes_at: closes_at, closes_precision: precision, closes_raw: closes_at.to_date.iso8601, closes_note: nil, withdrawn: false, provider_modified_at: nil
-    )
-  end
-
   def fetch(source, status, at)
     body = { "ok" => "{}", "unchanged" => nil, "failed" => nil, "rate_limited" => nil }.fetch(status)
     Sources::Fetch.create!(source: source, mode: "window", request_key: "/#{SecureRandom.hex(4)}", status: status, body: body, body_sha256: body && Digest::SHA256.hexdigest(body), fetched_at: at)
@@ -45,7 +24,7 @@ RSpec.describe "Board", type: :request do
 
   it "lists a docket with its plan in Eastern time, both websites' values and its status in words" do
     read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"))
-    read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)), source: "federal_register")
+    read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)))
 
     expect(row(board, "CMS-2026-3533")).to eq([
       "Dec 15, 2026, 5:00 p.m.",
@@ -57,7 +36,7 @@ RSpec.describe "Board", type: :request do
   end
 
   it "shows a day-precision value as the end of its day, and a missing value as none" do
-    read(federal_register("2026-21954", Time.utc(2026, 12, 16, 4, 59, 59), precision: "day"), source: "federal_register")
+    read(federal_register("2026-21954", Time.utc(2026, 12, 16, 4, 59, 59), precision: "day"))
     read(regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21954"))
     read(regulations_gov("CMS-2026-3701-0001", "CMS-2026-3701", Time.utc(2026, 12, 20, 4, 59, 59)))
 
@@ -80,6 +59,16 @@ RSpec.describe "Board", type: :request do
 
     expect(row(page, "FDA-2026-D-11783")[3]).to eq("Dec 28, 2026, 11:59:59 p.m.")
     expect(row(page, "CMS-2026-3600")[3]).to eq("Nov 24, 2026, 11:59:59 p.m.")
+  end
+
+  it "links each docket to its page in the why_this_date frame, naming the docket for the panel" do
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
+    id = Dockets::Docket.find_by!(key: "CMS-2026-3533").id
+
+    page = board
+
+    expect(page).to have_css(%(a[href="/dockets/#{id}"][data-turbo-frame="why_this_date"][data-turbo-action="advance"][data-docket-id="#{id}"]), text: "CMS-2026-3533")
+    expect(page.find("turbo-frame#why_this_date").text.squish).to eq("Choose a docket to see why its date was chosen.")
   end
 
   it "orders dockets by plan instant, with dockets that have none last" do
@@ -123,7 +112,7 @@ RSpec.describe "Board", type: :request do
     read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"))
     read(regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21402"))
     read(regulations_gov("CMS-2026-3700-0002", "CMS-2026-3700", Time.utc(2026, 12, 20, 4, 59, 59), withdrawn: true))
-    read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)), federal_register("2026-21402", Time.utc(2026, 12, 2, 22)), source: "federal_register")
+    read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)), federal_register("2026-21402", Time.utc(2026, 12, 2, 22)))
 
     expect(board.all("dl div").map { |tile| tile.text.squish }).to eq([ "Closing today 0", "Conflicts 1", "Hour differs 1", "Claims set aside 1" ])
   end
@@ -149,7 +138,7 @@ RSpec.describe "Board", type: :request do
     before do
       travel_to(Time.utc(2026, 11, 28, 19))
       read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"))
-      read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)), source: "federal_register")
+      read(federal_register("2026-21420", Time.utc(2026, 12, 15, 22)))
       travel_to(Time.utc(2026, 11, 28, 23))
       fetch("regulations_gov", "unchanged", Time.current)
     end
@@ -204,8 +193,7 @@ RSpec.describe "Board", type: :request do
       federal_register("2026-21420", Time.utc(2026, 12, 15, 22)),
       federal_register("2026-24021", Time.utc(2026, 12, 22, 22)),
       federal_register("2026-20001", Time.utc(2026, 11, 20, 22)),
-      federal_register("2026-24022", Time.utc(2026, 12, 23, 22)).with(agency: "FDA", title: "Food Labeling; Notice"),
-      source: "federal_register"
+      federal_register("2026-24022", Time.utc(2026, 12, 23, 22), agency: "FDA", title: "Food Labeling; Notice")
     )
 
     expect(board.all("#awaiting li").map { |item| item.text.squish }).to eq([

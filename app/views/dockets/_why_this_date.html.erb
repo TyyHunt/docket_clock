@@ -1,0 +1,48 @@
+<section data-docket-id="<%= docket.id %>">
+  <h2 tabindex="-1" class="text-lg font-semibold">Why this date: <%= docket.key %></h2>
+  <p data-plan class="mt-2">
+    <% if docket.plan_closes_at %>
+      Plan against <%= eastern(docket.plan_closes_at, docket.plan_precision) %> Eastern.
+    <% else %>
+      No date to plan against.
+    <% end %>
+    <%= status_with_icon(docket.status) %>
+  </p>
+  <p data-rule class="mt-1"><%= rule_sentence(docket.rule) %></p>
+
+  <div class="mt-4 overflow-x-auto">
+    <table class="w-full text-left text-sm">
+      <caption class="text-left font-semibold">Claims behind this date</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="py-1 pr-3">Document</th>
+          <th scope="col" class="py-1 pr-3">Source</th>
+          <th scope="col" class="py-1 pr-3">Closes (Eastern)</th>
+          <th scope="col" class="py-1 pr-3">As published</th>
+          <th scope="col" class="py-1 pr-3">Linked by</th>
+          <th scope="col" class="py-1 pr-3">Rule</th>
+          <th scope="col" class="py-1">Fetch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% links.each do |link| %>
+          <% claim = link.claim %>
+          <tr class="border-t align-top">
+            <th scope="row" class="py-1 pr-3 font-normal"><%= claim.source_id %></th>
+            <td class="py-1 pr-3"><%= source_name(claim.source) %></td>
+            <td class="py-1 pr-3">
+              <%= eastern(claim.closes_at, claim.closes_precision) %>
+              <% if claim.closes_note %>
+                <span class="block">A time is printed but was not read</span>
+              <% end %>
+            </td>
+            <td class="py-1 pr-3 whitespace-pre-line"><%= claim.closes_raw %></td>
+            <td class="py-1 pr-3"><%= link_method_label(link.link_method) %></td>
+            <td class="py-1 pr-3"><%= set_aside_label(link.set_aside_reason) %></td>
+            <td class="py-1">Fetch <%= claim.fetch_id %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+</section>
