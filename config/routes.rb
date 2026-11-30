@@ -1,4 +1,6 @@
 Rails.application.routes.draw do
+  resource :session
+  resources :passwords, param: :token
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
@@ -13,4 +15,14 @@ Rails.application.routes.draw do
   # root "posts#index"
   root "boards#show"
   resources :dockets, only: :show
+  resources :events, only: :index
+  resources :api_tokens, only: %i[index create destroy]
+
+  namespace :api do
+    namespace :v1 do
+      resources :events, only: :index
+      resources :dockets, only: %i[index show]
+      match "*path", to: "base#not_found", via: :all
+    end
+  end
 end

@@ -30,10 +30,17 @@ module DocketsHelper
     LINK_METHODS.fetch(link_method)
   end
 
-  def event_summary(event)
+  def event_kind(event)
+    event.kind.delete_prefix("docket.").tr("_", " ")
+  end
+
+  def event_state(event)
     docket = event.payload.fetch("docket")
     plan = docket["plan_closes_at"] && Time.iso8601(docket["plan_closes_at"])
-    kind = event.kind.delete_prefix("docket.").tr("_", " ")
-    "#{eastern(event.occurred_at, "instant")}: #{kind}, #{status_label(docket["status"])}, plan #{eastern(plan, docket["plan_precision"])}"
+    "#{status_label(docket["status"])}, plan #{eastern(plan, docket["plan_precision"])}"
+  end
+
+  def event_summary(event)
+    "#{eastern(event.occurred_at, "instant")}: #{event_kind(event)}, #{event_state(event)}"
   end
 end

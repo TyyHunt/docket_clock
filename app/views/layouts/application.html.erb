@@ -24,7 +24,19 @@
   </head>
 
   <body>
-    <main class="container mx-auto mt-28 px-5 flex">
+    <header class="container mx-auto mt-6 px-5">
+      <nav aria-label="Main" class="flex flex-wrap items-center gap-4">
+        <%= link_to "Board", root_path, class: "underline" %>
+        <%= link_to "Change feed", events_path, class: "underline" %>
+        <% if authenticated? %>
+          <%= link_to "API tokens", api_tokens_path, class: "underline" %>
+          <%= button_to "Sign out", session_path, method: :delete, class: "underline" %>
+        <% else %>
+          <%= link_to "Sign in", new_session_path, class: "underline" %>
+        <% end %>
+      </nav>
+    </header>
+    <main class="container mx-auto mt-8 px-5 flex">
       <%= yield %>
     </main>
   </body>

@@ -1,0 +1,39 @@
+<div class="w-full">
+  <h1 class="text-2xl font-bold">Change feed</h1>
+  <p class="mt-2">Programs read these events in id order from <code>GET /api/v1/events?after=N</code>; <code>bin/consumer</code> is one of them.</p>
+
+  <% if @tokens %>
+    <table id="lag" class="mt-6 text-left">
+      <caption class="text-left font-semibold">Your tokens</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="py-2 pr-6">Name</th>
+          <th scope="col" class="py-2 pr-6">Acknowledged cursor</th>
+          <th scope="col" class="py-2">Lag</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @tokens.each do |token| %>
+          <tr class="border-t">
+            <th scope="row" class="py-2 pr-6 font-normal"><%= token.name %></th>
+            <td class="py-2 pr-6"><%= token.last_event_id || "None" %></td>
+            <td class="py-2"><%= token.last_event_id ? "#{pluralize(@events.first&.id.to_i - token.last_event_id, "event")} behind" : "Has not read the feed" %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% else %>
+    <p class="mt-6"><%= link_to "Sign in", new_session_path, class: "underline" %> to see how far behind your tokens are.</p>
+  <% end %>
+
+  <% if @events.empty? %>
+    <p class="mt-6">No events yet.</p>
+  <% else %>
+    <p data-head class="mt-6 font-semibold">Head: event <%= @events.first.id %></p>
+    <ul id="events" class="mt-2">
+      <% @events.each do |event| %>
+        <li><%= event.id %>: <%= eastern(event.occurred_at, "instant") %>: <%= event_kind(event) %> <%= link_to event.payload.dig("docket", "key"), docket_path(event.docket_id), class: "underline" %>, <%= event_state(event) %></li>
+      <% end %>
+    </ul>
+  <% end %>
+</div>

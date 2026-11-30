@@ -1,4 +1,5 @@
 class DocketsController < ApplicationController
+  allow_unauthenticated_access
   def show
     @docket = Dockets::Docket.find(params[:id])
     @links = @docket.docket_claims.includes(:claim).sort_by { |link| link.claim.source_id }

@@ -1,0 +1,7 @@
+demo:
+  email_address: demo@example.com
+  password_digest: <%= BCrypt::Password.create("correct horse battery staple") %>
+
+other:
+  email_address: other@example.com
+  password_digest: <%= BCrypt::Password.create("correct horse battery staple") %>

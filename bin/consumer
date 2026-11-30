@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+require_relative "../contrib/consumer/consumer"
+
+token = ENV["DOCKET_CLOCK_TOKEN"].to_s
+abort "Set DOCKET_CLOCK_TOKEN to a token from /api_tokens, then run bin/consumer again." if token.empty?
+state_path = ENV.fetch("DOCKET_CLOCK_STATE", File.expand_path("../tmp/consumer/state.json", __dir__))
+puts "Reading #{ENV.fetch("DOCKET_CLOCK_URL", "http://localhost:3000")}/api/v1/events into #{state_path}. Ctrl-C stops it; it resumes from its saved cursor."
+$stdout.flush
+
+begin
+  Consumer.new(base_url: ENV.fetch("DOCKET_CLOCK_URL", "http://localhost:3000"), token: token, state_path: state_path).run
+rescue Interrupt
+  puts
+end

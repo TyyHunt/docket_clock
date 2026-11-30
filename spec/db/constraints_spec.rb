@@ -320,4 +320,30 @@ RSpec.describe "Database constraints" do
       expect { Dockets::Setting.create!(id: 2) }.to raise_error(ActiveRecord::CheckViolation, /settings_one_row/)
     end
   end
+
+  describe "api_tokens" do
+    fixtures :users
+
+    def insert(**attributes)
+      ApiToken.new({ user: users(:demo), name: "Consumer", token_digest: Digest::SHA256.hexdigest("secret") }.merge(attributes)).tap { |token| token.save!(validate: false) }
+    end
+
+    it "refuses a second token with the same digest" do
+      insert
+
+      expect { insert(name: "Another") }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+
+    it "refuses a digest that is not 64 lowercase hex characters" do
+      expect { insert(token_digest: "secret") }.to raise_error(ActiveRecord::CheckViolation, /api_tokens_token_digest/)
+    end
+
+    it "refuses a blank name" do
+      expect { insert(name: " ") }.to raise_error(ActiveRecord::CheckViolation, /api_tokens_name/)
+    end
+
+    it "refuses a user that does not exist" do
+      expect { insert(user_id: 0) }.to raise_error(ActiveRecord::InvalidForeignKey)
+    end
+  end
 end
