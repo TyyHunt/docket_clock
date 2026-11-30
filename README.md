@@ -22,11 +22,22 @@ bin/setup
 
 This installs the gems, prepares the database, builds the CSS and starts the app at http://localhost:3000. `bin/setup --skip-server` does the same without starting it.
 
+The board at `/` lists every CMS and FDA docket with the time to plan against in Eastern time, what each website says, and the status in words: Agreed, Hour differs, Conflict, One source, No date or Closed. Tiles count the dockets closing today, the conflicts, the hour differences and the claims set aside. Filters narrow it by agency, status and text, and stay in the URL. Federal Register notices that no Regulations.gov docket cites yet are listed below the table as awaiting Regulations.gov. When a website has had no applied or unchanged read for three hours, an amber banner names it and says its values are as of its last good read; the board keeps showing them, because an old deadline is still the best plan.
+
 ```sh
 bin/jobs
 ```
 
 This starts the background worker. Every hour it reads both agencies' open comment periods, the Federal Register at minute 7 and Regulations.gov at minute 37, records every response, keeping each new body as it arrived before parsing it, and plans every docket's deadline from what both websites say. Regulations.gov needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY`. Each run logs one line with its counts.
+
+## Demo
+
+```sh
+bin/setup --skip-server
+bin/demo
+```
+
+`bin/demo` empties the development database, then replays every capture in `spec/fixtures/files/providers` in time order through the same window sync the hourly jobs run, with the clock stopped at each capture's time. It starts the app at http://localhost:3000 with the clock left at the last capture. It makes no live request and starts no job. It refuses to run outside development, or on a database whose name does not end in `_development`. Until `bin/record` has made a capture, there is nothing to replay.
 
 ## Test it
 

@@ -1,0 +1,16 @@
+#!/usr/bin/env ruby
+require_relative "../config/environment"
+
+database = ActiveRecord::Base.connection_db_config.database
+unless Demo.allowed?(Rails.env, database)
+  abort "bin/demo empties its database, so it runs only in development on a database whose name ends in _development, not #{Rails.env} on #{database}."
+end
+
+puts "Emptying #{database}: its fetches, claims, dockets, links, events and settings."
+ActiveRecord::Base.with_connection do |connection|
+  connection.execute("TRUNCATE events, docket_claims, dockets, claims, fetches, settings RESTART IDENTITY CASCADE")
+end
+Demo.new.replay
+puts "Starting the app at http://localhost:3000 with the clock at the last capture. No job runs, so nothing is read live."
+$stdout.flush
+exec "bin/rails", "server"

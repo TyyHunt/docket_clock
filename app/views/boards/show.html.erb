@@ -1,1 +1,94 @@
-<h1 class="text-2xl font-bold">Docket Clock</h1>
+<div class="w-full">
+  <h1 class="text-2xl font-bold">Docket Clock</h1>
+
+  <% unless @board.empty? %>
+    <% @stale.each do |source, at| %>
+      <p data-stale class="mt-4 border border-amber-500 bg-amber-100 rounded px-3 py-2">
+        <% if at %>
+          <%= source_name(source) %> has had no good read for over three hours: its values below are as of <%= eastern(at, "instant") %> Eastern.
+        <% else %>
+          <%= source_name(source) %> has had no good read yet.
+        <% end %>
+      </p>
+    <% end %>
+  <% end %>
+
+  <%= form_with url: root_path, method: :get, class: "mt-6 flex flex-wrap items-end gap-4", data: { turbo_frame: "board", turbo_action: "advance" } do |form| %>
+    <div class="flex flex-col">
+      <%= form.label :agency, "Agency" %>
+      <%= form.select :agency, options_for_select([ [ "All agencies", "" ], *@agencies.map { |agency| [ agency, agency ] } ], params[:agency]), {}, class: "border rounded px-2 py-1" %>
+    </div>
+    <div class="flex flex-col">
+      <%= form.label :status, "Status" %>
+      <%= form.select :status, options_for_select([ [ "All statuses", "" ], *Dockets::Board::STATUSES.map { |status| [ status_label(status), status ] } ], params[:status]), {}, class: "border rounded px-2 py-1" %>
+    </div>
+    <div class="flex flex-col">
+      <%= form.label :q, "Search" %>
+      <%= form.search_field :q, value: params[:q], class: "border rounded px-2 py-1" %>
+    </div>
+    <%= form.submit "Apply", name: nil, class: "border rounded px-3 py-1 font-semibold" %>
+  <% end %>
+
+  <%= turbo_frame_tag "board", class: "block mt-6" do %>
+    <% if @board.empty? %>
+      <p>No dockets yet. They appear after the first sync reads both websites.</p>
+    <% else %>
+      <dl class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <div class="border rounded p-3"><dt>Closing today</dt> <dd class="text-xl font-bold"><%= @board.closing_today %></dd></div>
+        <div class="border rounded p-3"><dt>Conflicts</dt> <dd class="text-xl font-bold"><%= @board.count("conflict") %></dd></div>
+        <div class="border rounded p-3"><dt>Hour differs</dt> <dd class="text-xl font-bold"><%= @board.count("hour_differs") %></dd></div>
+        <div class="border rounded p-3"><dt>Claims set aside</dt> <dd class="text-xl font-bold"><%= @board.set_aside %></dd></div>
+      </dl>
+
+      <% dockets = @board.dockets.to_a %>
+      <% if dockets.empty? %>
+        <p class="mt-6">No dockets match these filters. <%= link_to "Clear filters", root_path, class: "underline", data: { turbo_action: "advance" } %></p>
+      <% else %>
+        <table class="mt-6 w-full text-left">
+          <caption class="text-left font-semibold">Dockets by the time to plan against</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="py-2 pr-4">Plan against (Eastern)</th>
+              <th scope="col" class="py-2 pr-4">Docket</th>
+              <th scope="col" class="py-2 pr-4">Federal Register</th>
+              <th scope="col" class="py-2 pr-4">Regulations.gov</th>
+              <th scope="col" class="py-2">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% dockets.each do |docket| %>
+              <% federal_register = docket.claim_from("federal_register", now: @board.now) %>
+              <% regulations_gov = docket.claim_from("regulations_gov", now: @board.now) %>
+              <tr class="border-t align-top">
+                <td class="py-2 pr-4 whitespace-nowrap"><%= eastern(docket.plan_closes_at, docket.plan_precision) %></td>
+                <th scope="row" class="py-2 pr-4 font-normal"><span class="font-semibold"><%= docket.key %></span> <%= docket.title %></th>
+                <td class="py-2 pr-4 whitespace-nowrap"><%= eastern(federal_register&.closes_at, federal_register&.closes_precision) %></td>
+                <td class="py-2 pr-4 whitespace-nowrap"><%= eastern(regulations_gov&.closes_at, regulations_gov&.closes_precision) %></td>
+                <td class="py-2 whitespace-nowrap"><%= status_with_icon(docket.status) %></td>
+              </tr>
+            <% end %>
+          </tbody>
+        </table>
+      <% end %>
+    <% end %>
+
+    <% awaiting = @board.awaiting.to_a %>
+    <% if awaiting.any? %>
+      <h2 class="mt-8 font-semibold">Federal Register only: awaiting Regulations.gov</h2>
+      <ul id="awaiting" class="mt-2">
+        <% awaiting.each do |claim| %>
+          <li><span class="font-semibold"><%= claim.source_id %></span> <%= claim.title %>, closes <span class="whitespace-nowrap"><%= eastern(claim.closes_at, claim.closes_precision) %></span></li>
+        <% end %>
+      </ul>
+    <% end %>
+  <% end %>
+
+  <aside class="mt-8">
+    <h2 class="font-semibold">Sources</h2>
+    <ul id="sources" class="mt-2">
+      <% @reads.each do |source, at| %>
+        <li><%= source_name(source) %>: <%= at ? "last good read #{eastern(at, "instant")}" : "no good read yet" %></li>
+      <% end %>
+    </ul>
+  </aside>
+</div>
