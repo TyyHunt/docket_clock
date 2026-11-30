@@ -3,12 +3,15 @@ require "rails_helper"
 RSpec.describe Sources::Sync do
   let(:requests) { [] }
   let(:responses) { {} }
+  let(:failures) { {} }
   let(:fields) { "&fields[]=document_number&fields[]=title&fields[]=type&fields[]=agencies&fields[]=publication_date&fields[]=comments_close_on&fields[]=dates&fields[]=html_url" }
 
   let(:http) do
     lambda do |uri, _headers|
       key = CGI.unescape(uri.request_uri)
       requests << key
+      raise failures[key] if failures.key?(key)
+
       responses.fetch(key) { [ 200, {}, uri.host == "api.regulations.gov" ? '{"data":[],"meta":{}}' : '{"results":[]}' ] }
     end
   end
@@ -16,7 +19,7 @@ RSpec.describe Sources::Sync do
   before { travel_to(Time.utc(2026, 11, 28, 23)) }
 
   def sync(source)
-    Sources.sync(source, transport: Sources::Transport::Live.new(api_key: "test-key", http: http))
+    Sources.sync(source, "window", transport: Sources::Transport::Live.new(api_key: "test-key", http: http))
   end
 
   def federal_register_window(slug, page = 1, date: "2026-11-28")
@@ -35,6 +38,20 @@ RSpec.describe Sources::Sync do
 
   def stored
     Sources::Fetch.order(:id).map { |fetch| [ CGI.unescape(fetch.request_key), fetch.status ] }
+  end
+
+  it "reads through the live transport by default, with the key from REGULATIONS_GOV_API_KEY" do
+    allow(ENV).to receive(:[]).and_call_original
+    allow(ENV).to receive(:[]).with("REGULATIONS_GOV_API_KEY").and_return("key-from-env")
+    allow(Sources::Transport::Live).to receive(:new).and_call_original
+
+    expect { Sources.sync("regulations_gov", "window") }.to raise_error(RuntimeError, "Live requests are disabled in test")
+    expect(Sources::Transport::Live).to have_received(:new).with(api_key: "key-from-env")
+  end
+
+  it "refuses a read mode it does not make yet" do
+    expect { Sources.sync("regulations_gov", "sweep", transport: Sources::Transport::Live.new(api_key: "test-key", http: http)) }.to raise_error(ArgumentError, /sweep/)
+    expect(requests).to eq([])
   end
 
   it "stores each agency's window as a fetch and applies its claims" do
@@ -101,6 +118,33 @@ RSpec.describe Sources::Sync do
     sync("regulations_gov")
 
     expect(stored).to eq([ [ regulations_gov_window("CMS"), "rate_limited" ] ])
+  end
+
+  [ Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNREFUSED, OpenSSL::SSL::SSLError, EOFError ].each do |error|
+    it "records a request that raises #{error} as failed, with its error, and goes on to the next agency" do
+      failures[regulations_gov_window("CMS")] = error
+
+      expect { sync("regulations_gov") }.to raise_error(Sources::Unavailable)
+      expect(stored).to eq([ [ regulations_gov_window("CMS"), "failed" ], [ regulations_gov_window("FDA"), "ok" ] ])
+      expect(Sources::Fetch.first).to have_attributes(error: start_with("#{error}: "), http_status: nil)
+    end
+  end
+
+  it "logs one line for the run with its counts" do
+    allow(Rails.logger).to receive(:info)
+    responses[federal_register_window("centers-for-medicare-medicaid-services")] = results("2026-21420", "2026-21421")
+
+    sync("federal_register")
+
+    expect(Rails.logger).to have_received(:info).with("sync federal_register window: requests=2 ok=2 unchanged=0 failed=0 applied=2 refused=0")
+  end
+
+  it "logs the run's line even when the run raises" do
+    allow(Rails.logger).to receive(:info)
+    responses[regulations_gov_window("CMS")] = [ 503, {}, "Service Unavailable" ]
+
+    expect { sync("regulations_gov") }.to raise_error(Sources::Unavailable)
+    expect(Rails.logger).to have_received(:info).with("sync regulations_gov window: requests=2 ok=1 unchanged=0 failed=1 applied=0 refused=0")
   end
 
   it "finishes the other agencies after a failed request, then raises Unavailable" do

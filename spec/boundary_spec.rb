@@ -10,7 +10,7 @@ RSpec.describe "Context boundary" do
       unless file.start_with?("app/models/sources/")
         found << "#{file}: Net::HTTP" if text.include?("Net::HTTP")
         found << "#{file}: JSON.parse" if text.include?("JSON.parse")
-        found << "#{file}: Sources::" if text.include?("Sources::")
+        found << "#{file}: Sources::" if file.start_with?("app/models/") && text.include?("Sources::")
       end
 
       unless file == "app/models/dockets/apply.rb"
@@ -27,8 +27,11 @@ RSpec.describe "Context boundary" do
       FileUtils.mkdir_p(File.join(root, "app/models/dockets"))
       File.write(File.join(root, "app/models/dockets/claim.rb"), "Net::HTTP.get(uri)\nJSON.parse(body)\nSources::Fetch.last\n")
       File.write(File.join(root, "app/models/dockets/docket.rb"), "connection.execute('SELECT pg_advisory_xact_lock(1)')\nEvent.create!(kind: 'docket.opened')\n")
+      FileUtils.mkdir_p(File.join(root, "app/jobs"))
+      File.write(File.join(root, "app/jobs/sync_job.rb"), "retry_on Sources::Unavailable\nNet::HTTP.get(uri)\n")
 
       expect(violations(root)).to eq([
+        "app/jobs/sync_job.rb: Net::HTTP",
         "app/models/dockets/claim.rb: Net::HTTP",
         "app/models/dockets/claim.rb: JSON.parse",
         "app/models/dockets/claim.rb: Sources::",

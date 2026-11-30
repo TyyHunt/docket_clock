@@ -3,6 +3,8 @@ require "net/http"
 module Sources
   module Transport
     class Live
+      NETWORK_ERRORS = [ Timeout::Error, SocketError, SystemCallError, OpenSSL::SSL::SSLError, IOError ].freeze
+
       HOSTS = {
         "federal_register" => "https://www.federalregister.gov",
         "regulations_gov" => "https://api.regulations.gov"

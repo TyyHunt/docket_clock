@@ -22,6 +22,12 @@ bin/setup
 
 This installs the gems, prepares the database, builds the CSS and starts the app at http://localhost:3000. `bin/setup --skip-server` does the same without starting it.
 
+```sh
+bin/jobs
+```
+
+This starts the background worker. Every hour it reads both agencies' open comment periods, the Federal Register at minute 7 and Regulations.gov at minute 37, stores each response as it arrived before parsing it, and plans every docket's deadline from what both websites say. Regulations.gov needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY`. Each run logs one line with its counts.
+
 ## Test it
 
 ```sh

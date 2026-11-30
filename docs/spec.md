@@ -31,7 +31,7 @@ Two contexts as namespaced models (ADR 0001):
 - `Sources` (`app/models/sources/`): `Transport` (live `Net::HTTP`; replay from recordings), one client and parser per provider, `PrintedHour`, `Fetch`. Facade: `Sources.sync(source, mode)`.
 - `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`, `Dockets.missing_fr_numbers`, `Dockets.board(filters)`.
 
-`Sources` builds `ClaimData` and calls `Dockets.apply`. `Dockets` never sees a payload, a URL or a `Sources` constant. `spec/boundary_spec.rb` fails on `Net::HTTP`, `JSON.parse` or `Sources::` outside `app/models/sources`, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
+`Sources` builds `ClaimData` and calls `Dockets.apply`. `Dockets` never sees a payload, a URL or a `Sources` constant. `spec/boundary_spec.rb` fails on `Net::HTTP` or `JSON.parse` outside `app/models/sources`, on `Sources::` in any other model, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
 
 Processes:
 

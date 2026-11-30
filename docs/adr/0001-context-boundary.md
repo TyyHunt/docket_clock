@@ -8,7 +8,7 @@ Provider code (HTTP, JSON, quirks) changes for reasons that have nothing to do w
 
 ## Decision
 
-Two namespaced contexts under app/models: Sources (transport, clients, parsers, PrintedHour, Fetch) and Dockets (Claim, Docket, DocketClaim, Event, ClaimData, DeadlinePolicy, Apply, Clock). Sources calls Dockets.apply with ClaimData values; Dockets never sees a payload, a URL or a Sources constant. spec/boundary_spec.rb (about 25 lines) fails on Net::HTTP, JSON.parse or Sources:: outside app/models/sources, and on pg_advisory or an Event write outside app/models/dockets/apply.rb.
+Two namespaced contexts under app/models: Sources (transport, clients, parsers, PrintedHour, Fetch) and Dockets (Claim, Docket, DocketClaim, Event, ClaimData, DeadlinePolicy, Apply, Clock). Sources calls Dockets.apply with ClaimData values; Dockets never sees a payload, a URL or a Sources constant. spec/boundary_spec.rb (about 25 lines) fails on Net::HTTP or JSON.parse outside app/models/sources, on Sources:: in any other file under app/models, and on pg_advisory or an Event write outside app/models/dockets/apply.rb. Jobs and controllers sit above both contexts and may name Sources constants; SyncJob does, for retry_on Sources::Unavailable (amended 2026-11-29, when the job made the first rule conflict with ADR 0012).
 
 ## Alternatives rejected
 

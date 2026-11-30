@@ -12,6 +12,10 @@ module Sources
       )
     end
 
+    def self.record_error(error:, **attributes)
+      create!(**attributes, status: "failed", error: "#{error.class}: #{error.message}")
+    end
+
     def self.outcome(source, request_key, response)
       return { status: "rate_limited" } if response.status == 429
       return { status: "failed" } unless response.status == 200
