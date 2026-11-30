@@ -203,3 +203,7 @@ The specs never call the Federal Register or Regulations.gov; they use canned re
 - Ruby on Rails 8.1 and PostgreSQL, with Solid Queue and Solid Cache in the same database
 - Turbo and Stimulus through importmap, and Tailwind CSS
 - RSpec, Capybara and Selenium with Chrome for Testing
+
+## License
+
+Docket Clock is released under the [MIT License](LICENSE).
