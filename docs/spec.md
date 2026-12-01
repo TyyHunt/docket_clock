@@ -29,7 +29,7 @@ Full detail, sources and the problem list with fixture slots: `docs/providers.md
 Two contexts as namespaced models (ADR 0001):
 
 - `Sources` (`app/models/sources/`): `Transport` (live `Net::HTTP`; replay from recordings), `Requests` (every request key), `Recorder`, `Sync`, one parser per provider, `PrintedHour`, `Fetch`. Facade: `Sources.sync(source, mode)`.
-- `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`, `Dockets.missing_fr_numbers`, `Dockets.board(filters)`.
+- `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`, `Dockets.replan` (every docket that is not retired, at `Clock.now`, under the apply lock), `Dockets.missing_fr_numbers`, `Dockets.board(filters)`.
 
 `Sources` builds `ClaimData` and calls `Dockets.apply` with them and the fetch row they came from. `Dockets` never parses a payload, builds a URL or names a `Sources` constant, and touches the fetch row only to record the apply on it. `spec/boundary_spec.rb` fails on `Net::HTTP` or `JSON.parse` outside `app/models/sources`, on `Sources::` in any other model, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
 
@@ -183,14 +183,14 @@ Exactly one match, with no other time word in those sentences, gives an `instant
 ## 9. Screens
 
 1. **Board** (`/`, readable signed out).
-   - Replay banner with the capture clock and Previous and Next capture (signed in, demo only).
+   - Replay banner, demo only: the capture clock and its place among the captures; signed in, Previous and Next capture set the demo clock to the adjacent capture's time and run `Dockets.replan`. Only the clock moves; every capture's data stays applied.
    - Tiles: closing today (plan still ahead on today's Eastern date), conflicts, hour differs, claims set aside (each claim once).
    - Filters: agency select, status select, text field, Apply.
    - Table: open dockets by plan-against instant, then those with no date, then closed ones. Columns: plan-against instant in Eastern, docket, Federal Register value, Regulations.gov value, status in words with an icon. Below it: "Federal Register only: awaiting Regulations.gov".
    - Right column: the "Why this date" frame and source freshness.
    - Turbo Frame `board` wraps tiles and table; the form targets it with `data-turbo-action="advance"`, so filters live in the URL.
    - Turbo Frame `why_this_date`; docket links target it with `data-turbo-action="advance"`.
-   - `turbo_refreshes_with method: :morph, scroll: :preserve`: Next capture POSTs, redirects 303 to the exact current URL, and the board morphs.
+   - `turbo_refreshes_with method: :morph, scroll: :preserve`: Next capture POSTs to `/capture_steps`, which redirects 303 to the referring URL, query string included, and the board morphs.
    - `filter_controller`: submits the text field 300 ms after typing; selects submit through Apply or Enter; writes "N dockets shown" to a `role="status"` region outside the frame.
    - `panel_controller`: focuses the panel heading (`tabindex="-1"`) on `turbo:frame-load`; Esc (`keydown.esc@window`), outside a form field, restores the placeholder from a Stimulus value and returns focus to the opener found by `data-docket-id`; on `turbo:frame-missing` shows "Could not load this docket. Open its page." as an alert.
 2. **Docket page** (`/dockets/:id`): the same partial, every link with its rule, the docket's events and its fetches. Works without JavaScript.

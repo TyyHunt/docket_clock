@@ -79,10 +79,10 @@ RSpec.describe "Change feed page", type: :request do
 
   it "links the pages from the nav, and offers sign-in or sign-out" do
     get "/"
-    expect(html.all("nav a").map(&:text)).to eq([ "Board", "Change feed", "Sign in" ])
+    expect(html.all("nav a").map(&:text)).to eq([ "Board", "Change feed", "Sources", "Sign in" ])
 
     sign_in
     get "/"
-    expect(html.all("nav a, nav button").map(&:text)).to eq([ "Board", "Change feed", "API tokens", "Sign out" ])
+    expect(html.all("nav a, nav button").map(&:text)).to eq([ "Board", "Change feed", "Sources", "API tokens", "Sign out" ])
   end
 end

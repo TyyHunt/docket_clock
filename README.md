@@ -37,6 +37,8 @@ bin/demo
 
 `bin/demo` empties the app's tables in the development database, people and tokens included, along with the consumer's saved state. Then it replays every capture in order through the same sync code the hourly jobs use, with the clock set to each capture's time. When it's done, it starts the app with the clock left at the last capture and prints the demo login and a `bin/consumer` command with a fresh token.
 
+The board shows the stopped clock and which capture it's on. Signed in, Previous capture and Next capture move the clock to the capture before or after and plan every docket again at that time, so you can watch a deadline pass. Only the clock moves; the data from every capture stays loaded. The board refreshes in place and keeps its filters and scroll position.
+
 It never makes a live request or starts the job worker, and it won't run outside development or against a database whose name doesn't end in `_development`. If a capture is missing a request, it prints which one and carries on. You'll need at least one capture from [`bin/record`](#recording-captures) first.
 
 ### Hourly sync
@@ -87,6 +89,10 @@ Each docket also has its own page at `/dockets/:id`. It shows the same panel plu
 ### Keyboard
 
 The board works from the keyboard. Search updates shortly after you stop typing. The agency and status dropdowns wait for Apply or Enter, so changing one never reloads the page by itself. Enter opens a docket's panel and moves focus to its heading. Esc closes it and puts focus back on the docket, unless you're typing in a form field. Screen readers hear how many dockets are showing, and if a docket fails to load the panel announces it.
+
+## Sources
+
+`/sources` shows how the reads are going: each website's last good read and when it was last rate limited, the reads in the last 24 hours counted by status, the newest failed jobs with their errors, and the 50 newest fetches. Each fetch has its own page with its request, status and record counts and the first 4 KB of the body it stored. The docket page and the "Why this date" panel link to the fetch behind each claim.
 
 ## API
 

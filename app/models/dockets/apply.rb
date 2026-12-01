@@ -37,17 +37,25 @@ module Dockets
     end
 
     def call
+      locked { write }
+    end
+
+    def replan
+      locked { Docket.where.not(status: "retired").order(:id).each { |docket| evaluate(docket) } }
+    end
+
+    private
+
+    def locked
       Claim.transaction do
         Claim.with_connection do |connection|
           connection.execute("SET LOCAL lock_timeout = '30s'")
           connection.execute("SELECT pg_advisory_xact_lock(#{APPLY_LOCK_KEY})")
         end
         @now = Clock.now
-        write
+        yield
       end
     end
-
-    private
 
     def write
       rows = newest_per_claim(@claim_data.map { |data| row(data) })

@@ -1,5 +1,7 @@
 module Sources
   class Fetch < ApplicationRecord
+    STATUSES = %w[ok unchanged failed rate_limited malformed regressed].freeze
+
     def self.record(source:, mode:, request_key:, fetched_at:, response:)
       create!(
         source: source,

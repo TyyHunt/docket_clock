@@ -31,6 +31,7 @@ RSpec.describe "Docket page", type: :request do
       [ "2026-21420", "Federal Register", "Dec 15, 2026, 5:00 p.m.", printed.squish, "Federal Register number", "Used", "Fetch #{fr.id}" ],
       [ "CMS-2026-3533-0002", "Regulations.gov", "Dec 15, 2026, 11:59:59 p.m.", "2026-12-16T04:59:59Z", "Regulations.gov docket", "Used", "Fetch #{rg.id}" ]
     ])
+    expect(page.find("#why_this_date")).to have_css("a[href='/fetches/#{fr.id}'][data-turbo-frame=_top]", text: "Fetch #{fr.id}")
   end
 
   it "names the rule that set a claim aside, and says when a printed time was not read" do
@@ -72,6 +73,7 @@ RSpec.describe "Docket page", type: :request do
       "Nov 28, 2026, 9:00 p.m.: deadline changed, One source, plan Dec 22, 2026, 11:59:59 p.m."
     ])
     expect(page.all("#fetches li").map { |item| item.text.squish }).to eq([ "Fetch #{second.id}: Regulations.gov window, read Nov 28, 2026, 9:00 p.m., ok" ])
+    expect(page.find("#fetches")).to have_link("Fetch #{second.id}", href: "/fetches/#{second.id}")
   end
 
   it "reads the fetches' columns it shows, not their bodies" do
