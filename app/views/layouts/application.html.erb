@@ -24,6 +24,7 @@
   </head>
 
   <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-paper focus:px-3 focus:py-2 underline">Skip to content</a>
     <header class="container mx-auto mt-6 px-5">
       <nav aria-label="Main" class="flex flex-wrap items-center gap-4">
         <%= link_to "Board", root_path, class: "underline" %>
@@ -37,7 +38,7 @@
         <% end %>
       </nav>
     </header>
-    <main class="container mx-auto mt-8 px-5 flex">
+    <main id="main" tabindex="-1" class="container mx-auto mt-8 px-5 flex">
       <%= yield %>
     </main>
   </body>

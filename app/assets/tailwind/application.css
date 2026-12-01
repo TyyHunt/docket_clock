@@ -1,1 +1,36 @@
 @import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-ink: #111827;
+  --color-paper: #ffffff;
+  --color-muted: #4b5563;
+  --color-edge: #6b7280;
+  --color-focus: #1d4ed8;
+  --color-action: #1d4ed8;
+  --color-action-hover: #1e40af;
+  --color-on-action: #ffffff;
+  --color-alert: #b91c1c;
+  --color-alert-bg: #fef2f2;
+  --color-notice: #166534;
+  --color-notice-bg: #f0fdf4;
+  --color-warning: #fef3c7;
+  --color-warning-edge: #b45309;
+}
+
+@layer base {
+  body {
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+  }
+
+  ::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}

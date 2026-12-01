@@ -90,6 +90,8 @@ Each docket also has its own page at `/dockets/:id`. It shows the same panel plu
 
 The board works from the keyboard. Search updates shortly after you stop typing. The agency and status dropdowns wait for Apply or Enter, so changing one never reloads the page by itself. Enter opens a docket's panel and moves focus to its heading. Esc closes it and puts focus back on the docket, unless you're typing in a form field. Screen readers hear how many dockets are showing, and if a docket fails to load the panel announces it.
 
+Every page starts with a Skip to content link, and anything focused from the keyboard gets the same 3 px blue outline. Colours come from one palette, the `@theme` block in `app/assets/tailwind/application.css`. A spec checks that every text colour reaches 4.5:1 and every border and the focus ring 3:1 against the colour behind it, and that no view uses a colour outside the palette. Another checks that each page has one `h1`, captioned tables with scoped headers, and a label on every field.
+
 ## Sources
 
 `/sources` shows how the reads are going: each website's last good read and when it was last rate limited, the reads in the last 24 hours counted by status, the newest failed jobs with their errors, and the 50 newest fetches. Each fetch has its own page with its request, status and record counts and the first 4 KB of the body it stored. The docket page and the "Why this date" panel link to the fetch behind each claim.
