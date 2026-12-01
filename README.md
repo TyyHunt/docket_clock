@@ -144,9 +144,20 @@ You can also run each group of specs on its own:
 
 Once `bin/record` has made a capture, `spec/golden_spec.rb` replays every capture and compares the first 10 dockets on the board with `spec/golden/dockets.yml`. `UPDATE_GOLDEN=1` rewrites that file. Until then the spec, and the checks on recordings, are skipped.
 
+## Limits
+
+- It runs on your machine. There's no hosted version, and it has had no users yet.
+- It reads two agencies, CMS and FDA, a few hundred records in all. Nothing has run at a larger scale; [docs/scaling.md](docs/scaling.md) says what would change.
+- It shows the safest time to plan against, but it isn't legal advice. The agency's own notice governs.
+- It has one worker, one feed and one consumer. The ordering and redelivery guarantees are argued and tested here, not proven in production.
+- Until `bin/record` makes the first capture, the specs run on canned responses, the golden-file check is skipped and the performance notes use synthetic data.
+
 ## Documentation
 
 - [Explainer](docs/explainer.md): a plain-English overview for a regulatory-affairs lead.
+- [Runbook](docs/runbook.md): what each failure looks like, what the app already did, and what's left to do.
+- [Scaling](docs/scaling.md): the request budget, and what changes at 10 and 100 agencies.
+- [Performance](docs/performance.md): query plans and times, and how to measure them again.
 - [Design specification](docs/spec.md): the data model, deadline rules, events, screens and failure handling.
 - [Decision records](docs/adr/README.md): 22 architecture decisions and the alternatives each one rejected.
 - [Providers](docs/providers.md): how both APIs behave and the problems the app has to handle.
@@ -156,6 +167,10 @@ Once `bin/record` has made a capture, `spec/golden_spec.rb` replays every captur
 - Ruby on Rails 8.1 and PostgreSQL, with Solid Queue and Solid Cache in the same database
 - Turbo and Stimulus through importmap, and Tailwind CSS
 - RSpec, Capybara and Selenium with Chrome for Testing
+
+## How it was built
+
+I designed and built Docket Clock over a week starting in late November 2026 with AI help. Several AI models reviewed the design independently; each decision record in `docs/adr/` names the alternatives it rejected. An AI coding assistant wrote code from specs and decisions I set, and every change landed through a pull request with CI. I turned down its suggestions where they didn't fit: it proposed writing the README only before the repository went public, and I had it grow with each pull request instead.
 
 ## License
 
