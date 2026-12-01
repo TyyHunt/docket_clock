@@ -198,7 +198,7 @@ Exactly one match, with no other time word in those sentences, gives an `instant
 4. **Change feed** (`/events`): the last 100 events, the head id, each token's acknowledged cursor and lag.
 5. **Sign in** and **API tokens**; styled 404, 422 and 500 pages.
 
-Keyboard and WCAG 2.1 AA: native controls only; a skip link; one `:focus-visible` style (3 px `#1d4ed8` outline, 6.7:1 on white); status never by colour alone; table `<caption>` and `scope`. `spec/a11y/contrast_spec.rb` computes every pair in the one palette file (4.5:1 for text, 3:1 for the focus ring). A keyboard-only system spec tabs to a docket, presses Enter, finds focus on the panel heading, presses Esc and finds focus back on the link.
+Keyboard and WCAG 2.1 AA: native controls only; a skip link; one `:focus-visible` style (3 px `#1d4ed8` outline, 6.7:1 on white); status never by colour alone; table `<caption>` and `scope`. `spec/a11y/contrast_spec.rb` computes every pair in the one palette file, the `@theme` block of `app/assets/tailwind/application.css` (4.5:1 for text, 3:1 for borders and the focus ring), and fails on a view that uses a colour outside it. `spec/a11y/structure_spec.rb` checks every page for a language, one `h1`, a skip link to `main`, captioned tables with scoped headers and labelled controls. A keyboard-only system spec tabs to a docket, presses Enter, finds focus on the panel heading, presses Esc and finds focus back on the link.
 
 ## 10. Failure states
 

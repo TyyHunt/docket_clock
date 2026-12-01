@@ -29,7 +29,7 @@ RSpec.describe "Keyboard", type: :system do
 
     press(:enter)
 
-    expect(page.evaluate_script("document.activeElement.id")).to eq("main")
+    expect(page).to have_css("main#main:focus")
   end
 
   it "draws one focus ring, a 3 px #1d4ed8 outline, on every control of the board" do

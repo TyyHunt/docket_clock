@@ -4,7 +4,7 @@
 
   <% if @captures %>
     <section aria-label="Replay" class="mt-4 flex flex-wrap items-center gap-4 border rounded px-3 py-2">
-      <p>Replaying captures. The clock is stopped at <%= eastern(@board.now, "instant") %> Eastern, capture <%= @captures.count { |time| time <= @board.now } %> of <%= @captures.size %>.</p>
+      <p role="status">Replaying captures. The clock is stopped at <%= eastern(@board.now, "instant") %> Eastern, capture <%= @captures.count { |time| time <= @board.now } %> of <%= @captures.size %>.</p>
       <% if authenticated? %>
         <% if @captures.any? { |time| time < @board.now } %>
           <%= button_to "Previous capture", capture_steps_path, params: { step: "previous" }, class: "border rounded px-3 py-1" %>
@@ -18,7 +18,7 @@
 
   <% unless @board.empty? %>
     <% @stale.each do |source, at| %>
-      <p data-stale class="mt-4 border border-amber-500 bg-amber-100 rounded px-3 py-2">
+      <p data-stale class="mt-4 border border-warning-edge bg-warning rounded px-3 py-2">
         <% if at %>
           <%= source_name(source) %> has had no good read for over three hours: its values below are as of <%= eastern(at, "instant") %> Eastern.
         <% else %>
