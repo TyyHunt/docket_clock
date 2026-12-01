@@ -55,6 +55,15 @@ RSpec.describe "Sources page", type: :request do
     ])
   end
 
+  it "lists the Federal Register numbers skipped for 24 hours after failing 3 times running" do
+    3.times { |hour| fetch("federal_register", "failed", now - (3 - hour).hours, request_key: Sources::Requests.backfill([ "2026-24021" ]), http_status: 500) }
+    fetch("federal_register", "failed", now - 1.hour, request_key: Sources::Requests.backfill([ "2026-22812" ]), http_status: 500)
+
+    get "/sources"
+
+    expect(html.find("#skipped").text.squish).to eq("Skipped for 24 hours after failing 3 times running: 2026-24021.")
+  end
+
   it "lists failed jobs, newest first, with their arguments and error" do
     job = SolidQueue::Job.create!(queue_name: "default", class_name: "SyncJob", arguments: SyncJob.new("regulations_gov", "window").serialize)
     job.failed_with(Sources::Unavailable.new("regulations_gov window had a failed or unapplied read"))

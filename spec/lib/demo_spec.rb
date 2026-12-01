@@ -40,6 +40,18 @@ RSpec.describe Demo do
     expect(out.string).to eq("Replayed 2026-11-27T203700Z\nReplayed 2026-11-28T203700Z\n")
   end
 
+  it "replays the sweeps and backfill a capture holds, finding a recording for every request" do
+    capture("2026-11-27T203700Z", [ document("2026-12-16T04:59:59Z", "2026-11-20T12:00:00Z") ])
+
+    described_class.new(root: root, out: out).replay
+
+    expect(out.string).to eq("Replayed 2026-11-27T203700Z\n")
+    expect(Sources::Fetch.order(:id).pluck(:source, :mode)).to eq([
+      %w[federal_register window], %w[federal_register window], %w[regulations_gov window], %w[regulations_gov window],
+      %w[regulations_gov sweep], %w[federal_register backfill]
+    ])
+  end
+
   it "reports a window the capture holds as failed, and goes on" do
     responses["/v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=2026-11-27&page[size]=250&page[number]=1"] = [ 503, {}, "Service Unavailable" ]
     capture("2026-11-27T203700Z", [])

@@ -180,7 +180,7 @@ RSpec.describe Dockets::Apply do
       Dockets.apply(fetch, [ claim_data ])
 
       expect(Dockets::Event.where(docket_id: docket.id).pluck(:kind, :occurred_at, :payload)).to eq([ [ "docket.opened", fetched_at, {
-        "docket" => { "key" => "CMS-2026-3533", "agency" => "CMS", "title" => "Medicare Program; Proposed Rule", "status" => "single_source", "rule" => "D4", "plan_closes_at" => "2026-12-16T04:59:59Z", "plan_precision" => "instant" },
+        "docket" => { "key" => "CMS-2026-3533", "agency" => "CMS", "title" => "Medicare Program; Proposed Rule", "status" => "single_source", "rule" => "D4", "plan_closes_at" => "2026-12-16T04:59:59Z", "plan_precision" => "instant", "retired_into" => nil },
         "previous" => { "status" => nil, "plan_closes_at" => nil }
       } ] ])
     end
@@ -377,6 +377,126 @@ RSpec.describe Dockets::Apply do
       Dockets.replan
 
       expect(retired.reload).to have_attributes(status: "retired", evaluated_at: nil)
+    end
+  end
+
+  describe "sweeps, windows, backfill and catch-all copies" do
+    before { travel_to(fetched_at) }
+
+    def docket(key = "CMS-2026-3533")
+      Dockets::Docket.find_by!(key: key)
+    end
+
+    def links(key = "CMS-2026-3533")
+      Dockets::DocketClaim.where(docket_id: docket(key).id).map { |link| [ link.claim.source_id, link.link_method, link.set_aside_reason ] }.sort
+    end
+
+    it "lists the Federal Register numbers open dockets cite that no Federal Register claim holds, sorted" do
+      Dockets.apply(fetch, [ claim_data(fr_document_number: "2026-24021"), claim_data(source_id: "CMS-2026-3533-0005", fr_document_number: "2026-21420") ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3700-0001", rg_docket_id: "CMS-2026-3700", fr_document_number: "2026-11111", closes_at: Time.utc(2026, 11, 1)) ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3800-0001", rg_docket_id: "CMS-2026-3800", fr_document_number: "2026-19913") ])
+      Dockets.apply(fetch, [ claim_data(source: "federal_register", source_id: "2026-21420", rg_docket_id: nil) ])
+
+      expect(Dockets.missing_fr_numbers).to eq(%w[2026-19913 2026-24021])
+    end
+
+    it "lists the open dockets a sweep reads, leaving out catch-all dockets" do
+      Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: "2026-21151") ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3700-0001", rg_docket_id: "CMS-2026-3700", fr_document_number: nil, closes_at: Time.utc(2026, 11, 1)) ])
+
+      expect(Dockets.sweepable).to eq([ "CMS-2026-3533" ])
+    end
+
+    it "sets aside a claim a complete sweep of its docket missed as gone, and plans the docket again" do
+      Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005", closes_at: Time.utc(2026, 12, 21, 4, 59, 59)) ])
+
+      Dockets.sweep_done("CMS-2026-3533", [ "CMS-2026-3533-0005" ])
+
+      expect(stored.gone_at).to eq(fetched_at)
+      expect(links).to eq([ [ "CMS-2026-3533-0002", "rg_docket", "gone" ], [ "CMS-2026-3533-0005", "rg_docket", nil ] ])
+      expect(docket).to have_attributes(plan_closes_at: Time.utc(2026, 12, 21, 4, 59, 59))
+      expect(Dockets::Event.order(:id).last.kind).to eq("docket.deadline_changed")
+    end
+
+    it "clears gone when a sweep or a window sees the claim again" do
+      Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005", closes_at: Time.utc(2026, 12, 21, 4, 59, 59)) ])
+      Dockets.sweep_done("CMS-2026-3533", [ "CMS-2026-3533-0005" ])
+
+      Dockets.sweep_done("CMS-2026-3533", [ "CMS-2026-3533-0002", "CMS-2026-3533-0005" ])
+
+      expect(stored.gone_at).to be_nil
+      expect(docket.plan_closes_at).to eq(Time.utc(2026, 12, 16, 4, 59, 59))
+
+      Dockets.sweep_done("CMS-2026-3533", [ "CMS-2026-3533-0005" ])
+      Dockets.window_done([ "CMS-2026-3533-0002" ])
+
+      expect(stored.gone_at).to be_nil
+      expect(links.first).to eq([ "CMS-2026-3533-0002", "rg_docket", nil ])
+    end
+
+    it "names the dockets of open claims a complete window missed, so they can be swept" do
+      Dockets.apply(fetch, [ claim_data, claim_data(source_id: "CMS-2026-3533-0005") ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3700-0001", rg_docket_id: "CMS-2026-3700", closes_at: Time.utc(2026, 11, 28, 22)) ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3800-0001", rg_docket_id: "CMS-2026-3800", closes_at: nil, closes_precision: nil) ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", fr_document_number: "2026-21151") ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3900-0001", rg_docket_id: "CMS-2026-3900") ])
+
+      expect(Dockets.window_done([ "CMS-2026-3533-0002", "CMS-2026-3900-0001" ])).to eq([ "CMS-2026-3533" ])
+    end
+
+    it "closes a docket whose plan has passed, with no new read" do
+      Dockets.apply(fetch, [ claim_data ])
+      travel_to(Time.utc(2026, 12, 16, 5))
+
+      Dockets.close_passed
+
+      expect(docket).to have_attributes(status: "closed", rule: "D2", evaluated_at: Time.utc(2026, 12, 16, 5))
+      expect(Dockets::Event.order(:id).last.kind).to eq("docket.status_changed")
+    end
+
+    it "links a catch-all copy of a number a specific docket holds into that docket, set aside as a duplicate posting" do
+      Dockets.apply(fetch, [ claim_data ])
+
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", closes_at: Time.utc(2026, 12, 9, 4, 59, 59)) ])
+
+      expect(Dockets::Docket.pluck(:key)).to eq([ "CMS-2026-3533" ])
+      expect(links).to eq([ [ "CMS-2026-3533-0002", "rg_docket", nil ], [ "CMS_FRDOC_0001-0001", "fr_doc_num", "duplicate_posting" ] ])
+      expect(docket.plan_closes_at).to eq(Time.utc(2026, 12, 16, 4, 59, 59))
+    end
+
+    it "moves a catch-all copy into the specific docket that later holds its number, and retires the emptied composite docket into it" do
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", closes_at: Time.utc(2026, 12, 9, 4, 59, 59)) ])
+      Dockets.apply(fetch, [ claim_data(source: "federal_register", source_id: "2026-21420", rg_docket_id: nil, closes_at: Time.utc(2026, 12, 15, 22)) ])
+      composite = docket("CMS_FRDOC_0001:2026-21420")
+
+      Dockets.apply(fetch, [ claim_data ])
+
+      expect(composite.reload).to have_attributes(status: "retired", retired_into_id: docket.id, plan_closes_at: nil)
+      expect(Dockets::DocketClaim.where(docket_id: composite.id)).to be_empty
+      expect(links).to eq([ [ "2026-21420", "fr_doc_num", nil ], [ "CMS-2026-3533-0002", "rg_docket", nil ], [ "CMS_FRDOC_0001-0001", "fr_doc_num", "duplicate_posting" ] ])
+      retired = Dockets::Event.where(docket_id: composite.id).order(:id).last
+      expect(retired.kind).to eq("docket.retired")
+      expect(retired.payload["docket"]).to include("status" => "retired", "retired_into" => "CMS-2026-3533")
+    end
+
+    it "keeps a catch-all copy linked when the specific docket's cited numbers are checked again" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001") ])
+
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day, closes_at: Time.utc(2026, 12, 23, 4, 59, 59)) ])
+
+      expect(links.last).to eq([ "CMS_FRDOC_0001-0001", "fr_doc_num", "duplicate_posting" ])
+    end
+
+    it "plans a retired docket never again" do
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001") ])
+      Dockets.apply(fetch, [ claim_data ])
+      travel_to(Time.utc(2026, 12, 17))
+
+      Dockets.close_passed
+      Dockets.replan
+
+      expect(docket("CMS_FRDOC_0001:2026-21420").status).to eq("retired")
     end
   end
 end

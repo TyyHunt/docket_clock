@@ -35,6 +35,12 @@ RSpec.describe "Board", type: :request do
     ])
   end
 
+  it "says a docket is awaiting the Federal Register number it cites until that document is read" do
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-24021"))
+
+    expect(row(board, "CMS-2026-3533")[2]).to eq("Awaiting Federal Register 2026-24021")
+  end
+
   it "shows a day-precision value as the end of its day, and a missing value as none" do
     read(federal_register("2026-21954", Time.utc(2026, 12, 16, 4, 59, 59), precision: "day"))
     read(regulations_gov("CMS-2026-3700-0001", "CMS-2026-3700", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21954"))
