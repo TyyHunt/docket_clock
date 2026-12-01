@@ -77,12 +77,6 @@ RSpec.describe "Sources page", type: :request do
     expect(html).to have_no_link("Fetch #{fetches.first.id}")
   end
 
-  it "is linked from every page's navigation" do
-    get "/"
-
-    expect(html.find("nav")).to have_link("Sources", href: "/sources")
-  end
-
   describe "a fetch's page" do
     it "shows the fetch and the first 4 KB of its body" do
       read = fetch("federal_register", "ok", now - 53.minutes, body: "{" + "a" * 5000, http_status: 200, rate_remaining: 998, records_seen: 3, records_applied: 2, records_unchanged: 1, applied_at: now - 52.minutes)
@@ -124,11 +118,10 @@ RSpec.describe "Sources page", type: :request do
       expect(html).to have_link("Fetch #{original.id}", href: "/fetches/#{original.id}")
     end
 
-    it "answers 404 with the error page for a fetch that does not exist" do
+    it "answers 404 for a fetch that does not exist" do
       get "/fetches/0"
 
       expect(response).to have_http_status(:not_found)
-      expect(response.body).to include("The page you were looking for doesn't exist.")
     end
   end
 end

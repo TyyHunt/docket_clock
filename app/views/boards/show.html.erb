@@ -1,5 +1,20 @@
+<% turbo_refreshes_with method: :morph, scroll: :preserve %>
 <div class="w-full">
   <h1 class="text-2xl font-bold">Docket Clock</h1>
+
+  <% if @captures %>
+    <section aria-label="Replay" class="mt-4 flex flex-wrap items-center gap-4 border rounded px-3 py-2">
+      <p>Replaying captures. The clock is stopped at <%= eastern(@board.now, "instant") %> Eastern, capture <%= @captures.count { |time| time <= @board.now } %> of <%= @captures.size %>.</p>
+      <% if authenticated? %>
+        <% if @captures.any? { |time| time < @board.now } %>
+          <%= button_to "Previous capture", capture_steps_path, params: { step: "previous" }, class: "border rounded px-3 py-1" %>
+        <% end %>
+        <% if @captures.any? { |time| time > @board.now } %>
+          <%= button_to "Next capture", capture_steps_path, params: { step: "next" }, class: "border rounded px-3 py-1 font-semibold" %>
+        <% end %>
+      <% end %>
+    </section>
+  <% end %>
 
   <% unless @board.empty? %>
     <% @stale.each do |source, at| %>

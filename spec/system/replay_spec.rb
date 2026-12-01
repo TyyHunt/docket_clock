@@ -25,8 +25,9 @@ RSpec.describe "Replaying captures", type: :system do
     expect(page).to have_current_path("/?agency=CMS&status=&q=")
     expect(page).to have_css("tbody tr", text: "Hour differs", count: 30)
 
-    page.execute_script("window.scrollTo(0, 600); document.querySelector('h1').kept = true")
+    page.execute_script("window.scrollTo(0, 600); document.querySelector('h1').kept = true; addEventListener('turbo:load', () => window.loaded = true)")
     page.execute_script("Array.from(document.querySelectorAll('button')).find((button) => button.textContent == 'Next capture').form.requestSubmit()")
+    page.evaluate_async_script("const done = arguments[0]; (function wait() { window.loaded ? done() : setTimeout(wait, 20) })()")
 
     expect(page).to have_css("[aria-label=Replay]", text: "capture 2 of 2")
     expect(page).to have_css("tbody tr", text: "One source", count: 30)

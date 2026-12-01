@@ -76,7 +76,7 @@ RSpec.describe "Replaying captures", type: :request do
     sign_in
     stop_clock_at(first)
 
-    patch "/demo_clock", params: { step: "next" }, headers: { "Referer" => "http://www.example.com/?agency=CMS&status=&q=" }
+    post "/capture_steps", params: { step: "next" }, headers: { "Referer" => "http://www.example.com/?agency=CMS&status=&q=" }
 
     expect(response).to have_http_status(:see_other)
     expect(response.location).to eq("http://www.example.com/?agency=CMS&status=&q=")
@@ -90,7 +90,7 @@ RSpec.describe "Replaying captures", type: :request do
     stop_clock_at(second)
     Dockets.replan
 
-    patch "/demo_clock", params: { step: "previous" }
+    post "/capture_steps", params: { step: "previous" }
 
     expect(response).to redirect_to("/")
     expect(response).to have_http_status(:see_other)
@@ -102,7 +102,7 @@ RSpec.describe "Replaying captures", type: :request do
     sign_in
     stop_clock_at(third)
 
-    expect { patch "/demo_clock", params: { step: "next" } }.not_to change(Dockets::Event, :count)
+    expect { post "/capture_steps", params: { step: "next" } }.not_to change(Dockets::Event, :count)
 
     expect(response).to have_http_status(:see_other)
     expect(Dockets::Clock.now).to eq(third)
@@ -111,7 +111,7 @@ RSpec.describe "Replaying captures", type: :request do
   it "sends a signed-out person to sign in, and leaves the clock alone" do
     stop_clock_at(first)
 
-    patch "/demo_clock", params: { step: "next" }
+    post "/capture_steps", params: { step: "next" }
 
     expect(response).to redirect_to("/session/new")
     follow_redirect!
@@ -122,7 +122,7 @@ RSpec.describe "Replaying captures", type: :request do
   it "answers 404 when no capture is being replayed" do
     sign_in
 
-    patch "/demo_clock", params: { step: "next" }
+    post "/capture_steps", params: { step: "next" }
 
     expect(response).to have_http_status(:not_found)
     expect(Dockets::Setting.pick(:demo_clock)).to be_nil
@@ -132,7 +132,7 @@ RSpec.describe "Replaying captures", type: :request do
     sign_in
     stop_clock_at(first)
 
-    patch "/demo_clock", params: { step: "last" }
+    post "/capture_steps", params: { step: "last" }
 
     expect(response).to have_http_status(:bad_request)
     expect(Dockets::Clock.now).to eq(first)

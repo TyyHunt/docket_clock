@@ -39,7 +39,7 @@
             <td class="py-1 pr-3 whitespace-pre-line"><%= claim.closes_raw %></td>
             <td class="py-1 pr-3"><%= link_method_label(link.link_method) %></td>
             <td class="py-1 pr-3"><%= set_aside_label(link.set_aside_reason) %></td>
-            <td class="py-1">Fetch <%= claim.fetch_id %></td>
+            <td class="py-1"><%= link_to "Fetch #{claim.fetch_id}", fetch_path(claim.fetch_id), class: "underline", data: { turbo_frame: "_top" } %></td>
           </tr>
         <% end %>
       </tbody>

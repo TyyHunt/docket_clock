@@ -28,6 +28,7 @@
       <nav aria-label="Main" class="flex flex-wrap items-center gap-4">
         <%= link_to "Board", root_path, class: "underline" %>
         <%= link_to "Change feed", events_path, class: "underline" %>
+        <%= link_to "Sources", sources_path, class: "underline" %>
         <% if authenticated? %>
           <%= link_to "API tokens", api_tokens_path, class: "underline" %>
           <%= button_to "Sign out", session_path, method: :delete, class: "underline" %>

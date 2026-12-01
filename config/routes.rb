@@ -17,6 +17,9 @@ Rails.application.routes.draw do
   resources :dockets, only: :show
   resources :events, only: :index
   resources :api_tokens, only: %i[index create destroy]
+  resources :sources, only: :index
+  resources :fetches, only: :show
+  resources :capture_steps, only: :create
 
   namespace :api do
     namespace :v1 do

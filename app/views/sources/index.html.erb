@@ -1,0 +1,108 @@
+<% content_for :title, "Sources" %>
+<div class="w-full">
+  <h1 class="text-2xl font-bold">Sources</h1>
+
+  <ul id="freshness" class="mt-4">
+    <% @reads.each do |source, at| %>
+      <li>
+        <%= source_name(source) %>: <%= at ? "last good read #{eastern(at, "instant")} Eastern." : "no good read yet." %>
+        <% if @rate_limited[source] %>
+          Last rate limited <%= eastern(@rate_limited[source], "instant") %> Eastern.
+        <% end %>
+      </li>
+    <% end %>
+  </ul>
+
+  <h2 class="mt-8 font-semibold">Reads in the last 24 hours</h2>
+  <% if @counts.empty? %>
+    <p class="mt-2">No reads in the last 24 hours.</p>
+  <% else %>
+    <table id="counts" class="mt-2 text-left">
+      <caption class="text-left">Fetches by status in the 24 hours to <%= eastern(@now, "instant") %> Eastern</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="py-1 pr-4">Website</th>
+          <% @statuses.each do |status| %>
+            <th scope="col" class="py-1 pr-4"><%= status %></th>
+          <% end %>
+        </tr>
+      </thead>
+      <tbody>
+        <% @reads.each_key do |source| %>
+          <tr class="border-t">
+            <th scope="row" class="py-1 pr-4 font-normal"><%= source_name(source) %></th>
+            <% @statuses.each do |status| %>
+              <td class="py-1 pr-4"><%= @counts.fetch([ source, status ], 0) %></td>
+            <% end %>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% end %>
+
+  <h2 class="mt-8 font-semibold">Failed jobs</h2>
+  <% if @failed_jobs.empty? %>
+    <p class="mt-2">No failed jobs.</p>
+  <% else %>
+    <table id="failed_jobs" class="mt-2 text-left">
+      <caption class="text-left">The 20 newest failed jobs</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="py-1 pr-4">Failed (Eastern)</th>
+          <th scope="col" class="py-1 pr-4">Job</th>
+          <th scope="col" class="py-1">Error</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% @failed_jobs.each do |failed| %>
+          <tr class="border-t align-top">
+            <th scope="row" class="py-1 pr-4 font-normal whitespace-nowrap"><%= eastern(failed.created_at, "instant") %></th>
+            <td class="py-1 pr-4"><%= [ failed.job.class_name, *failed.job.arguments["arguments"] ].join(" ") %></td>
+            <td class="py-1"><%= failed.exception_class %>: <%= failed.message %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  <% end %>
+
+  <h2 class="mt-8 font-semibold">Fetches</h2>
+  <% if @fetches.empty? %>
+    <p class="mt-2">No fetches yet.</p>
+  <% else %>
+    <div class="mt-2 overflow-x-auto">
+      <table id="fetches" class="text-left">
+        <caption class="text-left">The 50 newest fetches</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="py-1 pr-4">Fetch</th>
+            <th scope="col" class="py-1 pr-4">Read (Eastern)</th>
+            <th scope="col" class="py-1 pr-4">Website</th>
+            <th scope="col" class="py-1 pr-4">Mode</th>
+            <th scope="col" class="py-1 pr-4">Status</th>
+            <th scope="col" class="py-1 pr-4">HTTP</th>
+            <th scope="col" class="py-1 pr-4">Seen</th>
+            <th scope="col" class="py-1 pr-4">Applied</th>
+            <th scope="col" class="py-1 pr-4">Unchanged</th>
+            <th scope="col" class="py-1">Refused</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% @fetches.each do |fetch| %>
+            <tr class="border-t">
+              <th scope="row" class="py-1 pr-4 font-normal"><%= link_to "Fetch #{fetch.id}", fetch_path(fetch), class: "underline" %></th>
+              <td class="py-1 pr-4 whitespace-nowrap"><%= eastern(fetch.fetched_at, "instant") %></td>
+              <td class="py-1 pr-4"><%= source_name(fetch.source) %></td>
+              <td class="py-1 pr-4"><%= fetch.mode %></td>
+              <td class="py-1 pr-4"><%= fetch.status %></td>
+              <td class="py-1 pr-4"><%= fetch.http_status %></td>
+              <td class="py-1 pr-4"><%= fetch.records_seen %></td>
+              <td class="py-1 pr-4"><%= fetch.records_applied %></td>
+              <td class="py-1 pr-4"><%= fetch.records_unchanged %></td>
+              <td class="py-1"><%= fetch.records_refused %></td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+  <% end %>
+</div>
