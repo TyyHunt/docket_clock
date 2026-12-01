@@ -61,6 +61,17 @@ RSpec.describe "Docket page", type: :request do
     expect(rows(page).first.values_at(2, 3, 5)).to eq([ "None", "", "S4: no end date given" ])
   end
 
+  it "names the docket a retired catch-all docket was merged into" do
+    read(regulations_gov("CMS_FRDOC_0001-0001", "CMS_FRDOC_0001", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"))
+    read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59), fr_document_number: "2026-21420"))
+
+    page = page_for("CMS_FRDOC_0001:2026-21420")
+
+    expect(page.find("#why_this_date [data-plan]").text.squish).to eq("Retired into CMS-2026-3533, which holds its claims now.")
+    expect(page).to have_link("CMS-2026-3533", href: "/dockets/#{docket("CMS-2026-3533").id}")
+    expect(page.all("#events li").last.text.squish).to eq("Nov 28, 2026, 6:00 p.m.: retired, Retired, plan None")
+  end
+
   it "lists the docket's events and the fetches behind its claims" do
     read(regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59)))
     travel_to(Time.utc(2026, 11, 29, 2))

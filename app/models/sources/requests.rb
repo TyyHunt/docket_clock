@@ -19,6 +19,14 @@ module Sources
       query("/api/v1/documents/#{numbers.join(",")}.json", "fields[]" => FEDERAL_REGISTER_FIELDS)
     end
 
+    def self.sweep_docket(request_key)
+      URI.decode_www_form(URI(request_key).query.to_s).to_h["filter[docketId]"]
+    end
+
+    def self.backfill_numbers(request_key)
+      request_key[%r{\A/api/v1/documents/([^/?]+)\.json}, 1]&.split(",")
+    end
+
     def self.full_page?(source, body)
       list, size = source == "federal_register" ? [ "results", 100 ] : [ "data", 250 ]
       JSON.parse(body).fetch(list, []).size == size

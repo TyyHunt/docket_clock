@@ -1,14 +1,18 @@
 <section data-docket-id="<%= docket.id %>">
   <h2 tabindex="-1" class="text-lg font-semibold">Why this date: <%= docket.key %></h2>
-  <p data-plan class="mt-2">
-    <% if docket.plan_closes_at %>
-      Plan against <%= eastern(docket.plan_closes_at, docket.plan_precision) %> Eastern.
-    <% else %>
-      No date to plan against.
-    <% end %>
-    <%= status_with_icon(docket.status) %>
-  </p>
-  <p data-rule class="mt-1"><%= rule_sentence(docket.rule) %></p>
+  <% if docket.retired_into %>
+    <p data-plan class="mt-2">Retired into <%= link_to docket.retired_into.key, docket_path(docket.retired_into), class: "underline", data: { turbo_frame: "_top" } %>, which holds its claims now.</p>
+  <% else %>
+    <p data-plan class="mt-2">
+      <% if docket.plan_closes_at %>
+        Plan against <%= eastern(docket.plan_closes_at, docket.plan_precision) %> Eastern.
+      <% else %>
+        No date to plan against.
+      <% end %>
+      <%= status_with_icon(docket.status) %>
+    </p>
+    <p data-rule class="mt-1"><%= rule_sentence(docket.rule) %></p>
+  <% end %>
 
   <div class="mt-4 overflow-x-auto">
     <table class="w-full text-left text-sm">

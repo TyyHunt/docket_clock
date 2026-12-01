@@ -4,6 +4,7 @@ class SourcesController < ApplicationController
   def index
     @now = Dockets::Clock.now
     @reads = Sources.last_good_reads
+    @skipped = Sources::Fetch.skipped_numbers(@now)
     @rate_limited = Sources::Fetch.where(status: "rate_limited").group(:source).maximum(:fetched_at)
     @statuses = Sources::Fetch::STATUSES
     @counts = Sources::Fetch.where(fetched_at: (@now - 24.hours)..@now).group(:source, :status).count

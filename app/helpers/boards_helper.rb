@@ -5,7 +5,8 @@ module BoardsHelper
     "agreed" => [ "Agreed", "✓" ],
     "single_source" => [ "One source", "●" ],
     "no_date" => [ "No date", "○" ],
-    "closed" => [ "Closed", "■" ]
+    "closed" => [ "Closed", "■" ],
+    "retired" => [ "Retired", "→" ]
   }.freeze
 
   SOURCE_NAMES = { "federal_register" => "Federal Register", "regulations_gov" => "Regulations.gov" }.freeze
@@ -21,6 +22,13 @@ module BoardsHelper
   def status_with_icon(status)
     label, icon = STATUS_LABELS.fetch(status)
     safe_join([ tag.span(icon, aria: { hidden: true }), " ", label ])
+  end
+
+  def federal_register_value(docket, claim)
+    return eastern(claim.closes_at, claim.closes_precision) if claim
+
+    numbers = docket.awaiting_numbers
+    numbers.any? ? "Awaiting Federal Register #{numbers.to_sentence}" : "None"
   end
 
   def eastern(time, precision)

@@ -7,7 +7,7 @@ RSpec.describe "Sources page", type: :request do
 
   def fetch(source, status, at, body: nil, **attributes)
     body ||= "{}" if %w[ok malformed regressed].include?(status)
-    Sources::Fetch.create!(source: source, mode: "window", request_key: "/v4/documents?page%5Bnumber%5D=1", status: status, body: body, body_sha256: body && Digest::SHA256.hexdigest(body), fetched_at: at, **attributes)
+    Sources::Fetch.create!({ source: source, mode: "window", request_key: "/v4/documents?page%5Bnumber%5D=1", status: status, body: body, body_sha256: body && Digest::SHA256.hexdigest(body), fetched_at: at }.merge(attributes))
   end
 
   def html
@@ -53,6 +53,15 @@ RSpec.describe "Sources page", type: :request do
       [ "Federal Register", "0", "0", "0", "0", "1", "0" ],
       [ "Regulations.gov", "1", "0", "1", "0", "0", "0" ]
     ])
+  end
+
+  it "lists the Federal Register numbers skipped for 24 hours after failing 3 times running" do
+    3.times { |hour| fetch("federal_register", "failed", now - (3 - hour).hours, mode: "backfill", request_key: Sources::Requests.backfill([ "2026-24021" ]), http_status: 500) }
+    fetch("federal_register", "failed", now - 1.hour, mode: "backfill", request_key: Sources::Requests.backfill([ "2026-22812" ]), http_status: 500)
+
+    get "/sources"
+
+    expect(html.find("#skipped").text.squish).to eq("Skipped for 24 hours after failing 3 times running: 2026-24021.")
   end
 
   it "lists failed jobs, newest first, with their arguments and error" do

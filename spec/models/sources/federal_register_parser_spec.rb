@@ -19,6 +19,10 @@ RSpec.describe Sources::FederalRegisterParser do
     described_class.call({ "count" => results.size, "results" => results }.to_json)
   end
 
+  it "reads the single document the by-number endpoint returns unwrapped" do
+    expect(described_class.call(result.to_json).map(&:source_id)).to eq([ "2026-21420" ])
+  end
+
   it "builds a claim from a result, reading the printed hour" do
     expect(parse(result)).to eq([ Dockets::ClaimData.new(
       source: "federal_register",

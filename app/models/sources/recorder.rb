@@ -21,7 +21,7 @@ module Sources
       published = @agencies.flat_map { |code, slug| window("federal_register", code, slug, today, "results") }.map { |document| document["document_number"] }
       documents = @agencies.flat_map { |code, slug| window("regulations_gov", code, slug, today, "data") }
       documents += dockets(documents).flat_map { |docket| pages("regulations_gov", "sweep", "sweep-#{docket}", "data") { |page| Requests.sweep(docket, page) } }
-      missing = documents.filter_map { |document| document.dig("attributes", "frDocNum") }.grep(/\A[A-Za-z0-9-]+\z/).uniq - published
+      missing = documents.filter_map { |document| document.dig("attributes", "frDocNum") }.grep(Dockets::FR_NUMBER).uniq - published
 
       missing.sort.each_slice(20).with_index(1) do |numbers, batch|
         get("federal_register", "backfill", "backfill-#{batch}", Requests.backfill(numbers))
