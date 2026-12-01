@@ -337,4 +337,46 @@ RSpec.describe Dockets::Apply do
       expect(Dockets::Docket.count).to eq(0)
     end
   end
+
+  describe "replanning every docket at the clock" do
+    before do
+      travel_to(fetched_at)
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch, [ claim_data(source: "federal_register", source_id: "2026-21420", rg_docket_id: nil, starts_at: nil, closes_at: Time.utc(2026, 12, 15, 22), provider_modified_at: nil) ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS-2026-3700-0001", rg_docket_id: "CMS-2026-3700", fr_document_number: nil, closes_at: Time.utc(2027, 1, 5, 4, 59, 59)) ])
+    end
+
+    def docket(key = "CMS-2026-3533")
+      Dockets::Docket.find_by!(key: key)
+    end
+
+    it "plans each docket again at the clock, and records an event only where the plan or status changed" do
+      last = Dockets::Event.maximum(:id)
+      travel_to(Time.utc(2026, 12, 15, 23))
+
+      Dockets.replan
+
+      expect(docket).to have_attributes(status: "single_source", rule: "D4", plan_closes_at: Time.utc(2026, 12, 16, 4, 59, 59), evaluated_at: Time.utc(2026, 12, 15, 23))
+      expect(docket("CMS-2026-3700").evaluated_at).to eq(Time.utc(2026, 12, 15, 23))
+      expect(Dockets::Event.where("id > ?", last).pluck(:kind, :docket_id, :occurred_at)).to eq([ [ "docket.deadline_changed", docket.id, Time.utc(2026, 12, 15, 23) ] ])
+    end
+
+    it "plans each docket again when the clock moves back" do
+      travel_to(Time.utc(2026, 12, 15, 23))
+      Dockets.replan
+      travel_to(fetched_at)
+
+      Dockets.replan
+
+      expect(docket).to have_attributes(status: "hour_differs", rule: "D6", plan_closes_at: Time.utc(2026, 12, 15, 22))
+    end
+
+    it "leaves a retired docket alone" do
+      retired = Dockets::Docket.create!(key: "CMS_FRDOC_0001:2026-21420", agency: "CMS", title: "Medicare Program; Proposed Rule", status: "retired", rule: "D1", retired_into_id: docket.id)
+
+      Dockets.replan
+
+      expect(retired.reload).to have_attributes(status: "retired", evaluated_at: nil)
+    end
+  end
 end
