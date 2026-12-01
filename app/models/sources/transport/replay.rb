@@ -15,6 +15,10 @@ module Sources
         end
       end
 
+      def request_keys(source, mode)
+        @recordings.filter_map { |(recorded, request_key), recording| request_key if recorded == source && recording[:sidecar]["mode"] == mode }
+      end
+
       def get(source, request_key)
         recording = @recordings.fetch([ source, request_key ]) { raise UnknownRequest, "No recording for #{source} #{request_key}" }
         body_path = recording[:sidecar_path].delete_suffix(".meta.json") + ".json"

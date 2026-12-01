@@ -62,7 +62,7 @@ RSpec.describe "API v1", type: :request do
       expect(json).to eq(
         "events" => [ {
           "id" => ids[1], "kind" => "docket.opened", "occurred_at" => "2026-11-28T23:00:00Z",
-          "docket" => { "key" => "CMS-2026-3700", "agency" => "CMS", "title" => "Medicare Program; Proposed Rule", "status" => "single_source", "rule" => "D4", "plan_closes_at" => "2026-12-20T04:59:59Z", "plan_precision" => "instant" },
+          "docket" => { "key" => "CMS-2026-3700", "agency" => "CMS", "title" => "Medicare Program; Proposed Rule", "status" => "single_source", "rule" => "D4", "plan_closes_at" => "2026-12-20T04:59:59Z", "plan_precision" => "instant", "retired_into" => nil },
           "previous" => { "status" => nil, "plan_closes_at" => nil }
         } ],
         "next_after" => ids[1],

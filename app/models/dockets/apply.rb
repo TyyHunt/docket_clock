@@ -31,7 +31,7 @@ module Dockets
       RETURNING id, source, source_id
     SQL
 
-    def initialize(fetch, claim_data)
+    def initialize(fetch = nil, claim_data = [])
       @fetch = fetch
       @claim_data = claim_data
     end
@@ -42,6 +42,31 @@ module Dockets
 
     def replan
       locked { Docket.where.not(status: "retired").order(:id).each { |docket| evaluate(docket) } }
+    end
+
+    def close_passed
+      locked { passed.order(:id).each { |docket| evaluate(docket) } }
+    end
+
+    def sweep_done(docket_key, seen)
+      locked do
+        claims = Claim.where(source: "regulations_gov", rg_docket_id: docket_key)
+        dockets = holding(claims)
+        claims.where.not(source_id: seen).where(gone_at: nil).update_all(gone_at: @now)
+        claims.where(source_id: seen).where.not(gone_at: nil).update_all(gone_at: nil)
+        dockets.each { |docket| evaluate(docket) }
+      end
+    end
+
+    def window_done(seen)
+      locked do
+        back = Claim.where(source: "regulations_gov", source_id: seen).where.not(gone_at: nil)
+        dockets = holding(back)
+        back.update_all(gone_at: nil)
+        dockets.each { |docket| evaluate(docket) }
+        missed = Claim.where(source: "regulations_gov", gone_at: nil).where("closes_at > ?", @now).where.not(source_id: seen).where.not(rg_docket_id: nil)
+        missed.distinct.order(:rg_docket_id).pluck(:rg_docket_id).grep_v(CATCH_ALL)
+      end
     end
 
     private
@@ -79,28 +104,75 @@ module Dockets
       )
     end
 
+    def passed
+      Docket.where(plan_closes_at: ..@now).where.not(status: %w[closed retired])
+    end
+
+    def holding(claims)
+      Docket.where(id: DocketClaim.where(claim_id: claims.select(:id)).select(:docket_id)).where.not(status: "retired").order(:id).to_a
+    end
+
     def place(claims)
       touched = claims.flat_map { |claim| link(claim) }
-      passed = Docket.where(plan_closes_at: ..@now).where.not(status: %w[closed retired])
-      (touched + passed.to_a).uniq.each { |docket| evaluate(docket) }
+      (touched + passed.to_a).uniq.each do |docket|
+        docket.reload
+        evaluate(docket) unless docket.retired?
+      end
     end
 
     def link(claim)
       return link_by_number(claim) if claim.source == "federal_register"
 
-      docket_key = docket_key_for(claim)
-      docket = Docket.find_by(key: docket_key) || open_docket(docket_key, claim) if docket_key
-      left = DocketClaim.where(claim: claim, link_method: "rg_docket").where.not(docket_id: docket&.id)
+      docket, link_method = placement(claim)
+      left = move(claim, docket, link_method)
+      if docket && !docket.composite?
+        left += adopt_copies(docket, claim)
+        left.uniq.select { |held| held.composite? && !held.docket_claims.exists?(link_method: "rg_docket") }.each { |held| retire(held, docket) }
+      end
+      (left + [ docket ]).compact.uniq.reject(&:retired?).each { |held| link_cited(held) }
+    end
+
+    def placement(claim)
+      return [ nil, nil ] unless claim.rg_docket_id
+      return [ find_or_open(claim.rg_docket_id, claim), "rg_docket" ] unless claim.rg_docket_id.match?(CATCH_ALL)
+      return [ nil, nil ] unless claim.fr_document_number
+
+      holder = holder_of(claim.fr_document_number)
+      holder ? [ holder, "fr_doc_num" ] : [ find_or_open("#{claim.rg_docket_id}:#{claim.fr_document_number}", claim), "rg_docket" ]
+    end
+
+    def holder_of(number)
+      held = DocketClaim.where(link_method: "rg_docket").joins(:claim).where(claims: { source: "regulations_gov", fr_document_number: number })
+      Docket.where(id: held.select(:docket_id)).where.not(status: "retired").order(:id).find { |docket| !docket.composite? }
+    end
+
+    def move(claim, docket, link_method)
+      left = DocketClaim.where(claim: claim).where.not(docket_id: docket&.id)
       dockets = Docket.where(id: left.select(:docket_id)).to_a
       left.delete_all
-      attach(docket, claim, "rg_docket") if docket
-      (dockets + [ docket ]).compact.each { |held| link_cited(held) }
+      attach(docket, claim, link_method) if docket
+      dockets
+    end
+
+    def adopt_copies(docket, claim)
+      return [] unless claim.fr_document_number
+
+      copies = Claim.where(source: "regulations_gov", fr_document_number: claim.fr_document_number).where.not(id: claim.id)
+      copies.select { |copy| copy.rg_docket_id&.match?(CATCH_ALL) }.flat_map { |copy| move(copy, docket, "fr_doc_num") }
+    end
+
+    def retire(docket, into)
+      previous = { status: docket.status, plan_closes_at: docket.plan_closes_at }
+      DocketClaim.where(docket_id: docket.id).delete_all
+      docket.update!(status: "retired", rule: "D1", plan_claim_id: nil, plan_closes_at: nil, plan_precision: nil, retired_into: into, evaluated_at: @now)
+      record(docket, "docket.retired", previous)
     end
 
     def link_cited(docket)
       numbers = Claim.where(id: docket.docket_claims.where(link_method: "rg_docket").select(:claim_id)).select(:fr_document_number)
       cited = Claim.where(source: "federal_register", source_id: numbers)
-      docket.docket_claims.where(link_method: "fr_doc_num").where.not(claim_id: cited.select(:id)).delete_all
+      stale = docket.docket_claims.where(link_method: "fr_doc_num", claim_id: Claim.where(source: "federal_register").select(:id))
+      stale.where.not(claim_id: cited.select(:id)).delete_all
       cited.each { |claim| attach(docket, claim, "fr_doc_num") }
     end
 
@@ -109,14 +181,8 @@ module Dockets
       Docket.where(id: holders.select(:docket_id)).to_a.each { |docket| attach(docket, claim, "fr_doc_num") }
     end
 
-    def docket_key_for(claim)
-      return claim.rg_docket_id unless claim.rg_docket_id&.match?(CATCH_ALL)
-
-      "#{claim.rg_docket_id}:#{claim.fr_document_number}" if claim.fr_document_number
-    end
-
-    def open_docket(docket_key, claim)
-      Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
+    def find_or_open(docket_key, claim)
+      Docket.find_by(key: docket_key) || Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
     end
 
     def attach(docket, claim, link_method)
@@ -126,7 +192,7 @@ module Dockets
     def evaluate(docket)
       previous = docket.evaluated_at ? { status: docket.status, plan_closes_at: docket.plan_closes_at } : { status: nil, plan_closes_at: nil }
       links = docket.docket_claims.includes(:claim)
-      result = DeadlinePolicy.call(links.map { |link| policy_link(link.claim) }, now: @now)
+      result = DeadlinePolicy.call(links.map { |link| policy_link(link) }, now: @now)
       links.each { |link| link.update!(set_aside_reason: result.set_asides[link.claim_id]) }
       docket.update!(
         status: result.status,
@@ -140,7 +206,8 @@ module Dockets
       record(docket, kind, previous) if kind
     end
 
-    def policy_link(claim)
+    def policy_link(link)
+      claim = link.claim
       DeadlinePolicy::Link.new(
         claim_id: claim.id,
         source: claim.source,
@@ -148,8 +215,8 @@ module Dockets
         closes_at: claim.closes_at,
         precision: claim.closes_precision,
         withdrawn: claim.withdrawn,
-        gone: false,
-        duplicate_posting: false
+        gone: claim.gone_at.present?,
+        duplicate_posting: claim.source == "regulations_gov" && link.link_method == "fr_doc_num"
       )
     end
 
@@ -169,7 +236,8 @@ module Dockets
           status: docket.status,
           rule: docket.rule,
           plan_closes_at: docket.plan_closes_at&.utc&.iso8601,
-          plan_precision: docket.plan_precision
+          plan_precision: docket.plan_precision,
+          retired_into: docket.retired_into&.key
         },
         previous: { status: previous[:status], plan_closes_at: previous[:plan_closes_at]&.utc&.iso8601 }
       })

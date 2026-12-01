@@ -29,7 +29,7 @@ Full detail, sources and the problem list with fixture slots: `docs/providers.md
 Two contexts as namespaced models (ADR 0001):
 
 - `Sources` (`app/models/sources/`): `Transport` (live `Net::HTTP`; replay from recordings), `Requests` (every request key), `Recorder`, `Sync`, one parser per provider, `PrintedHour`, `Fetch`. Facade: `Sources.sync(source, mode)`.
-- `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`, `Dockets.replan` (every docket that is not retired, at `Clock.now`, under the apply lock), `Dockets.missing_fr_numbers`, `Dockets.board(filters)`.
+- `Dockets` (`app/models/dockets/`): `Claim`, `Docket`, `DocketClaim`, `Event`, `ClaimData` (`Data.define`), `DeadlinePolicy`, `Apply`, `Clock`. Facades: `Dockets.apply(fetch, claim_data)`; under the apply lock, `Dockets.replan` (every docket that is not retired, at `Clock.now`), `Dockets.close_passed`, `Dockets.sweep_done(docket, seen)` and `Dockets.window_done(seen)`; and `Dockets.missing_fr_numbers`, `Dockets.sweepable`, `Dockets.board(filters)`.
 
 `Sources` builds `ClaimData` and calls `Dockets.apply` with them and the fetch row they came from. `Dockets` never parses a payload, builds a URL or names a `Sources` constant, and touches the fetch row only to record the apply on it. `spec/boundary_spec.rb` fails on `Net::HTTP` or `JSON.parse` outside `app/models/sources`, on `Sources::` in any other model, and on `pg_advisory` or an `Event` write outside `app/models/dockets/apply.rb`.
 
@@ -104,9 +104,9 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
 
 ## 6. Flow
 
-1. `config/recurring.yml` enqueues `SyncJob("federal_register", "window")` at minute 7, `SyncJob("regulations_gov", "window")` at minute 37, and `SyncJob("regulations_gov", "sweep")` at `17 3 * * * America/New_York`.
+1. `config/recurring.yml` enqueues `SyncJob("federal_register", "window")` at minute 7, `SyncJob("regulations_gov", "window")` at minute 37, `SyncJob("federal_register", "backfill")` at minute 47, and `SyncJob("regulations_gov", "sweep")` at `17 3 * * * America/New_York`. A complete Regulations.gov window that misses open claims returns their dockets, and `SyncJob` enqueues `SyncJob("regulations_gov", "sweep", dockets)` for them. Every run ends with `Dockets.close_passed`.
 2. `limits_concurrency to: 1, key: "#{source}:#{mode}", duration: 15.minutes, on_conflict: :discard` drops an overlapping run of the same source and mode (ADR 0011).
-3. `Sources.sync` builds the requests: the window per agency; Federal Register backfill for the numbers `Dockets.missing_fr_numbers` returns, 20 at a time, singly after a failed batch, skipping a number for 24 hours after 3 straight failures; for a sweep, each open docket that is not a catch-all.
+3. `Sources.sync(source, mode, targets:)` builds the requests: the window per agency; Federal Register backfill for the numbers `Dockets.missing_fr_numbers` returns, 20 at a time, singly after a failed batch, skipping a number for 24 hours after its last 3 single-number reads failed; for a sweep, each docket `Dockets.sweepable` returns (open, not a catch-all). `targets` replaces those numbers or dockets; `bin/demo` passes the ones a capture recorded, so a replay asks only for recorded requests.
 4. `Transport#get`, 10-second timeouts and no resend, key in the `X-Api-Key` header only; a missing or malformed key raises before any request, without naming the key. Per request, one fetch row:
    - timeout, connection error, unreadable response or 5xx: `failed`;
    - 429: `rate_limited`, and the run stops;

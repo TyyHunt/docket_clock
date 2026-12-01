@@ -3,7 +3,9 @@ module Sources
     def self.call(body)
       agencies = Rails.application.config_for(:agencies).to_h { |code, slug| [ slug, code.to_s ] }
 
-      JSON.parse(body).fetch("results").filter_map do |result|
+      json = JSON.parse(body)
+      results = json.is_a?(Hash) && json.key?("document_number") ? [ json ] : json.fetch("results")
+      results.filter_map do |result|
         agency = result.fetch("agencies").filter_map { |named| agencies[named["slug"]] }.first
         claim(result, agency) if agency
       end

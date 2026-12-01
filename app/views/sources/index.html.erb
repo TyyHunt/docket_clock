@@ -13,6 +13,10 @@
     <% end %>
   </ul>
 
+  <% if @skipped.any? %>
+    <p id="skipped" class="mt-4">Skipped for 24 hours after failing 3 times running: <%= @skipped.to_sentence %>.</p>
+  <% end %>
+
   <h2 class="mt-8 font-semibold">Reads in the last 24 hours</h2>
   <% if @counts.empty? %>
     <p class="mt-2">No reads in the last 24 hours.</p>

@@ -82,7 +82,7 @@
                     <%= link_to docket.key, docket_path(docket), class: "font-semibold underline whitespace-nowrap", data: { turbo_frame: "why_this_date", turbo_action: "advance", docket_id: docket.id } %>
                     <%= docket.title %>
                   </th>
-                  <td class="py-2 pr-4 whitespace-nowrap"><%= eastern(federal_register&.closes_at, federal_register&.closes_precision) %></td>
+                  <td class="py-2 pr-4 whitespace-nowrap"><%= federal_register_value(docket, federal_register) %></td>
                   <td class="py-2 pr-4 whitespace-nowrap"><%= eastern(regulations_gov&.closes_at, regulations_gov&.closes_precision) %></td>
                   <td class="py-2 whitespace-nowrap"><%= status_with_icon(docket.status) %></td>
                 </tr>

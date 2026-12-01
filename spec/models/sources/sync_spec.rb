@@ -333,7 +333,7 @@ RSpec.describe Sources::Sync do
       window_with("CMS-2026-3533-0002", cites: { "CMS-2026-3533-0002" => "2026-24021" })
       responses[backfill("2026-24021")] = [ 500, {}, "" ]
       3.times do |hour|
-        travel_to(Time.utc(2026, 11, 28, 23 + hour))
+        travel_to(Time.utc(2026, 11, 28, 23) + hour.hours)
         run("federal_register", "backfill")
       end
       requests.clear
@@ -356,12 +356,14 @@ RSpec.describe Sources::Sync do
       expect(requests).to eq([ backfill("2026-24021", "2026-24024") ])
     end
 
-    it "closes a docket whose plan has passed at the end of a run, though nothing new was read" do
+    it "closes a docket whose plan has passed at the end of a run, though the run read nothing" do
       window_with("CMS-2026-3533-0002")
       travel_to(Time.utc(2026, 12, 16, 6))
+      requests.clear
 
-      run("federal_register", "window")
+      run("federal_register", "backfill", targets: [])
 
+      expect(requests).to eq([])
       expect(Dockets::Docket.find_by!(key: "CMS-2026-3533").status).to eq("closed")
     end
   end

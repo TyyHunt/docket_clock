@@ -35,7 +35,7 @@ bin/setup --skip-server
 bin/demo
 ```
 
-`bin/demo` empties the app's tables in the development database, people and tokens included, along with the consumer's saved state. Then it replays every capture in order through the same sync code the hourly jobs use, with the clock set to each capture's time. When it's done, it starts the app with the clock left at the last capture and prints the demo login and a `bin/consumer` command with a fresh token.
+`bin/demo` empties the app's tables in the development database, people and tokens included, along with the consumer's saved state. Then it replays every capture in order through the same sync code the hourly jobs use, with the clock set to each capture's time. That includes the docket rereads and the lookups by number each capture recorded. When it's done, it starts the app with the clock left at the last capture and prints the demo login and a `bin/consumer` command with a fresh token.
 
 The board shows the stopped clock and which capture it's on. Signed in, Previous capture and Next capture move the clock to the capture before or after and plan every docket again at that time, so you can watch a deadline pass. Only the clock moves; the data from every capture stays loaded. The board refreshes in place and keeps its filters and scroll position.
 
@@ -47,7 +47,11 @@ It never makes a live request or starts the job worker, and it won't run outside
 bin/jobs
 ```
 
-The worker reads the Federal Register at 7 minutes past each hour and Regulations.gov at 37 past. It saves each new response body exactly as it arrived before parsing it, then recalculates every docket's deadline. Each run logs a one-line summary.
+The worker reads the Federal Register at 7 minutes past each hour and Regulations.gov at 37 past. At 47 past it asks the Federal Register, by number, for any notice a docket cites that it doesn't have yet, 20 numbers at a time. At 3:17 a.m. Eastern it rereads every open docket in full. It saves each new response body exactly as it arrived before parsing it, then recalculates every docket's deadline, closing any whose deadline has passed. Each run logs a one-line summary.
+
+When a document still open drops out of a complete read of the window, its docket is reread straight away. If that full read misses it too, the document is set aside as gone, and it comes back as soon as a read finds it again. A read with a failed page, or one that stops at its 20th page, proves nothing, so it never marks a document gone. A number the Federal Register fails to return 3 times running is skipped for 24 hours.
+
+Catch-all dockets such as CMS_FRDOC_0001 repeat documents that belong elsewhere. When a specific docket holds the same Federal Register number, the copy joins that docket, set aside as a duplicate posting, and the catch-all docket made for it is retired into the specific one.
 
 Regulations.gov needs an [api.data.gov key](https://api.data.gov/signup/) in `REGULATIONS_GOV_API_KEY`. The key is only ever sent in the `X-Api-Key` header. The Federal Register doesn't need one.
 
@@ -76,7 +80,7 @@ The board at `/` lists every CMS and FDA docket with the deadline to plan agains
 
 Open dockets come first, soonest deadline at the top, then dockets with no date, then closed ones. Above the table, tiles count what's closing today, the conflicts, the hour differences and the claims set aside. You can filter by agency, status or text, and the filters are kept in the URL.
 
-Federal Register notices that no Regulations.gov docket cites yet are listed under the table, awaiting Regulations.gov.
+Federal Register notices that no Regulations.gov docket cites yet are listed under the table, awaiting Regulations.gov. A docket that cites a Federal Register notice the app hasn't read yet shows "Awaiting Federal Register" and the number in that column.
 
 If a website hasn't been read successfully for three hours, an amber banner says so and gives the time of its last good read. The board keeps showing that website's last values, since an old deadline is still the best one available.
 
@@ -94,7 +98,9 @@ Every page starts with a Skip to content link, and anything focused from the key
 
 ## Sources
 
-`/sources` shows how the reads are going: each website's last good read and when it was last rate limited, the reads in the last 24 hours counted by status, the newest failed jobs with their errors, and the 50 newest fetches. Each fetch has its own page with its request, status and record counts and the first 4 KB of the body it stored. The docket page and the "Why this date" panel link to the fetch behind each claim.
+`/sources` shows how the reads are going: each website's last good read and when it was last rate limited, the reads in the last 24 hours counted by status, the newest failed jobs with their errors, and the 50 newest fetches. Each fetch has its own page with its request, status and record counts and the first 4 KB of the body it stored. The docket page and the "Why this date" panel link to the fetch behind each claim. Federal Register numbers skipped after failing 3 times running are listed too.
+
+After a parser fix, `bin/rails "sources:reparse[FETCH_ID]"` applies a kept body again as a new fetch that names the old one and keeps its read time, so a newer read still wins.
 
 ## API
 
@@ -135,6 +141,8 @@ You can also run each group of specs on its own:
 - Fast: `bundle exec rspec --tag '~type:system' --tag '~concurrency'`
 - Browser: `bundle exec rspec --tag type:system`. These need Chrome and skip with a message if it's missing, except on GitHub Actions, which checks for Chrome first. The first run downloads Chrome for Testing 157, pinned in [ADR 0018](docs/adr/0018-versions-and-gems.md).
 - Concurrency: `bundle exec rspec --tag concurrency`. These use two database connections at once to prove that events commit in id order, so a reader resuming after an id never misses one. They write real rows and empty the tables afterwards.
+
+Once `bin/record` has made a capture, `spec/golden_spec.rb` replays every capture and compares the first 10 dockets on the board with `spec/golden/dockets.yml`. `UPDATE_GOLDEN=1` rewrites that file. Until then the spec, and the checks on recordings, are skipped.
 
 ## Documentation
 

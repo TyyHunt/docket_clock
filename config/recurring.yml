@@ -18,6 +18,14 @@ default: &default
     class: SyncJob
     args: [ "regulations_gov", "window" ]
     schedule: "37 * * * *"
+  federal_register_backfill:
+    class: SyncJob
+    args: [ "federal_register", "backfill" ]
+    schedule: "47 * * * *"
+  regulations_gov_sweep:
+    class: SyncJob
+    args: [ "regulations_gov", "sweep" ]
+    schedule: "17 3 * * * America/New_York"
 
 development:
   <<: *default

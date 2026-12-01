@@ -49,8 +49,11 @@ class Demo
   def replay_capture(name)
     Dockets::Setting.upsert({ id: 1, demo_clock: time_of(name) })
     transport = Sources::Transport::Replay.new(@root.join(name))
-    %w[federal_register regulations_gov].each do |source|
-      Sources.sync(source, "window", transport: transport)
+    dockets = transport.request_keys("regulations_gov", "sweep").map { |key| Sources::Requests.sweep_docket(key) }.uniq
+    numbers = transport.request_keys("federal_register", "backfill").flat_map { |key| Sources::Requests.backfill_numbers(key) }.uniq
+    reads = [ [ "federal_register", "window", nil ], [ "regulations_gov", "window", nil ], [ "regulations_gov", "sweep", dockets ], [ "federal_register", "backfill", numbers ] ]
+    reads.each do |source, mode, targets|
+      Sources.sync(source, mode, transport: transport, targets: targets)
     rescue Sources::Unavailable, Sources::Transport::Replay::UnknownRequest => error
       @out.puts "#{name}: #{error.message}"
     end

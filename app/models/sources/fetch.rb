@@ -1,6 +1,7 @@
 module Sources
   class Fetch < ApplicationRecord
     STATUSES = %w[ok unchanged failed rate_limited malformed regressed].freeze
+    SKIP_AFTER = %w[failed failed failed].freeze
 
     def self.record(source:, mode:, request_key:, fetched_at:, response:)
       create!(
@@ -12,6 +13,13 @@ module Sources
         rate_remaining: response.headers["x-ratelimit-remaining"],
         **outcome(source, request_key, response)
       )
+    end
+
+    def self.skipped_numbers(now)
+      backfills = where(source: "federal_register", mode: "backfill")
+      keys = backfills.where(status: "failed", fetched_at: (now - 24.hours)..now).distinct.pluck(:request_key)
+      keys = keys.select { |key| backfills.where(request_key: key).order(fetched_at: :desc, id: :desc).limit(3).pluck(:status) == SKIP_AFTER }
+      keys.filter_map { |key| Requests.backfill_numbers(key) }.select(&:one?).flatten.sort
     end
 
     def self.record_error(error:, **attributes)
