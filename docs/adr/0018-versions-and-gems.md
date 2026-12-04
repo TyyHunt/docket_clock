@@ -17,3 +17,7 @@ faraday, faraday-retry, webmock, factory_bot_rails, json_schemer, packwerk; Post
 ## Consequences
 
 A structure.sql from pg_dump 18 may carry settings older servers reject (recalled, unverified), which is why 17 is the floor. Selenium Manager needs network on first use to fetch a driver and Chrome for Testing 157. System specs pin that browser in the driver registered in spec/support/chrome.rb, because Rails' driven_by :selenium picks the installed Chrome before its options block runs. The same driver passes --no-sandbox: Ubuntu 24.04, the CI runner's system, blocks the user namespaces a downloaded Chrome for Testing needs for its sandbox, and the browser only ever loads the app under test. The pin stays until a Capybara release fixes https://github.com/teamcapybara/capybara/issues/2865: Capybara 3.40.0 resets each session with Storage.clearDataForOrigin on origin "*", which Chrome 158 rejects.
+
+## Version changes
+
+2026-12-04: image_processing 1.14.0 to 2.2.2, because bundler-audit reported two critical advisories against 1.14.0 (GHSA-jm85-wxjw-3vv5 and GHSA-v99p-m5vm-fqqc) and only 2.x fixes them. 2.x no longer depends on mini_magick or ruby-vips, so both leave the bundle; the app has no Active Storage attachments, so nothing processes images.
