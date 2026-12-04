@@ -67,7 +67,6 @@ RSpec.describe "Change feed page", type: :request do
 
     titles = pages.keys.map do |path|
       get path
-      expect(html.find("html")["lang"]).to eq("en")
       html.find("title", visible: false).text
     end
     sign_in

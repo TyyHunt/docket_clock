@@ -40,7 +40,7 @@ RSpec.describe "Replaying captures", type: :request do
 
     get "/"
 
-    expect(html.find("[aria-label=Replay]").text.squish).to eq("Replaying captures. The clock is stopped at Dec 15, 2026, 6:00 p.m. Eastern, capture 2 of 3.")
+    expect(html.find("[aria-label=Replay] [role=status]").text.squish).to eq("Replaying captures. The clock is stopped at Dec 15, 2026, 6:00 p.m. Eastern, capture 2 of 3.")
     expect(html).to have_no_button("Previous capture")
     expect(html).to have_no_button("Next capture")
 

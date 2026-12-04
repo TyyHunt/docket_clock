@@ -8,7 +8,7 @@ The Rails migrations guide says db/schema.rb cannot express triggers and recomme
 
 ## Decision
 
-config.active_record.schema_format = :sql from S3, db/structure.sql committed. CI uses the PostgreSQL 18 client and fails if migrating changes structure.sql. bin/setup loads the schema with db:prepare. Migrations that add tables are serialised through one session to avoid structure.sql conflicts.
+config.active_record.schema_format = :sql, with db/structure.sql committed. CI uses the PostgreSQL 18 client and fails if migrating changes structure.sql. bin/setup loads the schema with db:prepare. Only one open branch adds a migration at a time, so structure.sql never conflicts.
 
 ## Alternatives rejected
 

@@ -1,8 +1,6 @@
 require "rails_helper"
 
 RSpec.describe Demo do
-  include Claims
-
   let(:root) { Pathname(Dir.mktmpdir) }
   let(:out) { StringIO.new }
   let(:responses) { {} }

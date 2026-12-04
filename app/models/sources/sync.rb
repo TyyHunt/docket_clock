@@ -2,7 +2,6 @@ module Sources
   class Sync
     PARSERS = { "federal_register" => FederalRegisterParser, "regulations_gov" => RegulationsGovParser }.freeze
     MODES = { "federal_register" => %w[window backfill], "regulations_gov" => %w[window sweep] }.freeze
-    BATCH = 20
 
     def initialize(source, mode, transport:, targets: nil)
       raise ArgumentError, "Sources.sync makes no #{mode} read of #{source}" unless MODES.fetch(source).include?(mode)
@@ -17,7 +16,7 @@ module Sources
     def call
       missed = read
       Dockets.close_passed
-      raise Unavailable, "#{@source} window had a failed or unapplied read" if unfinished?
+      raise Unavailable, "#{@source} window had a failed or unapplied read" if unfinished? && !rate_limited?
 
       missed
     ensure
@@ -57,8 +56,8 @@ module Sources
     end
 
     def backfill
-      numbers = (@targets || Dockets.missing_fr_numbers) - Fetch.skipped_numbers(Dockets::Clock.now)
-      numbers.sort.each_slice(BATCH) do |batch|
+      numbers = (@targets || Dockets.missing_fr_numbers).grep(Requests::FR_NUMBER) - Fetch.skipped_numbers(Dockets::Clock.now)
+      numbers.sort.each_slice(Requests::BACKFILL_BATCH) do |batch|
         fetch, = get(Requests.backfill(batch))
         return [] if rate_limited?
         next if batch.one? || %w[ok unchanged].include?(fetch&.status)
@@ -93,7 +92,8 @@ module Sources
     rescue *Transport::Live::NETWORK_ERRORS => error
       @fetches << Fetch.record_error(**attributes, error: error)
       nil
-    rescue ActiveRecord::StatementInvalid
+    rescue ActiveRecord::StatementInvalid => error
+      Rails.logger.error("sync #{@source} #{@mode} #{request_key}: #{error.class}: #{error.message}")
       nil
     end
 

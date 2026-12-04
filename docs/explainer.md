@@ -1,10 +1,8 @@
 # Docket Clock, explained for a regulatory-affairs lead
 
-## What it answers
+Docket Clock answers one question: "When is the last moment we can file a comment on this rule, and how sure are we?"
 
-"When is the last moment we can file a comment on this rule, and how sure are we?"
-
-## Why that question is harder than it looks
+## Why the two websites disagree
 
 When a federal agency such as CMS or FDA proposes a rule, the public gets a window to comment. Two government websites publish the closing time:
 
@@ -14,7 +12,7 @@ When a federal agency such as CMS or FDA proposes a rule, the public gets a wind
 The two can disagree. Real records read on November 27, 2026 show three kinds of disagreement:
 
 1. **The hour.** For Federal Register document 2026-21420, the printed notice closes at 5:00 p.m. Eastern on December 15, while Regulations.gov accepts comments until 11:59:59 p.m. Planning against the later time could miss the deadline by seven hours.
-2. **The day.** Regulations.gov stores times in UTC (London time), so 11:59:59 p.m. Eastern on December 15 is written as December 16. A spreadsheet that reads the date alone lands one day late.
+2. **The day.** Regulations.gov stores times in UTC, five hours ahead of Eastern in winter, so 11:59:59 p.m. Eastern on December 15 is written as December 16. A spreadsheet that reads the date alone lands one day late.
 3. **Several dates in one docket.** FDA docket FDA-2026-D-11783 held one document closing November 27, another closing December 28, an extension notice whose end date fell before its own start date, and two extension requests with no end date at all.
 
 ## What Docket Clock does
@@ -36,7 +34,7 @@ The two can disagree. Real records read on November 27, 2026 show three kinds of
 | No date | No usable closing time yet | Check the docket page on Regulations.gov |
 | Closed | Every closing time has passed | Nothing to file |
 
-A yellow banner means one website has not answered for three hours. The times shown are still the last good ones, marked "as of", because an older deadline is still the best plan available.
+An amber banner means one website has not answered for three hours. The times shown are still the last good ones, marked "as of", because an older deadline is still the best plan available.
 
 ## What it does not do
 

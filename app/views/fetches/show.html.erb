@@ -1,36 +1,34 @@
 <% content_for :title, "Fetch #{@fetch.id}" %>
-<div class="w-full">
-  <h1 class="text-2xl font-bold">Fetch <%= @fetch.id %></h1>
+<h1 class="text-2xl font-bold">Fetch <%= @fetch.id %></h1>
 
-  <dl class="mt-4 grid gap-1">
-    <div><dt class="inline font-semibold">Website</dt> <dd class="inline"><%= source_name(@fetch.source) %></dd></div>
-    <div><dt class="inline font-semibold">Mode</dt> <dd class="inline"><%= @fetch.mode %></dd></div>
-    <div><dt class="inline font-semibold">Request</dt> <dd class="inline break-all"><%= @fetch.request_key %></dd></div>
-    <div><dt class="inline font-semibold">Read</dt> <dd class="inline"><%= eastern(@fetch.fetched_at, "instant") %> Eastern</dd></div>
-    <div><dt class="inline font-semibold">Status</dt> <dd class="inline"><%= @fetch.status %></dd></div>
-    <% if @fetch.error %>
-      <div><dt class="inline font-semibold">Error</dt> <dd class="inline"><%= @fetch.error %></dd></div>
-    <% end %>
-    <% if @fetch.http_status %>
-      <div><dt class="inline font-semibold">HTTP status</dt> <dd class="inline"><%= @fetch.http_status %></dd></div>
-    <% end %>
-    <% if @fetch.rate_remaining %>
-      <div><dt class="inline font-semibold">Rate limit remaining</dt> <dd class="inline"><%= @fetch.rate_remaining %></dd></div>
-    <% end %>
-    <% if @fetch.applied_at %>
-      <div><dt class="inline font-semibold">Applied</dt> <dd class="inline"><%= eastern(@fetch.applied_at, "instant") %> Eastern</dd></div>
-      <div><dt class="inline font-semibold">Records</dt> <dd class="inline"><%= @fetch.records_seen %> seen, <%= @fetch.records_applied %> applied, <%= @fetch.records_unchanged %> unchanged, <%= @fetch.records_refused %> refused</dd></div>
-    <% end %>
-    <% if @fetch.replayed_from_id %>
-      <div><dt class="inline font-semibold">Reparsed from</dt> <dd class="inline"><%= link_to "Fetch #{@fetch.replayed_from_id}", fetch_path(@fetch.replayed_from_id), class: "underline" %></dd></div>
-    <% end %>
-  </dl>
-
-  <h2 class="mt-8 font-semibold">Body</h2>
-  <% if @fetch.body %>
-    <p class="mt-2"><%= @fetch.body.bytesize > 4096 ? "The first 4 KB of" : "All" %> <%= number_with_delimiter(@fetch.body.bytesize) %> bytes, SHA-256 <%= @fetch.body_sha256 %>.</p>
-    <pre class="mt-2 overflow-x-auto whitespace-pre-wrap break-all border rounded p-3 text-sm"><%= @fetch.body.byteslice(0, 4096).force_encoding(Encoding::UTF_8).scrub %></pre>
-  <% else %>
-    <p class="mt-2">No body was kept.</p>
+<dl class="mt-4 grid gap-1">
+  <div><dt class="inline font-semibold">Website</dt> <dd class="inline"><%= source_name(@fetch.source) %></dd></div>
+  <div><dt class="inline font-semibold">Mode</dt> <dd class="inline"><%= @fetch.mode %></dd></div>
+  <div><dt class="inline font-semibold">Request</dt> <dd class="inline break-all"><%= @fetch.request_key %></dd></div>
+  <div><dt class="inline font-semibold">Read</dt> <dd class="inline"><%= eastern(@fetch.fetched_at, "instant") %> Eastern</dd></div>
+  <div><dt class="inline font-semibold">Status</dt> <dd class="inline"><%= @fetch.status %></dd></div>
+  <% if @fetch.error %>
+    <div><dt class="inline font-semibold">Error</dt> <dd class="inline"><%= @fetch.error %></dd></div>
   <% end %>
-</div>
+  <% if @fetch.http_status %>
+    <div><dt class="inline font-semibold">HTTP status</dt> <dd class="inline"><%= @fetch.http_status %></dd></div>
+  <% end %>
+  <% if @fetch.rate_remaining %>
+    <div><dt class="inline font-semibold">Rate limit remaining</dt> <dd class="inline"><%= @fetch.rate_remaining %></dd></div>
+  <% end %>
+  <% if @fetch.applied_at %>
+    <div><dt class="inline font-semibold">Applied</dt> <dd class="inline"><%= eastern(@fetch.applied_at, "instant") %> Eastern</dd></div>
+    <div><dt class="inline font-semibold">Records</dt> <dd class="inline"><%= @fetch.records_seen %> seen, <%= @fetch.records_applied %> applied, <%= @fetch.records_unchanged %> unchanged, <%= @fetch.records_refused %> refused</dd></div>
+  <% end %>
+  <% if @fetch.replayed_from_id %>
+    <div><dt class="inline font-semibold">Reparsed from</dt> <dd class="inline"><%= link_to "Fetch #{@fetch.replayed_from_id}", fetch_path(@fetch.replayed_from_id), class: "underline" %></dd></div>
+  <% end %>
+</dl>
+
+<h2 class="mt-8 font-semibold">Body</h2>
+<% if @fetch.body %>
+  <p class="mt-2"><%= @fetch.body.bytesize > 4096 ? "The first 4 KB of" : "All" %> <%= number_with_delimiter(@fetch.body.bytesize) %> bytes, SHA-256 <%= @fetch.body_sha256 %>.</p>
+  <pre class="mt-2 overflow-x-auto whitespace-pre-wrap break-all border rounded p-3 text-sm"><%= @fetch.body.byteslice(0, 4096).force_encoding(Encoding::UTF_8).scrub %></pre>
+<% else %>
+  <p class="mt-2">No body was kept.</p>
+<% end %>

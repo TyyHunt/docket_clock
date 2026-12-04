@@ -36,4 +36,25 @@ RSpec.describe "Replaying captures", type: :system do
     expect(page.evaluate_script("window.scrollY")).to eq(600)
     expect(page.evaluate_script("document.querySelector('h1').kept")).to be(true)
   end
+
+  it "keeps replaying on the docket's page after a step taken with its panel open" do
+    stub_const("Demo::ROOT", root)
+    %w[2026-12-15T210000Z 2026-12-15T230000Z].each { |name| root.join(name).mkpath }
+    travel_to(Time.utc(2026, 12, 15, 21))
+    Dockets::Setting.upsert({ id: 1, demo_clock: Time.utc(2026, 12, 15, 21) })
+    read(regulations_gov("CMS-2026-4000-0001", "CMS-2026-4000", Time.utc(2026, 12, 16, 4, 59, 59)))
+    docket = Dockets::Docket.find_by!(key: "CMS-2026-4000")
+
+    visit "/session/new"
+    fill_in "Email address", with: "demo@example.com"
+    fill_in "Password", with: "correct horse battery staple"
+    click_button "Sign in"
+    click_link "CMS-2026-4000"
+    expect(page).to have_current_path("/dockets/#{docket.id}")
+    click_button "Next capture"
+
+    expect(page).to have_css("h1", text: "CMS-2026-4000")
+    expect(page).to have_css("[aria-label=Replay]", text: "capture 2 of 2")
+    expect(page).to have_button("Previous capture")
+  end
 end

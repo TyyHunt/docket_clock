@@ -30,6 +30,16 @@ RSpec.describe "sources:reparse" do
     expect(Dockets::Claim.pluck(:source_id, :fetch_id)).to eq([ [ "CMS-2026-3533-0002", reparsed.id ] ])
   end
 
+  it "marks the new fetch malformed when the kept body still does not parse" do
+    original = stored("ok", '{"data":null,"meta":{}}')
+    Sources::Fetch.where(id: original.id).update_all(status: "malformed")
+
+    expect { task.invoke(original.id.to_s) }.to output("Fetch #{original.id + 1} reparsed fetch #{original.id}: malformed, 0 applied.\n").to_stdout
+
+    expect(Sources::Fetch.last).to have_attributes(replayed_from_id: original.id, status: "malformed", applied_at: nil)
+    expect(Dockets::Claim.count).to eq(0)
+  end
+
   it "refuses a fetch that kept no body" do
     original = stored("failed", nil)
 

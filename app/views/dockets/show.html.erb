@@ -1,24 +1,24 @@
 <% content_for :title, @docket.key %>
 <% turbo_refreshes_with method: :morph, scroll: :preserve %>
-<div class="w-full">
-  <h1 class="text-2xl font-bold"><%= @docket.key %></h1>
-  <p class="mt-1"><%= @docket.title %></p>
+<h1 class="text-2xl font-bold"><%= @docket.key %></h1>
+<p class="mt-1"><%= @docket.title %></p>
 
-  <%= turbo_frame_tag "why_this_date", class: "block mt-6" do %>
-    <%= render "why_this_date", docket: @docket, links: @links %>
+<%= render "replay", now: @now, captures: @captures if @captures %>
+
+<%= turbo_frame_tag "why_this_date", class: "block mt-6" do %>
+  <%= render "why_this_date", docket: @docket, links: @links %>
+<% end %>
+
+<h2 class="mt-8 font-semibold">Events</h2>
+<ul id="events" class="mt-2">
+  <% @events.each do |event| %>
+    <li><%= event_summary(event) %></li>
   <% end %>
+</ul>
 
-  <h2 class="mt-8 font-semibold">Events</h2>
-  <ul id="events" class="mt-2">
-    <% @events.each do |event| %>
-      <li><%= event_summary(event) %></li>
-    <% end %>
-  </ul>
-
-  <h2 class="mt-8 font-semibold">Fetches</h2>
-  <ul id="fetches" class="mt-2">
-    <% @fetches.each do |fetch| %>
-      <li><%= link_to "Fetch #{fetch.id}", fetch_path(fetch), class: "underline" %>: <%= source_name(fetch.source) %> <%= fetch.mode %>, read <%= eastern(fetch.fetched_at, "instant") %>, <%= fetch.status %></li>
-    <% end %>
-  </ul>
-</div>
+<h2 class="mt-8 font-semibold">Fetches</h2>
+<ul id="fetches" class="mt-2">
+  <% @fetches.each do |fetch| %>
+    <li><%= link_to "Fetch #{fetch.id}", fetch_path(fetch), class: "underline" %>: <%= source_name(fetch.source) %> <%= fetch.mode %>, read <%= eastern(fetch.fetched_at, "instant") %>, <%= fetch.status %></li>
+  <% end %>
+</ul>

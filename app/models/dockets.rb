@@ -1,10 +1,10 @@
 module Dockets
   APPLY_LOCK_KEY = 2664015410
   CATCH_ALL = /_FRDOC_\d{4}\z/
-  FR_NUMBER = /\A[A-Za-z0-9-]+\z/
+  AGENCIES = Rails.application.config_for(:agencies).keys.map(&:to_s).freeze
 
   def self.apply(fetch, claim_data)
-    Apply.new(fetch, claim_data).call
+    Apply.new.call(fetch, claim_data)
   end
 
   def self.replan
@@ -25,8 +25,9 @@ module Dockets
 
   def self.missing_fr_numbers
     open = DocketClaim.where(docket_id: Docket.where.not(status: %w[closed retired]).select(:id))
-    cited = Claim.where(source: "regulations_gov", id: open.select(:claim_id)).where.not(fr_document_number: nil).distinct.pluck(:fr_document_number).grep(FR_NUMBER)
-    (cited - Claim.where(source: "federal_register", source_id: cited).pluck(:source_id)).sort
+    Claim.where(source: "regulations_gov", id: open.select(:claim_id))
+         .where.not(fr_document_number: Claim.where(source: "federal_register").select(:source_id))
+         .distinct.pluck(:fr_document_number).sort
   end
 
   def self.sweepable

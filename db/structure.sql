@@ -219,6 +219,7 @@ CREATE TABLE public.dockets (
     CONSTRAINT dockets_plan_precision CHECK ((plan_precision = ANY (ARRAY['instant'::text, 'day'::text]))),
     CONSTRAINT dockets_plan_with_precision CHECK (((plan_closes_at IS NULL) = (plan_precision IS NULL))),
     CONSTRAINT dockets_retired_into CHECK (((status = 'retired'::text) = (retired_into_id IS NOT NULL))),
+    CONSTRAINT dockets_rule CHECK ((rule = ANY (ARRAY['D1'::text, 'D2'::text, 'D3'::text, 'D4'::text, 'D5'::text, 'D6'::text, 'D7'::text]))),
     CONSTRAINT dockets_status CHECK ((status = ANY (ARRAY['agreed'::text, 'hour_differs'::text, 'conflict'::text, 'single_source'::text, 'no_date'::text, 'closed'::text, 'retired'::text])))
 );
 
@@ -1740,6 +1741,7 @@ ALTER TABLE ONLY public.docket_claims
 SET search_path TO "$user", public;
 
 INSERT INTO "schema_migrations" (version) VALUES
+('20261204210826'),
 ('20261130180056'),
 ('20261130113400'),
 ('20261130112847'),

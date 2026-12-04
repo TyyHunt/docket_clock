@@ -71,15 +71,15 @@ RSpec.describe Consumer do
     expect(state).to include("cursor" => 7)
   end
 
-  it "replays from cursor 0 without changing its copy" do
+  it "replays from cursor 0 and writes back the same bytes" do
     consumer.run(once: true)
-    dockets = state["dockets"]
+    saved = File.binread(state_path)
     File.write(state_path, JSON.generate(state.merge("cursor" => 0)))
     out.string = +""
 
     consumer.run(once: true)
 
-    expect(state).to eq("cursor" => 4, "dockets" => dockets)
+    expect(File.binread(state_path)).to eq(saved)
     expect(out.string).to eq("")
   end
 

@@ -10,7 +10,7 @@ For a non-engineer: two government websites can give different closing times for
 
 ## 2. Scope
 
-**In:** CMS and FDA (`config/agencies.yml`); read-only hourly window reads, a nightly docket sweep and Federal Register backfill by number; `DeadlinePolicy`; an append-only events table, a pull feed and a standalone consumer; the board, docket page and "Why this date" panel, Sources, Change feed, sign-in and API tokens; an offline demo from Ty's recordings.
+**In:** CMS and FDA (`config/agencies.yml`); read-only hourly window reads, a nightly docket sweep and Federal Register backfill by number; `DeadlinePolicy`; an append-only events table, a pull feed and a standalone consumer; the board, docket page and "Why this date" panel, Sources, Change feed, sign-in and API tokens; an offline demo from recorded responses.
 
 **Out:** comment text and commenters (never fetched), fuzzy title or RIN matching, push webhooks, other agencies, email, sign-up (seeds create a demo user), hosting, legal advice.
 
@@ -22,7 +22,7 @@ Full detail, sources and the problem list with fixture slots: `docs/providers.md
 
 - **Federal Register API v1.** No key. Window: `GET /api/v1/documents.json?conditions[agencies][]=<slug>&conditions[comment_date][gte]=<today Eastern>&per_page=100`. Backfill: `GET /api/v1/documents/{n1,n2}.json`. Both name their fields with `fields[]` (document_number, title, type, agencies, publication_date, comments_close_on, dates, html_url), so a response holds what the parser reads whatever the defaults are (FR2). Hourly at minute 7. The hour of a deadline sits only in the `dates` prose.
 - **Regulations.gov API v4.** api.data.gov key in `X-Api-Key`, 1,000 requests an hour. Window: `GET /v4/documents?filter[agencyId]=CMS&filter[commentEndDate][ge]=<today Eastern>&page[size]=250&page[number]=N`. Sweep: `filter[docketId]=<id>`. Hourly at minute 37; sweep 03:17 Eastern. `commentEndDate` is UTC.
-- The two are records of one event kept by two agencies, cross-referenced by Federal Register document number. They are not independent measurements, and the README says so.
+- The two are records of one event kept by two agencies, cross-referenced by Federal Register document number. They are not independent measurements.
 
 ## 4. Architecture
 
@@ -112,14 +112,14 @@ All times `timestamptz`; ids `bigint`; schema in `db/structure.sql` (ADR 0020). 
    - 429: `rate_limited`, and the run stops;
    - 200 whose SHA-256 equals the last body for that `request_key` that has `applied_at`: `unchanged`;
    - any other 200: `ok` with the body, inserted before parsing.
-   A run with a failed window request, or a body left unapplied because the apply lock timed out or the database refused it (PostgreSQL's jsonb has no NUL character, for one), raises `Sources::Unavailable` after its other requests finish; `retry_on` runs the job at most 3 times in all, polynomially longer apart (ADR 0012).
+   A window run with a failed request, or with a body left unapplied because the apply lock timed out or the database refused it (PostgreSQL's jsonb has no NUL character, for one), raises `Sources::Unavailable` after its other requests finish, unless it stopped at a 429. The database's refusal is logged with its request. `retry_on` runs the job at most 3 times in all, polynomially longer apart (ADR 0012).
 5. The parser returns `ClaimData`; a body or document of the wrong shape (a missing `data`, `meta` or required key, a null id or agency, a date that does not parse) marks the fetch `malformed` and applies nothing. Unknown keys are ignored. Federal Register bodies go through `PrintedHour` (section 7).
 6. `Dockets.apply`, one transaction:
    1. `SET LOCAL lock_timeout = '30s'`; `SELECT pg_advisory_xact_lock(2664015410)` (`Dockets::APPLY_LOCK_KEY`).
    2. Collapse the batch to one value per (`source`, `source_id`), keeping the greatest version pair.
    3. Pre-read the stored pairs. If some keys match and every match is older, mark the fetch `regressed` and stop (ADR 0005).
    4. `INSERT ... ON CONFLICT (source, source_id) DO UPDATE SET ... WHERE (claims.provider_modified_at, claims.fetched_at) < (EXCLUDED.provider_modified_at, EXCLUDED.fetched_at) RETURNING id`. Omitted rows: equal pair counts as unchanged, older as refused.
-   5. Link. A Regulations.gov claim joins its docket (`rg_docket`). A catch-all copy of a number held in a specific docket joins that docket (`fr_doc_num`), and its emptied composite docket is retired into it. A Federal Register claim joins every docket holding its number (2026-19913 joins two); with none, it waits unplaced. When a Regulations.gov claim's docket or cited number changes, its old link goes, and every docket it touched keeps only the Federal Register claims that docket's own claims cite.
+   5. Link. A Regulations.gov claim joins its docket (`rg_docket`). A catch-all copy of a number held in a specific docket joins that docket (`fr_doc_num`), and its emptied composite docket is retired into it; a copy whose number no specific docket cites any more returns to its composite docket, which opens again. A Federal Register claim joins every docket whose own Regulations.gov claims cite its number (2026-19913 joins two); with none, it waits unplaced. When a Regulations.gov claim's docket or cited number changes, its old link goes, and every docket it touched keeps only the Federal Register claims that docket's own claims cite.
    6. After a complete window read (ADR 0013), open claims the window missed queue a sweep of their dockets after commit. A complete sweep that misses a claim sets `gone_at`; a reappearing claim clears it.
    7. `DeadlinePolicy` runs on touched dockets and on dockets whose planned instant has passed by `Dockets::Clock.now`.
    8. A new docket, or a changed status or planned instant, inserts one event.
@@ -168,9 +168,9 @@ Exactly one match, with no other time word in those sentences, gives an `instant
 
 **Feed**: `GET /api/v1/events?after=0&limit=100` (1 to 500) returns `{"events": [...], "next_after": N, "head": M}`, reading the head first and no event past it. The `after` a token sends must be at most the head (422 otherwise) and is stored as `api_tokens.last_event_id`, the acknowledged cursor; lag is `head` minus it. A blank parameter counts as absent.
 
-**Consumer**: `bin/consumer` runs `contrib/consumer/consumer.rb` (net/http, json, fileutils). It applies an event to its local copy only when the id exceeds that docket's stored id, then writes state and cursor through a temporary file and `File.rename`, and only then asks for more. It honours `Retry-After` and backs off up to 60 seconds. Specs inject HTTP: resume after restart, replay from 0 leaves the file byte-identical, 429, a kill before the rename.
+**Consumer**: `bin/consumer` runs `contrib/consumer/consumer.rb` (net/http, json, fileutils). It applies an event to its local copy only when the id exceeds that docket's stored id, then writes state and cursor through a temporary file and `File.rename`, and only then asks for more. It honors `Retry-After` and backs off up to 60 seconds. Specs inject HTTP: resume after restart, replay from 0 leaves the file byte-identical, 429, a kill before the rename.
 
-**Push webhooks**: not this week (ADR 0010); first in line afterwards.
+**Push webhooks**: not built (ADR 0010); first in line.
 
 **Resources** (ADR 0014): `GET /api/v1/dockets?agency=&status=&after=&limit=` (keyset on id, default 50, maximum 200), `GET /api/v1/dockets/:id` (every link's raw value, precision, method, set-aside reason and fetch id), `GET /api/v1/events`. `Api::V1::BaseController < ActionController::API`. URL-versioned, additive change only. The README lists each endpoint.
 
@@ -194,11 +194,11 @@ Exactly one match, with no other time word in those sentences, gives an `instant
    - `filter_controller`: submits the text field 300 ms after typing; selects submit through Apply or Enter; writes "N dockets shown" to a `role="status"` region outside the frame.
    - `panel_controller`: focuses the panel heading (`tabindex="-1"`) on `turbo:frame-load`; Esc (`keydown.esc@window`), outside a form field, restores the placeholder from a Stimulus value and returns focus to the opener found by `data-docket-id`; on `turbo:frame-missing` shows "Could not load this docket. Open its page." as an alert.
 2. **Docket page** (`/dockets/:id`): the same partial, every link with its rule, the docket's events and its fetches. Works without JavaScript.
-3. **Sources** (`/sources`): last applied read per source, 24-hour status counts, failed job executions, the last 50 fetches; a fetch page shows the first 4 KB of body and an "Injected" badge where relevant.
+3. **Sources** (`/sources`): last applied read per source, 24-hour status counts, failed job executions, the last 50 fetches; a fetch page shows its request, status, counts and the first 4 KB of its body.
 4. **Change feed** (`/events`): the last 100 events, the head id, each token's acknowledged cursor and lag.
 5. **Sign in** and **API tokens**; styled 404, 422 and 500 pages.
 
-Keyboard and WCAG 2.1 AA: native controls only; a skip link; one `:focus-visible` style (3 px `#1d4ed8` outline, 6.7:1 on white); status never by colour alone; table `<caption>` and `scope`. `spec/a11y/contrast_spec.rb` computes every pair in the one palette file, the `@theme` block of `app/assets/tailwind/application.css` (4.5:1 for text, 3:1 for borders and the focus ring), and fails on a view that uses a colour outside it. `spec/a11y/structure_spec.rb` checks every page for a language, one `h1`, a skip link to `main`, captioned tables with scoped headers and labelled controls. A keyboard-only system spec tabs to a docket, presses Enter, finds focus on the panel heading, presses Esc and finds focus back on the link.
+Keyboard and WCAG 2.1 AA: native controls only; a skip link; one `:focus-visible` style (3 px `#1d4ed8` outline, 6.7:1 on white); status never by color alone; table `<caption>` and `scope`. `spec/a11y/contrast_spec.rb` computes every pair in the one palette file, the `@theme` block of `app/assets/tailwind/application.css` (4.5:1 for text, 3:1 for borders and the focus ring), and fails on a view that uses a color outside it. `spec/a11y/structure_spec.rb` checks every page for a language, one `h1`, a skip link to `main`, captioned tables with scoped headers and labeled controls. A keyboard-only system spec tabs to a docket, presses Enter, finds focus on the panel heading, presses Esc and finds focus back on the link.
 
 ## 10. Failure states
 
@@ -224,8 +224,8 @@ UI:
 
 ## 11. Stack and gems
 
-- Ruby 4.0.10; after a 15-minute day-1 time box, Ruby 3.4.13 if any gem needs a workaround (ADR 0018).
-- Rails 8.1.4.1, generated with `rails new docket_clock -d postgresql --css tailwind -T --skip-kamal`.
+- Ruby 4.0.10, with 3.4.13 as the fallback if a gem needs a workaround (ADR 0018).
+- Rails 8.1.4.1, generated with `rails new docket_clock -d postgresql --css tailwind -T --skip-kamal`. Active Storage, Action Mailbox, Action Text and jbuilder are off, as their `--skip` flags would leave them.
 - PostgreSQL 18.7 in CI on `ubuntu-24.04`; `bin/setup` requires 17 or newer.
 - Rails defaults kept: Solid Queue and Solid Cache in the primary database (ADR 0021), Propshaft, importmap, turbo-rails, stimulus-rails, tailwindcss-rails, Brakeman, bundler-audit, rubocop-rails-omakase, `config/ci.rb` with an added RSpec step.
 - Added gems, one reason each: `rspec-rails` (the stated test framework); `capybara` and `selenium-webdriver` if `-T` leaves them out (keyboard and focus specs need a real browser); `bcrypt` (the authentication generator's `has_secure_password` hashes people's passwords with it; API tokens use SHA-256, ADR 0015).
@@ -237,31 +237,15 @@ UI:
 
 Five minutes:
 1. The board. 2026-21420 reads "Hour differs"; its panel quotes the printed sentence, both raw values, rule D6 and both fetches.
-2. Previous capture to November 27 (if Ty recorded it): FDA in conflict. Next capture: the plan moves to December 28, the Change feed shows `docket.deadline_changed`, and the consumer prints it.
+2. Previous capture to November 27, when a capture from that day exists: FDA in conflict. Next capture: the plan moves to December 28, the Change feed shows `docket.deadline_changed`, and the consumer prints it.
 3. The FDA docket page: -0009 set aside as "ends before it starts", beside the detail endpoint's null; -0005 and -0006 "no end date given".
-4. Sources: a truncated `*_injected.json` body, badged Injected, shows `malformed`; the board keeps its last good data.
+4. Sources: each website's last good read, the reads by status, and the stored body behind every claim.
 5. Ctrl-C the consumer and restart it: it resumes after its saved id and its state file is unchanged.
 
-## 13. The six marks
+## 13. Known gaps
 
-| Mark | Evidence in the repository |
-|---|---|
-| Senior backend | `app/models/dockets/apply.rb` and its spec (replaying a recording twice adds no rows; older reads are refused; a duplicate inside one batch does not abort); `spec/db/constraints_spec.rb`; keyset and problem+json request specs; `docs/performance.md` |
-| Distributed systems, event-driven | the events table, the lock and `apply_lock_spec.rb`; the pull feed; `bin/consumer` and its crash specs; Solid Queue as its own process with `limits_concurrency`; GitHub Actions running `bin/ci` |
-| Systems thinking | `DeadlinePolicy` and its table spec; `docs/scaling.md` (request budget, window against sweep, body retention, what changes at 10 and 100 agencies); the ADRs |
-| Data integration and quality | parsers specified on real recordings; `docs/providers.md` tying each problem to a fixture; the `PrintedHour` corpus; fetch statuses and the version-pair guard |
-| Ownership and communication | a README that opens on the 5 p.m. gap; `docs/explainer.md` for a regulatory-affairs reader; `docs/runbook.md`, one entry per failure state; a section on how AI was used |
-| Bias for action | the `v0.4-minimum` tag; `docs/cuts.md`; pull requests near 400 lines with the failing spec as the first commit |
-
-**What it does not prove:** microservices; production operation; scale (two agencies, a few hundred records); five years of anything; legal correctness; real users. The distributed-systems mark rests on one worker, one feed and one consumer: reasoning about ordering and redelivery, not a track record. Say exactly that when asked.
-
-## 14. Open risks
-
-- Values may change before Ty records them; the README then cites the values read on 2026-11-27 as reads, with dates.
 - 2026-24021 may stay unreadable at the Federal Register.
 - Documents without a Federal Register number (-0002) reach the board only through their docket.
-- The catch-all rule rests on CMS_FRDOC_0001 alone; check FDA's catch-all docket on day 1.
+- The catch-all rule rests on CMS_FRDOC_0001 alone.
 - `filter[agencyId]` and `filter[commentEndDate]` on documents worked in live reads but are not on GSA's documentation page.
 - The future `lastModifiedDate` reading on -0002 is unexplained.
-- Ruby 4 with capybara and selenium-webdriver is untested until S1.
-- The name check was two web searches and a rubygems read, not a trademark search.

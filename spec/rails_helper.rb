@@ -19,8 +19,7 @@ RSpec.configure do |config|
   config.filter_rails_from_backtrace!
 
   config.include ActiveSupport::Testing::TimeHelpers
-  config.include Claims, type: :request
-  config.include Claims, type: :system
+  config.include Claims
   config.include Keyboard, type: :system
 
   config.before(:each, type: :system) do

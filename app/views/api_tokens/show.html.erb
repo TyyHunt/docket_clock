@@ -1,8 +1,6 @@
 <% turbo_exempts_page_from_cache %>
 <% content_for :title, "Your new token" %>
-<div class="w-full">
-  <h1 class="text-2xl font-bold">Your new token: <%= @api_token.name %></h1>
-  <p class="mt-2">Copy it now. Only its SHA-256 digest is stored, so it cannot be shown again.</p>
-  <p class="mt-4"><code data-token class="border rounded px-2 py-1"><%= @secret %></code></p>
-  <p class="mt-6"><%= link_to "Back to your tokens", api_tokens_path, class: "underline" %></p>
-</div>
+<h1 class="text-2xl font-bold">Your new token: <%= @api_token.name %></h1>
+<p class="mt-2">Copy it now. Only its SHA-256 digest is stored, so it cannot be shown again.</p>
+<p class="mt-4"><code data-token class="border rounded px-2 py-1"><%= @secret %></code></p>
+<p class="mt-6"><%= link_to "Back to your tokens", api_tokens_path, class: "underline" %></p>

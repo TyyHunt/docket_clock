@@ -13,16 +13,16 @@ Every record was accepted on 2026-11-28 and is in effect on `main`; 0001 was ame
 | [0007](0007-time-model.md) | Instants with precision, and a narrow printed-hour parser |
 | [0008](0008-deadline-policy.md) | DeadlinePolicy is one pure class |
 | [0009](0009-event-cursor.md) | One advisory lock makes the event id a safe cursor |
-| [0010](0010-pull-feed.md) | A pull feed and a standalone consumer, no webhooks this week |
+| [0010](0010-pull-feed.md) | A pull feed and a standalone consumer, no webhooks yet |
 | [0011](0011-sync-job.md) | One SyncJob, single-flight per source and mode |
 | [0012](0012-provider-failure.md) | Bounded retries, per-request isolation, no circuit breaker |
 | [0013](0013-read-path.md) | List endpoints only, with a defined 'complete' read |
 | [0014](0014-api-shape.md) | A read-only, versioned JSON API |
 | [0015](0015-authentication.md) | Generator sessions for people, digested bearer tokens for programs |
 | [0016](0016-hotwire.md) | Two frames, morph refresh, two Stimulus controllers |
-| [0017](0017-tests.md) | Test-first slices on recorded real responses |
+| [0017](0017-tests.md) | Test first, on recorded real responses |
 | [0018](0018-versions-and-gems.md) | Current versions, Rails defaults, four added gems |
-| [0019](0019-hosting.md) | No hosting this week |
+| [0019](0019-hosting.md) | No hosting yet |
 | [0020](0020-structure-sql.md) | Schema format is structure.sql |
 | [0021](0021-one-database.md) | Solid Queue lives in the primary database |
 | [0022](0022-clock-and-demo.md) | One clock seam and one demo switch |

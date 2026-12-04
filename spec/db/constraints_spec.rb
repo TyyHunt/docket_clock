@@ -195,6 +195,10 @@ RSpec.describe "Database constraints" do
       expect { docket(status: "pending") }.to raise_error(ActiveRecord::CheckViolation, /dockets_status/)
     end
 
+    it "refuses a rule DeadlinePolicy does not have" do
+      expect { docket(rule: "D8") }.to raise_error(ActiveRecord::CheckViolation, /dockets_rule/)
+    end
+
     it "refuses a plan without a precision" do
       expect { docket(plan_claim_id: claim.id, plan_closes_at: Time.utc(2026, 12, 15, 22)) }.to raise_error(ActiveRecord::CheckViolation, /dockets_plan_with_precision/)
     end
