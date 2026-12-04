@@ -1,6 +1,6 @@
 # Architecture decision records
 
-Status of every record: accepted 2026-11-28. Format after Michael Nygard's ADRs: context, decision, alternatives, consequences.
+Every record was accepted on 2026-11-28 and is in effect on `main`; 0001 was amended on 2026-11-29 and 0012 on 2026-11-30. Format after Michael Nygard's ADRs: context, decision, alternatives, consequences.
 
 | ADR | Title |
 |---|---|
