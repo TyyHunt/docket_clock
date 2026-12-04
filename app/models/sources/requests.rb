@@ -1,6 +1,8 @@
 module Sources
   module Requests
     MAX_PAGES = 20
+    BACKFILL_BATCH = 20
+    FR_NUMBER = /\A[A-Za-z0-9-]+\z/
     FEDERAL_REGISTER_FIELDS = %w[document_number title type agencies publication_date comments_close_on dates html_url].freeze
 
     def self.window(source, agency, slug, today, page)

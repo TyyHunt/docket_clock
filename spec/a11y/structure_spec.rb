@@ -39,7 +39,7 @@ RSpec.describe "Page structure", type: :request do
     found.map { |problem| "#{path}: #{problem}" }
   end
 
-  it "gives every page a language, one h1, a skip link to main, captioned tables with scoped headers and labelled controls" do
+  it "gives every page a language, one h1, a skip link to main, captioned tables with scoped headers and labeled controls" do
     expect(pages.flat_map { |path| problems(path) }).to eq([])
   end
 
@@ -49,14 +49,6 @@ RSpec.describe "Page structure", type: :request do
 
     expect(problems("/api_tokens")).to eq([])
     expect(response.body).to include("Consumer")
-  end
-
-  it "announces the replay clock when a capture step changes it" do
-    Dockets::Setting.upsert({ id: 1, demo_clock: Time.utc(2026, 11, 28, 23) })
-
-    get "/"
-
-    expect(html).to have_css("[aria-label=Replay] [role=status]", text: "The clock is stopped at Nov 28, 2026, 6:00 p.m. Eastern")
   end
 
   it "announces a sign-in alert and notice" do

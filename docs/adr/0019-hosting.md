@@ -1,19 +1,19 @@
-# ADR 0019: No hosting this week
+# ADR 0019: No hosting yet
 
 Status: Accepted 2026-11-28.
 
 ## Context
 
-Ty's direction on his last portfolio project was a public GitHub repository first. A deploy costs hours and money.
+A public repository that runs offline is enough to show the app. A deploy costs hours and money.
 
 ## Decision
 
-rails new ... --skip-kamal. A public GitHub repository whose bin/setup --skip-server && bin/demo runs offline from recordings. The generated Dockerfile stays. Hosting is Ty's decision after day 7.
+rails new ... --skip-kamal. A public GitHub repository whose bin/setup --skip-server && bin/demo runs offline from recordings. The generated Dockerfile stays. Hosting can come later.
 
 ## Alternatives rejected
 
-Deploying to a VPS during the build week; keeping an unused Kamal config.
+Deploying to a VPS; keeping an unused Kamal config.
 
 ## Consequences
 
-A reviewer runs the demo with no key and no network. No placeholder deploy config invites a defence question about unused lines.
+Once a capture is committed, anyone can run the demo with no key and no network. There's no unused deploy config to maintain.

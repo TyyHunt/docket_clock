@@ -9,4 +9,6 @@ RSpec.configure do |config|
 
   config.shared_context_metadata_behavior = :apply_to_host_groups
   config.fail_if_no_examples = true
+  config.order = :random
+  Kernel.srand config.seed
 end

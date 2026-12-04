@@ -4,7 +4,7 @@ Status: Accepted 2026-11-28.
 
 ## Context
 
-Ty named Turbo and Stimulus. The board must update in place, stay keyboard operable and meet WCAG 2.1 AA.
+The UI uses Turbo and Stimulus, which ship with Rails. The board must update in place, stay keyboard operable and meet WCAG 2.1 AA.
 
 ## Decision
 

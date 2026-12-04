@@ -4,7 +4,7 @@ Status: Accepted 2026-11-28.
 
 ## Context
 
-Provider code (HTTP, JSON, quirks) changes for reasons that have nothing to do with how a deadline is chosen. Mixing them makes both harder to test and to defend.
+Provider code (HTTP, JSON, quirks) changes for reasons that have nothing to do with how a deadline is chosen. Mixing them makes both harder to test and to change.
 
 ## Decision
 
@@ -16,4 +16,4 @@ Packwerk 3.3.1 packs under app/packs with package.yml files; one flat models fol
 
 ## Consequences
 
-No gem and no configuration; the rule is a spec Ty can read in a minute. It checks text, not constant resolution, so a determined bypass is possible; review catches it.
+No gem and no configuration; the rule is a spec you can read in a minute. It checks text, not constant resolution, so a determined bypass is possible; review catches it.

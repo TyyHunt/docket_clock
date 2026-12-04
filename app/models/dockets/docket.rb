@@ -5,6 +5,10 @@ module Dockets
 
     scope :closing_on, ->(date) { where("(plan_closes_at AT TIME ZONE 'America/New_York')::date = ?", date) }
 
+    def links
+      docket_claims.eager_load(:claim).order("claims.source_id")
+    end
+
     def composite?
       key.include?(":")
     end

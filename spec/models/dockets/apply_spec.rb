@@ -9,23 +9,8 @@ RSpec.describe Dockets::Apply do
   end
 
   def claim_data(**overrides)
-    Dockets::ClaimData.new(**{
-      source: "regulations_gov",
-      source_id: "CMS-2026-3533-0002",
-      agency: "CMS",
-      rg_docket_id: "CMS-2026-3533",
-      fr_document_number: "2026-21420",
-      title: "Medicare Program; Proposed Rule",
-      document_type: "Proposed Rule",
-      subtype: nil,
-      starts_at: Time.utc(2026, 10, 16, 4),
-      closes_at: Time.utc(2026, 12, 16, 4, 59, 59),
-      closes_precision: "instant",
-      closes_raw: "2026-12-16T04:59:59Z",
-      closes_note: nil,
-      withdrawn: false,
-      provider_modified_at: modified_at
-    }.merge(overrides))
+    regulations_gov("CMS-2026-3533-0002", "CMS-2026-3533", Time.utc(2026, 12, 16, 4, 59, 59),
+                    fr_document_number: "2026-21420", starts_at: Time.utc(2026, 10, 16, 4), provider_modified_at: modified_at, **overrides)
   end
 
   def stored(source_id = "CMS-2026-3533-0002")

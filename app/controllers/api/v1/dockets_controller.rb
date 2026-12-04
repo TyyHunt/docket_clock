@@ -3,7 +3,7 @@ module Api
     class DocketsController < BaseController
       def index
         after = integer_param(:after, default: 0, range: 0..)
-        agency = choice_param(:agency, Rails.application.config_for(:agencies).keys.map(&:to_s))
+        agency = choice_param(:agency, Dockets::AGENCIES)
         status = choice_param(:status, Dockets::Board::STATUSES + [ "retired" ])
         dockets = Dockets::Docket.where("id > ?", after).order(:id).limit(integer_param(:limit, default: 50, range: 1..200))
         dockets = dockets.where(agency: agency) if agency
@@ -14,8 +14,7 @@ module Api
 
       def show
         docket = Dockets::Docket.find(params[:id])
-        links = docket.docket_claims.includes(:claim).sort_by { |link| link.claim.source_id }
-        render json: docket_json(docket).merge(links: links.map { |link| link_json(link) })
+        render json: docket_json(docket).merge(links: docket.links.map { |link| link_json(link) })
       end
 
       private

@@ -4,7 +4,7 @@ Status: Accepted 2026-11-28.
 
 ## Context
 
-A cached or stale read can roll a docket back. In a separate read, openFDA's shortages feed reported four different last-updated dates across reads on one day (cause unverified), so a provider can serve an older snapshot after a newer one.
+A cached or stale read can roll a docket back. A provider behind a cache can serve an older snapshot after a newer one.
 
 ## Decision
 

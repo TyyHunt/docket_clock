@@ -185,14 +185,8 @@ RSpec.describe Dockets::DeadlinePolicy do
   ]
 
   rows.each_with_index do |row, index|
-    it row[:name] do
-      expect(described_class.call(row[:links], now: utc(row[:now]))).to eq(row[:expected])
-    end
-
-    it "#{row[:name]}, with the links reversed and shuffled" do
-      reordered = [ row[:links].reverse, row[:links].shuffle(random: Random.new(index)) ]
-
-      reordered.each do |links|
+    it "#{row[:name]}, in any order of its links" do
+      [ row[:links], row[:links].reverse, row[:links].shuffle(random: Random.new(index)) ].each do |links|
         expect(described_class.call(links, now: utc(row[:now]))).to eq(row[:expected])
       end
     end

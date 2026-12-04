@@ -16,4 +16,4 @@ Last write wins; a Ruby-only comparison; a strict < on lastModifiedDate alone (r
 
 ## Consequences
 
-The database refuses an older write even from a code path that skips the lock. A newer modify time wins; the same modify time with a newer fetch wins; an older fetch loses. One hand-written SQL statement Ty must explain line by line. The batch reaches it as one jsonb parameter read by jsonb_populate_recordset, so no VALUES list is built from strings, and timestamps travel with microseconds so the stored pair equals the pair compared.
+The database refuses an older write even from a code path that skips the lock. A newer modify time wins; the same modify time with a newer fetch wins; an older fetch loses. The cost is one hand-written SQL statement. The batch reaches it as one jsonb parameter read by jsonb_populate_recordset, so no VALUES list is built from strings, and timestamps travel with microseconds so the stored pair equals the pair compared.

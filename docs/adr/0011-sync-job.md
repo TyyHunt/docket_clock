@@ -16,4 +16,4 @@ One job per endpoint; Sidekiq with Redis; a key on source alone.
 
 ## Consequences
 
-A dropped duplicate run costs nothing because the next run rereads the window. A window and a sweep of one source can overlap safely because both take the apply lock. The test adapter cannot prove discard behaviour, so the spec checks the declaration, not the runtime effect.
+A dropped duplicate run costs nothing because the next run rereads the window. A window and a sweep of one source can overlap safely because both take the apply lock. The test adapter cannot prove discard behavior, so the spec checks the declaration, not the runtime effect.

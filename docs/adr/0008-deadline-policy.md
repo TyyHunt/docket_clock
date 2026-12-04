@@ -4,7 +4,7 @@ Status: Accepted 2026-11-28.
 
 ## Context
 
-The rules that pick a deadline are the heart of the product and the part a reviewer will probe first.
+The rules that pick a deadline are the core of the product.
 
 ## Decision
 
@@ -16,4 +16,4 @@ A configurable rules table; precedence by source.
 
 ## Consequences
 
-Twelve rules fit on one screen and one spec that runs in milliseconds. The earliest future instant is the safe plan for someone filing a comment. It doubles as the pairing kata.
+Twelve rules fit on one screen and one spec that runs in milliseconds. The earliest future instant is the safe plan for someone filing a comment.

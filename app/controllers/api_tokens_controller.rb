@@ -1,7 +1,7 @@
 class ApiTokensController < ApplicationController
   def index
     @api_token = ApiToken.new
-    @api_tokens = Current.user.api_tokens.order(:created_at, :id)
+    @api_tokens = Current.user.api_tokens
   end
 
   def create
@@ -10,7 +10,7 @@ class ApiTokensController < ApplicationController
     render :show, status: :created
   rescue ActiveRecord::RecordInvalid => error
     @api_token = error.record
-    @api_tokens = Current.user.api_tokens.order(:created_at, :id)
+    @api_tokens = Current.user.api_tokens
     render :index, status: :unprocessable_content
   end
 

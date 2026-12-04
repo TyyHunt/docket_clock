@@ -204,22 +204,14 @@ RSpec.describe "API v1", type: :request do
     problem(404, "Not Found")
   end
 
-  it "answers the 121st call within a minute with 429 and Retry-After: 60" do
+  it "answers a token's 121st call within a minute, on any endpoint, with 429 and Retry-After: 60" do
+    other = { "Authorization" => "Bearer #{ApiToken.issue(user: users(:demo), name: "Spreadsheet").last}" }
     120.times { get "/api/v1/events", headers: headers }
     expect(response).to have_http_status(:ok)
 
-    get "/api/v1/events", headers: headers
-
-    problem(429, "Too Many Requests")
-    expect(response.headers["Retry-After"]).to eq("60")
-  end
-
-  it "counts the 120 a minute per token across every endpoint" do
-    other = { "Authorization" => "Bearer #{ApiToken.issue(user: users(:demo), name: "Spreadsheet").last}" }
-    120.times { get "/api/v1/events", headers: headers }
-
     get "/api/v1/dockets", headers: headers
     problem(429, "Too Many Requests")
+    expect(response.headers["Retry-After"]).to eq("60")
 
     get "/api/v1/dockets", headers: other
     expect(response).to have_http_status(:ok)

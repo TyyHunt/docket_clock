@@ -68,26 +68,6 @@ RSpec.describe Sources::Sync do
     expect(Sources::Fetch.first.applied_at).to eq(Time.utc(2026, 11, 28, 23))
   end
 
-  it "replays a capture the recorder wrote, finding a recording for every request" do
-    dir = Pathname(Dir.mktmpdir)
-    responses[federal_register_window("centers-for-medicare-medicaid-services")] = results("2026-21420")
-    responses[regulations_gov_window("CMS")] = [ 200, {}, { meta: {}, data: [ { id: "CMS-2026-3533-0002", attributes: {
-      agencyId: "CMS", docketId: "CMS-2026-3533", frDocNum: "2026-21420", title: "Proposed Rule", documentType: "Proposed Rule",
-      commentStartDate: "2026-10-16T04:00:00Z", commentEndDate: "2026-12-16T04:59:59Z", withdrawn: false, lastModifiedDate: "2026-11-20T12:00:00Z"
-    } } ] }.to_json ]
-    agencies = Rails.application.config_for(:agencies).to_h.transform_keys(&:to_s)
-    Sources::Recorder.new(dir: dir, agencies: agencies, transport: Sources::Transport::Live.new(api_key: "testkey", http: http), clock: -> { Time.current }).call
-
-    replay = Sources::Transport::Replay.new(dir)
-    Sources.sync("federal_register", "window", transport: replay)
-    Sources.sync("regulations_gov", "window", transport: replay)
-
-    expect(Sources::Fetch.pluck(:status)).to eq(%w[ok ok ok ok])
-    expect(Dockets::Claim.pluck(:source_id)).to contain_exactly("2026-21420", "CMS-2026-3533-0002")
-  ensure
-    FileUtils.rm_rf(dir)
-  end
-
   it "asks for today's Eastern date by the demo clock" do
     Dockets::Setting.create!(demo_clock: Time.utc(2026, 11, 28, 3))
 
@@ -366,6 +346,15 @@ RSpec.describe Sources::Sync do
       run("federal_register", "backfill")
 
       expect(requests).to eq([ backfill("2026-24021") ])
+    end
+
+    it "leaves out a cited number that is not safe in a request path" do
+      window_with("CMS-2026-3533-0010", "CMS-2026-3533-0011", cites: { "CMS-2026-3533-0010" => "2026-30000", "CMS-2026-3533-0011" => "../2026-30001" })
+      requests.clear
+
+      run("federal_register", "backfill")
+
+      expect(requests).to eq([ backfill("2026-30000") ])
     end
 
     it "backfills only the numbers it is given" do

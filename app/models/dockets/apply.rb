@@ -31,13 +31,8 @@ module Dockets
       RETURNING id, source, source_id
     SQL
 
-    def initialize(fetch = nil, claim_data = [])
-      @fetch = fetch
-      @claim_data = claim_data
-    end
-
-    def call
-      locked { write }
+    def call(fetch, claim_data)
+      locked { write(fetch, claim_data) }
     end
 
     def replan
@@ -82,22 +77,22 @@ module Dockets
       end
     end
 
-    def write
-      rows = newest_per_claim(@claim_data.map { |data| row(data) })
+    def write(fetch, claim_data)
+      rows = newest_per_claim(claim_data.map { |data| row(fetch, data) })
       stored = stored_pairs(rows)
       matches = rows.select { |row| stored.key?(key(row)) }
 
       if matches.any? && matches.all? { |row| older?(row, stored) }
-        @fetch.update!(status: "regressed")
+        fetch.update!(status: "regressed")
         return
       end
 
       applied = upsert(rows)
       place(Claim.where(id: applied.values).order(:source_id))
       skipped = rows.reject { |row| applied.key?(key(row)) }
-      @fetch.update!(
+      fetch.update!(
         applied_at: @now,
-        records_seen: @claim_data.size,
+        records_seen: claim_data.size,
         records_applied: applied.size,
         records_unchanged: skipped.count { |row| pair(row) == stored[key(row)] },
         records_refused: skipped.count { |row| older?(row, stored) }
@@ -177,12 +172,14 @@ module Dockets
     end
 
     def link_by_number(claim)
-      holders = DocketClaim.joins(:claim).where(claims: { fr_document_number: claim.fr_document_number })
+      holders = DocketClaim.where(link_method: "rg_docket").joins(:claim).where(claims: { fr_document_number: claim.fr_document_number })
       Docket.where(id: holders.select(:docket_id)).to_a.each { |docket| attach(docket, claim, "fr_doc_num") }
     end
 
     def find_or_open(docket_key, claim)
-      Docket.find_by(key: docket_key) || Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
+      docket = Docket.find_by(key: docket_key) || Docket.create!(key: docket_key, agency: claim.agency, title: claim.title, status: "no_date", rule: "D1")
+      docket.update!(status: "no_date", retired_into: nil, evaluated_at: nil) if docket.retired?
+      docket
     end
 
     def attach(docket, claim, link_method)
@@ -243,10 +240,10 @@ module Dockets
       })
     end
 
-    def row(data)
-      fetched_at = @fetch.fetched_at.utc.floor(6)
+    def row(fetch, data)
+      fetched_at = fetch.fetched_at.utc.floor(6)
       modified_at = [ data.provider_modified_at || fetched_at, fetched_at ].min.utc.floor(6)
-      data.to_h.merge(provider_modified_at: modified_at, fetched_at: fetched_at, fetch_id: @fetch.id)
+      data.to_h.merge(provider_modified_at: modified_at, fetched_at: fetched_at, fetch_id: fetch.id)
     end
 
     def newest_per_claim(rows)

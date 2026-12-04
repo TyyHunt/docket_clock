@@ -1,0 +1,11 @@
+<section aria-label="Replay" class="mt-4 flex flex-wrap items-center gap-4 border rounded px-3 py-2">
+  <p role="status">Replaying captures. The clock is stopped at <%= eastern(now, "instant") %> Eastern, capture <%= captures.count { |time| time <= now } %> of <%= captures.size %>.</p>
+  <% if authenticated? %>
+    <% if captures.any? { |time| time < now } %>
+      <%= button_to "Previous capture", capture_steps_path, params: { step: "previous" }, class: "border rounded px-3 py-1" %>
+    <% end %>
+    <% if captures.any? { |time| time > now } %>
+      <%= button_to "Next capture", capture_steps_path, params: { step: "next" }, class: "border rounded px-3 py-1 font-semibold" %>
+    <% end %>
+  <% end %>
+</section>
