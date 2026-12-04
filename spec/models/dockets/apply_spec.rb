@@ -488,6 +488,29 @@ RSpec.describe Dockets::Apply do
       expect(links.last).to eq([ "CMS_FRDOC_0001-0001", "fr_doc_num", "duplicate_posting" ])
     end
 
+    it "reopens a retired catch-all docket when the specific docket stops citing its number" do
+      copy = claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001", closes_at: Time.utc(2026, 12, 9, 4, 59, 59))
+      Dockets.apply(fetch, [ copy ])
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day, fr_document_number: "2026-21999") ])
+
+      Dockets.apply(fetch(at: fetched_at + 2.hours), [ copy ])
+
+      expect(docket("CMS_FRDOC_0001:2026-21420")).to have_attributes(status: "single_source", retired_into_id: nil, plan_closes_at: Time.utc(2026, 12, 9, 4, 59, 59))
+      expect(links("CMS_FRDOC_0001:2026-21420")).to eq([ [ "CMS_FRDOC_0001-0001", "rg_docket", nil ] ])
+      expect(links).to eq([ [ "CMS-2026-3533-0002", "rg_docket", nil ] ])
+    end
+
+    it "links a Federal Register claim only to dockets whose own claims cite its number, not through a duplicate posting" do
+      Dockets.apply(fetch, [ claim_data ])
+      Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001") ])
+      Dockets.apply(fetch(at: fetched_at + 1.hour), [ claim_data(provider_modified_at: modified_at + 1.day, fr_document_number: "2026-21999") ])
+
+      Dockets.apply(fetch, [ claim_data(source: "federal_register", source_id: "2026-21420", rg_docket_id: nil, closes_at: Time.utc(2026, 12, 15, 22)) ])
+
+      expect(links.map(&:first)).not_to include("2026-21420")
+    end
+
     it "plans a retired docket never again" do
       Dockets.apply(fetch, [ claim_data(source_id: "CMS_FRDOC_0001-0001", rg_docket_id: "CMS_FRDOC_0001") ])
       Dockets.apply(fetch, [ claim_data ])

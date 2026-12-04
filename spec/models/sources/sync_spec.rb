@@ -166,12 +166,30 @@ RSpec.describe Sources::Sync do
     expect(Sources::Fetch.order(:id).pluck(:applied_at)).to eq([ nil, Time.utc(2026, 11, 28, 23) ])
   end
 
+  it "logs the database's refusal with the request it came from" do
+    allow(Rails.logger).to receive(:error)
+    responses[federal_register_window("centers-for-medicare-medicaid-services")] = [ 200, {}, { results: [
+      { document_number: "2026-21420", title: "Notice\u0000", type: "Notice", agencies: [ { slug: "centers-for-medicare-medicaid-services" } ], comments_close_on: "2026-12-15", dates: nil }
+    ] }.to_json ]
+
+    expect { sync("federal_register") }.to raise_error(Sources::Unavailable)
+    expect(Rails.logger).to have_received(:error).with(%r{\Async federal_register window /api/v1/documents\.json\S+: ActiveRecord::\w+: })
+  end
+
   it "stops the run when the provider rate-limits it" do
     responses[regulations_gov_window("CMS")] = [ 429, {}, '{"error":{"code":"OVER_RATE_LIMIT"}}' ]
 
     sync("regulations_gov")
 
     expect(stored).to eq([ [ regulations_gov_window("CMS"), "rate_limited" ] ])
+  end
+
+  it "does not raise for a retry when a rate limit follows a failed read, so the next hourly run reads again" do
+    responses[regulations_gov_window("CMS")] = [ 503, {}, "" ]
+    responses[regulations_gov_window("FDA")] = [ 429, {}, '{"error":{"code":"OVER_RATE_LIMIT"}}' ]
+
+    expect { sync("regulations_gov") }.not_to raise_error
+    expect(stored).to eq([ [ regulations_gov_window("CMS"), "failed" ], [ regulations_gov_window("FDA"), "rate_limited" ] ])
   end
 
   [ Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNREFUSED, OpenSSL::SSL::SSLError, EOFError, Net::HTTPBadResponse, Net::HTTPHeaderSyntaxError, Zlib::Error ].each do |error|
