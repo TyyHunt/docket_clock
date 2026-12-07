@@ -19,7 +19,6 @@ class Demo
   end
 
   def replay
-    @out.puts "No captures in #{@root}; run bin/record first." if captures.empty?
     captures.each { |name| replay_capture(name) }
   end
 

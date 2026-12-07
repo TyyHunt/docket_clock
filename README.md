@@ -63,7 +63,7 @@ bin/demo
 
 Signed in, Previous capture and Next capture, on the board or a docket's page, move the clock to the neighboring capture and plan every docket again at that time, so you can watch a deadline pass. Only the clock moves; the data from every capture stays loaded.
 
-`bin/demo` never makes a live request or starts the job worker, and it refuses to run outside development or against a database whose name doesn't end in `_development`. It needs at least one capture from [`bin/record`](#record-captures).
+`bin/demo` never makes a live request or starts the job worker, and it refuses to run outside development or against a database whose name doesn't end in `_development`. It needs at least one capture from [`bin/record`](#record-captures), and with none it stops before changing anything.
 
 ### Read live
 
