@@ -6,8 +6,10 @@ unless Demo.allowed?(Rails.env, database)
   abort "bin/demo empties its database, so it runs only in development on a database whose name ends in _development, not #{Rails.env} on #{database}."
 end
 
-puts "Emptying #{database}: its people, tokens, fetches, claims, dockets, links, events and settings, and the consumer's saved state."
 demo = Demo.new
+abort "No captures in #{Demo::ROOT}; run bin/record first. Nothing was changed." if demo.capture_times.empty?
+
+puts "Emptying #{database}: its people, tokens, fetches, claims, dockets, links, events and settings, and the consumer's saved state."
 demo.reset(Rails.root.join("tmp/consumer/state.json"))
 demo.replay
 Rails.application.load_seed

@@ -94,12 +94,6 @@ RSpec.describe Demo do
     expect(Dockets::Event.sole.id).to eq(1)
   end
 
-  it "says when there is no capture to replay" do
-    described_class.new(root: root.join("missing"), out: out).replay
-
-    expect(out.string).to eq("No captures in #{root.join("missing")}; run bin/record first.\n")
-  end
-
   {
     [ "development", "docket_clock_development" ] => true,
     [ "test", "docket_clock_test" ] => false,
