@@ -23,3 +23,5 @@ pg_dump 18 writes `SET transaction_timeout = 0;` into structure.sql, a setting P
 2026-12-04: image_processing 1.14.0 to 2.2.2, because bundler-audit reported two critical advisories against 1.14.0 (GHSA-jm85-wxjw-3vv5 and GHSA-v99p-m5vm-fqqc) and only 2.x fixes them. 2.x no longer depends on mini_magick or ruby-vips, so both leave the bundle; the app has no Active Storage attachments, so nothing processes images.
 
 2026-12-04: image_processing and jbuilder removed, and Active Storage, Action Mailbox and Action Text turned off. The app uses none of them, and the files now match what rails new writes with --skip-active-storage --skip-action-mailbox --skip-action-text --skip-jbuilder. Their routes go too, among them Active Storage's direct-upload endpoint, which answered without sign-in.
+
+2026-12-07: websocket-driver 0.9.1 to 0.9.2, because bundler-audit reported two advisories against 0.9.1 (GHSA-q3c8-h5pg-2836 and GHSA-xr87-hm5c-qpwp). Action Cable depends on it, so it updates with `bundle update websocket-driver --conservative` and nothing else in the bundle moves.
