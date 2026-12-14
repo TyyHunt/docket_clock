@@ -1,0 +1,229 @@
+---
+CMS-2026-2740:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-15T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-16386
+    - fr_doc_num
+    -
+  - - 2026-23146
+    - fr_doc_num
+    -
+  - - CMS-2026-2740-0001
+    - rg_docket
+    -
+  - - CMS-2026-2740-0002
+    - rg_docket
+    -
+CMS-2026-3896:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-15T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-23119
+    - fr_doc_num
+    -
+  - - CMS-2026-3896-0001
+    - rg_docket
+    -
+CMS-2026-4060:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-15T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-23146
+    - fr_doc_num
+    -
+  - - 2026-23628
+    - fr_doc_num
+    - no_end_date
+  - - CMS-2026-4060-0001
+    - rg_docket
+    -
+  - - CMS-2026-4060-0002
+    - rg_docket
+    - no_end_date
+CMS-2026-3533:
+  status: conflict
+  rule: D7
+  plan_closes_at: '2026-12-15T22:00:00Z'
+  plan_precision: instant
+  claims:
+  - - 2026-21420
+    - fr_doc_num
+    -
+  - - 2026-22807
+    - fr_doc_num
+    - no_end_date
+  - - 2026-23960
+    - fr_doc_num
+    -
+  - - CMS-2026-3533-0001
+    - rg_docket
+    -
+  - - CMS-2026-3533-0002
+    - rg_docket
+    -
+  - - CMS-2026-3533-0003
+    - rg_docket
+    - no_end_date
+  - - CMS-2026-3533-0004
+    - rg_docket
+    -
+  - - CMS-2026-3533-0005
+    - rg_docket
+    -
+CMS-2026-3598:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-16T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-21150
+    - fr_doc_num
+    -
+  - - CMS-2026-3598-0001
+    - rg_docket
+    -
+CMS-2026-3763:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-16T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-21151
+    - fr_doc_num
+    -
+  - - CMS-2026-3763-0001
+    - rg_docket
+    -
+  - - CMS_FRDOC_0001-4470
+    - fr_doc_num
+    - duplicate_posting
+CMS-2026-4159:
+  status: single_source
+  rule: D4
+  plan_closes_at: '2026-12-17T04:59:59Z'
+  plan_precision: instant
+  claims:
+  - - CMS-2026-4159-0001
+    - rg_docket
+    -
+FDA-2026-N-3070:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-22T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-08604
+    - fr_doc_num
+    -
+  - - 2026-23542
+    - fr_doc_num
+    -
+  - - FDA-2026-N-3070-0001
+    - rg_docket
+    -
+  - - FDA-2026-N-3070-0010
+    - rg_docket
+    -
+FDA-2026-N-3532:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-22T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-08371
+    - fr_doc_num
+    -
+  - - 2026-23541
+    - fr_doc_num
+    -
+  - - FDA-2026-N-3532-0001
+    - rg_docket
+    -
+  - - FDA-2026-N-3532-0005
+    - rg_docket
+    -
+FDA-2025-D-4023:
+  status: agreed
+  rule: D5
+  plan_closes_at: '2026-12-23T04:59:59Z'
+  plan_precision: day
+  claims:
+  - - 2026-21670
+    - fr_doc_num
+    -
+  - - FDA-2025-D-4023-0001
+    - rg_docket
+    -
+  - - FDA-2025-D-4023-0002
+    - rg_docket
+    -
+  - - FDA-2025-D-4023-0003
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0004
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0005
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0006
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0007
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0008
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0009
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0010
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0011
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0012
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0013
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0014
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0015
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0016
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0017
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0018
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0019
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0020
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0021
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0033
+    - rg_docket
+    - no_end_date
+  - - FDA-2025-D-4023-0034
+    - rg_docket
+    - no_end_date

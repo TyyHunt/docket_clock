@@ -150,7 +150,7 @@ bin/ci
 | Browser | `bundle exec rspec --tag type:system` | Downloads Chrome for Testing 157 on first run; skips if Chrome is missing, except in CI. |
 | Concurrency | `bundle exec rspec --tag concurrency` | Two database connections prove events commit in id order. |
 
-Once a capture exists, `spec/golden_spec.rb` replays every capture and compares the top 10 dockets on the board with `spec/golden/dockets.yml`. `UPDATE_GOLDEN=1` rewrites that file.
+`spec/golden_spec.rb` replays every capture, compares the top 10 dockets on the board with `spec/golden/dockets.yml` and checks two dockets whose plans were worked out by hand from the raw responses. `UPDATE_GOLDEN=1` rewrites that file.
 
 ## Limits
 
@@ -158,7 +158,8 @@ Once a capture exists, `spec/golden_spec.rb` replays every capture and compares 
 - It reads two agencies, CMS and FDA. [docs/scaling.md](docs/scaling.md) covers what would change at 10 and 100.
 - It shows the safest time to plan against, not legal advice. The agency's own notice governs.
 - The ordering and redelivery guarantees are tested with one worker, one feed and one consumer, not proven in production.
-- Until the first capture is committed, the specs run on hand-made responses, the golden-file check is skipped and the performance notes use synthetic data.
+- The performance notes still use synthetic data.
+- A Federal Register notice is kept only if its agency list carries the CMS or FDA slug. In the first capture, 2026-23237 names CMS without a slug, so CMS-2026-4159 reads "One source" instead of "Agreed", with the same planned time.
 
 ## Documentation
 
