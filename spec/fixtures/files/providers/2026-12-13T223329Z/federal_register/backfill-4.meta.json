@@ -1,0 +1,29 @@
+{
+  "source": "federal_register",
+  "mode": "backfill",
+  "request_key": "/api/v1/documents/2016-20177,2016-20778,2016-21177,2016-24050,2016-28333,2016-28334,2016-30984,2017-02972,2017-05245,2017-08199,2017-09961,2017-12432,2017-14781,2017-16581,2017-18386,2017-18464,2017-21438,2017-21439,2017-22734,2017-22735.json?fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=dates&fields%5B%5D=html_url",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:34:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "25229",
+    "connection": "keep-alive",
+    "status": "200 OK",
+    "access-control-allow-origin": "*",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "feature-policy": "camera 'none'; microphone 'none'; usb 'none'; fullscreen 'self'; payment 'self'",
+    "x-request-id": "Root1-6b1f1d5c-0e49dce426a5f3d5723307b9",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "content-security-policy": "default-src 'self' https:; font-src 'self' https: data:; img-src 'self' https: data: 'report-sample'; object-src 'none'; script-src 'self' https: 'report-sample'; style-src 'self' https: 'report-sample' 'unsafe-inline'",
+    "vary": "Accept-Encoding",
+    "age": "0",
+    "accept-ranges": "bytes",
+    "cache-control": "no-store, no-cache, must-revalidate, private",
+    "pragma": "no-cache",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+  },
+  "fetched_at": "2026-12-13T22:34:04Z"
+}

@@ -1,0 +1,86 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-N-3565-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9773d9a",
+      "frDocNum" : "2026-24659",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-03T04:59:59Z",
+      "commentStartDate" : "2026-12-04T05:00:00Z",
+      "lastModifiedDate" : "2026-12-12T10:00:43Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-04T05:00:00Z",
+      "title" : "Administrative Detention of Tobacco Products",
+      "docketId" : "FDA-2026-N-3565",
+      "subtype" : "Notice of Proposed Rulemaking (NPRM)",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "Notice of Proposed Rulemaking (NPRM)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 1,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 1,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

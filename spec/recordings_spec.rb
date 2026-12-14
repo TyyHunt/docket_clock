@@ -47,18 +47,25 @@ RSpec.describe "Provider recordings" do
     end
   end
 
-  it "holds no API key" do
-    skip "No recordings yet: run bin/record" if bodies.empty?
+  it "holds at least one capture" do
+    expect(bodies).not_to be_empty
+  end
 
+  it "holds no API key" do
     expect(key_findings(recordings, key: ENV["REGULATIONS_GOV_API_KEY"])).to be_empty
   end
 
   it "gives every recording a sidecar naming its request" do
-    skip "No recordings yet: run bin/record" if bodies.empty?
-
     bodies.each do |body|
       sidecar = JSON.parse(File.read(body.delete_suffix(".json") + ".meta.json"))
       expect(sidecar).to include("source", "mode", "request_key", "http_status", "headers", "fetched_at")
+    end
+  end
+
+  it "parses every recorded body with its source's parser" do
+    bodies.each do |body|
+      source = JSON.parse(File.read(body.delete_suffix(".json") + ".meta.json")).fetch("source")
+      expect { Sources::Sync::PARSERS.fetch(source).call(File.read(body)) }.not_to raise_error, body
     end
   end
 end

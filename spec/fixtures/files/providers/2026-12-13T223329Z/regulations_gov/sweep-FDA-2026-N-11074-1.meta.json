@@ -1,0 +1,25 @@
+{
+  "source": "regulations_gov",
+  "mode": "sweep",
+  "request_key": "/v4/documents?filter%5BdocketId%5D=FDA-2026-N-11074&page%5Bsize%5D=250&page%5Bnumber%5D=1",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:33:58 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "access-control-allow-origin": "*",
+    "age": "0",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "via": "https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])",
+    "x-api-umbrella-request-id": "d2e659gfr77vgru5k900",
+    "x-cache": "MISS",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "928",
+    "x-vcap-request-id": "8e79e2b6-24da-4062-5304-95b4c2aeb45d",
+    "x-frame-options": "DENY"
+  },
+  "fetched_at": "2026-12-13T22:33:58Z"
+}

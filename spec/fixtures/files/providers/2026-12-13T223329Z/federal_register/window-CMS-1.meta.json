@@ -1,0 +1,29 @@
+{
+  "source": "federal_register",
+  "mode": "window",
+  "request_key": "/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Bcomment_date%5D%5Bgte%5D=2026-12-13&per_page=100&page=1&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=publication_date&fields%5B%5D=comments_close_on&fields%5B%5D=dates&fields%5B%5D=html_url",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:33:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "23320",
+    "connection": "keep-alive",
+    "status": "200 OK",
+    "access-control-allow-origin": "*",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "feature-policy": "camera 'none'; microphone 'none'; usb 'none'; fullscreen 'self'; payment 'self'",
+    "x-request-id": "Root1-6b1f1d3a-0505ff76161a71b942efd9a7",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "content-security-policy": "default-src 'self' https:; font-src 'self' https: data:; img-src 'self' https: data: 'report-sample'; object-src 'none'; script-src 'self' https: 'report-sample'; style-src 'self' https: 'report-sample' 'unsafe-inline'",
+    "vary": "Accept-Encoding",
+    "age": "0",
+    "accept-ranges": "bytes",
+    "cache-control": "no-store, no-cache, must-revalidate, private",
+    "pragma": "no-cache",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+  },
+  "fetched_at": "2026-12-13T22:33:30Z"
+}

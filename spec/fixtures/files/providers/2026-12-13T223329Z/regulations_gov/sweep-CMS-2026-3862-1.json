@@ -1,0 +1,73 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-3862-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b971b316",
+      "frDocNum" : "2026-23189",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-13T04:59:59Z",
+      "commentStartDate" : "2026-11-13T05:00:00Z",
+      "lastModifiedDate" : "2026-11-13T20:08:54Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-13T05:00:00Z",
+      "title" : "Supporting Regulations Contained in 42 CFR 424.5 for the Uniform Institutional Providers Form (CMS-1450)",
+      "docketId" : "CMS-2026-3862",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 1,
+        "value" : "CMS"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 1,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

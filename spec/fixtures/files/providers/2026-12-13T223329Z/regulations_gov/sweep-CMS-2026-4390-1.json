@@ -1,0 +1,88 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-4390-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b977db05",
+      "frDocNum" : "2026-24756",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-06T04:59:59Z",
+      "commentStartDate" : "2026-12-07T05:00:00Z",
+      "lastModifiedDate" : "2026-12-08T18:44:52Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-07T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4390",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 1,
+        "value" : "CMS"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 7 Days",
+        "fromDate" : "2026-12-07 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 1,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

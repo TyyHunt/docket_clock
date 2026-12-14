@@ -1,0 +1,81 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-N-13368-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b973d613",
+      "frDocNum" : "2026-23750",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-13T04:59:59Z",
+      "commentStartDate" : "2026-11-23T05:00:00Z",
+      "lastModifiedDate" : "2026-12-03T10:00:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-24T05:00:00Z",
+      "title" : "Tobacco Products Scientific Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments",
+      "docketId" : "FDA-2026-N-13368",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "Meeting"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 1,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 1,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

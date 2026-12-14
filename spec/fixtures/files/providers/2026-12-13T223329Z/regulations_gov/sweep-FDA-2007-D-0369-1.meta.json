@@ -1,0 +1,25 @@
+{
+  "source": "regulations_gov",
+  "mode": "sweep",
+  "request_key": "/v4/documents?filter%5BdocketId%5D=FDA-2007-D-0369&page%5Bsize%5D=250&page%5Bnumber%5D=1",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:33:39 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "access-control-allow-origin": "*",
+    "age": "1",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "via": "https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])",
+    "x-api-umbrella-request-id": "d2e654o3o7pvas10s25g",
+    "x-cache": "MISS",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "973",
+    "x-vcap-request-id": "f238c291-e6f3-439e-46ba-0621fad960ba",
+    "x-frame-options": "DENY"
+  },
+  "fetched_at": "2026-12-13T22:33:39Z"
+}

@@ -1,0 +1,76 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-N-0131-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91893ee",
+      "frDocNum" : "2026-01903",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-01T04:59:59Z",
+      "commentStartDate" : "2026-01-30T05:00:00Z",
+      "lastModifiedDate" : "2026-10-27T09:00:12Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-01-30T05:00:00Z",
+      "title" : "FDA Rare Disease Innovation Hub Future Programming; Request for Comments",
+      "docketId" : "FDA-2026-N-0131",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "Request for Comments"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 1,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "postedDate" : [ ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 1,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

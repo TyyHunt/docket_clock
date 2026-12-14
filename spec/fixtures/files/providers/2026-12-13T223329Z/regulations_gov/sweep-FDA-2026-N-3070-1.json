@@ -1,0 +1,115 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-N-3070-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972e113",
+      "frDocNum" : "2026-23542",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-22T04:59:59Z",
+      "commentStartDate" : "2026-11-19T05:00:00Z",
+      "lastModifiedDate" : "2026-12-09T10:00:40Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-19T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; National Youth Tobacco Survey",
+      "docketId" : "FDA-2026-N-3070",
+      "subtype" : "30 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2026-N-3070-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92c115c",
+      "frDocNum" : "2026-08604",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-07T03:59:59Z",
+      "commentStartDate" : "2026-05-04T04:00:00Z",
+      "lastModifiedDate" : "2026-11-19T19:35:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-04T04:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposed Collection; Comment Request; National Youth Tobacco Survey",
+      "docketId" : "FDA-2026-N-3070",
+      "subtype" : "60 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "30 Day Proposed Information Collection"
+      }, {
+        "docCount" : 1,
+        "label" : "60 Day Proposed Information Collection"
+      } ],
+      "documentType" : [ {
+        "docCount" : 2,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 15 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-27 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 2,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 2,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

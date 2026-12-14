@@ -57,6 +57,8 @@ development:
 test:
   <<: *default
   database: docket_clock_test
+  variables:
+    plan_cache_mode: force_custom_plan
 
 # As with config/credentials.yml, you never want to store sensitive information,
 # like your database password, in your source code. If your source code is

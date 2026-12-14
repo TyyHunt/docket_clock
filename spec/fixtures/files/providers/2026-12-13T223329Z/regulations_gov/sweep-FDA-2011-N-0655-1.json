@@ -1,0 +1,675 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0034",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648546d3ea",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-10-31T04:00:00Z",
+      "lastModifiedDate" : "2022-11-04T15:32:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-10-31T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act (AGDUFA) Reauthorization: FY 2024 –2028 Public Meeting October 26, 2022",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Presentation",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006481f77f1f",
+      "frDocNum" : "2016-09150",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-12-02T04:59:59Z",
+      "commentStartDate" : "2016-04-20T04:00:00Z",
+      "lastModifiedDate" : "2017-11-24T02:04:00Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-04-20T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482054a1d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2016-06-21T04:00:00Z",
+      "lastModifiedDate" : "2016-06-21T17:04:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-06-21T04:00:00Z",
+      "title" : "ANIMAL GENERIC DRUG USER FEE ACT PUBLIC MEETING",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Hearing/Meeting Transcript",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064821c12e4",
+      "frDocNum" : "2016-21177",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2016-11-02T03:59:59Z",
+      "commentStartDate" : "2016-09-02T04:00:00Z",
+      "lastModifiedDate" : "2016-09-02T13:31:43Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-09-02T04:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposed Collection; Comment Request; Animal Generic Drug User Fee Act Cover Sheet",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "60 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0025",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e80651",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-30T05:00:00Z",
+      "lastModifiedDate" : "2018-01-30T22:00:31Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-30T05:00:00Z",
+      "title" : "AGDUFA Transcripts 11-02-17",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Transcript(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006481f77fc1",
+      "frDocNum" : "2016-09152",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-12-02T04:59:59Z",
+      "commentStartDate" : "2016-04-20T04:00:00Z",
+      "lastModifiedDate" : "2016-06-20T01:00:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-04-20T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Stakeholder Consultation Meetings on the Animal Generic Drug User Fee Act Reauthorization; Request for\nNotification of Stakeholder Intention To Participate",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0021",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482c3127a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-11-01T04:00:00Z",
+      "lastModifiedDate" : "2017-11-01T16:50:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-11-01T04:00:00Z",
+      "title" : "AGDUFA III Summary of the Proposed Changes to the FD&C Act and Proposed Bill Language",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0029",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484bbf71d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-06-29T04:00:00Z",
+      "lastModifiedDate" : "2021-06-29T15:27:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-06-29T04:00:00Z",
+      "title" : "AGDUFA Public Meeting 05-20-2021 - Transcript",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Transcript(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0037",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854bc355",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-11-16T05:00:00Z",
+      "lastModifiedDate" : "2022-11-16T23:03:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-16T05:00:00Z",
+      "title" : "PUBLIC WORKSHOP – ANIMAL GENERIC DRUG USER FEE ACT (AGDUFA) REAUTHORIZATION: FY 2024 - 2028",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Transcript(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0042",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92cf91b",
+      "frDocNum" : "2026-09284",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-12-02T04:59:59Z",
+      "commentStartDate" : "2026-05-11T04:00:00Z",
+      "lastModifiedDate" : "2026-08-13T14:41:39Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-05-11T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Stakeholder Consultation Meetings on the Animal Generic Drug User Fee Act Reauthorization; Request for\nNotification of Stakeholder Intent To Participate",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Notice of Intent",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0041",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b928930a",
+      "frDocNum" : "2026-07497",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-12-02T04:59:59Z",
+      "commentStartDate" : "2026-04-17T04:00:00Z",
+      "lastModifiedDate" : "2026-10-29T09:00:22Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-04-17T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064811bf53f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2013-01-15T05:00:00Z",
+      "lastModifiedDate" : "2013-01-15T22:09:02Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2013-01-15T05:00:00Z",
+      "title" : "Generic Animal Drug Alliance - Presentation",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Presentation",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482c023ef",
+      "frDocNum" : "2017-23173",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-11-25T04:59:59Z",
+      "commentStartDate" : "2017-10-25T04:00:00Z",
+      "lastModifiedDate" : "2017-11-25T02:06:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-10-25T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Recommendations; Request for\nComments; Extension of Comment Period",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Extension of Comment Period",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006480f8703b",
+      "frDocNum" : "2011-32565",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2013-01-16T04:59:59Z",
+      "commentStartDate" : "2011-12-21T05:00:00Z",
+      "lastModifiedDate" : "2012-12-11T03:01:51Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2011-12-21T05:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Reopening of Comment Period",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Notice of Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485389d63",
+      "frDocNum" : "2022-21304",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-11-10T04:59:59Z",
+      "commentStartDate" : "2022-09-30T04:00:00Z",
+      "lastModifiedDate" : "2022-09-30T14:55:22Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-09-30T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648543b167",
+      "frDocNum" : "2022-22744",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-11-15T04:59:59Z",
+      "commentStartDate" : "2022-10-20T04:00:00Z",
+      "lastModifiedDate" : "2022-11-15T02:01:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-10-20T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments; Extension of Comment Period",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0033",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648544d7ce",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-10-24T04:00:00Z",
+      "lastModifiedDate" : "2022-10-24T15:42:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-10-24T04:00:00Z",
+      "title" : "Public Meeting on the Recommendations for Animal Generic Drug User Fee Act (AGDUFA) Reauthorization",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Agenda",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006480fa9d98",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2012-01-31T05:00:00Z",
+      "lastModifiedDate" : "2012-01-31T13:53:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2012-01-31T05:00:00Z",
+      "title" : "Generic Animal Drug Alliance (GADA) Public Meeting dated November 7, 2011",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Presentation",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648117eb49",
+      "frDocNum" : "2012-29499",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2013-01-05T04:59:59Z",
+      "commentStartDate" : "2012-12-05T05:00:00Z",
+      "lastModifiedDate" : "2013-01-05T03:04:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2012-12-05T05:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act Public Meeting",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0027",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484aa3673",
+      "frDocNum" : "2021-07375",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-12-02T04:59:59Z",
+      "commentStartDate" : "2021-04-12T04:00:00Z",
+      "lastModifiedDate" : "2022-12-02T02:00:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-04-12T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0039",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648553d4c0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-12-16T05:00:00Z",
+      "lastModifiedDate" : "2022-12-16T20:17:03Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-12-16T05:00:00Z",
+      "title" : "AGDUFA IV Summary of Public Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Summary (SUM)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0026",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484aa3038",
+      "frDocNum" : "2021-07374",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2021-05-19T03:59:59Z",
+      "commentStartDate" : "2021-04-12T04:00:00Z",
+      "lastModifiedDate" : "2021-04-12T13:47:34Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-04-12T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Stakeholder Consultation Meetings on the Animal Generic Drug User Fee Act Reauthorization; Request for Notification of Stakeholder Intention To Participate",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Notice of Intent",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0028",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484bbf71b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-06-29T04:00:00Z",
+      "lastModifiedDate" : "2021-06-29T15:26:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-06-29T04:00:00Z",
+      "title" : "AGDUFA Public Meeting 05-20-2021 - FDA Presentation",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Presentation",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006480f23f4f",
+      "frDocNum" : "2011-24083",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2011-12-08T04:59:59Z",
+      "commentStartDate" : "2011-09-20T04:00:00Z",
+      "lastModifiedDate" : "2011-11-22T17:33:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2011-09-20T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b9f079",
+      "frDocNum" : "2017-21438",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-11-18T04:59:59Z",
+      "commentStartDate" : "2017-10-05T04:00:00Z",
+      "lastModifiedDate" : "2017-10-05T14:09:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-10-05T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act; Public Meeting; Request for Comments",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Request for Comments",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482c30dfd",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-11-01T04:00:00Z",
+      "lastModifiedDate" : "2017-11-01T16:44:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-11-01T04:00:00Z",
+      "title" : "Animal Generic Drug User Fee Act Reauthorization Performance Goals and Procedures for FY's 2019 thru 2023",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0022",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482c549c0",
+      "frDocNum" : "2017-24189",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-11-07T05:00:00Z",
+      "lastModifiedDate" : "2017-11-07T16:01:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-11-07T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Announcement of Office of\nManagement and Budget Approvals",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "Notice of Approval",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2011-N-0655-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064826dbc30",
+      "frDocNum" : "2017-12432",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-07-18T03:59:59Z",
+      "commentStartDate" : "2017-06-15T04:00:00Z",
+      "lastModifiedDate" : "2017-06-15T13:58:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-06-15T04:00:00Z",
+      "title" : "Agency Information Collection Activities; Submission for Office of\nManagement and Budget Review; Comment Request; Animal Generic\nDrug User Fee Act Cover Sheet",
+      "docketId" : "FDA-2011-N-0655",
+      "subtype" : "30 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 5,
+        "label" : "Request for Comments"
+      }, {
+        "docCount" : 4,
+        "label" : "Meeting"
+      }, {
+        "docCount" : 4,
+        "label" : "Presentation"
+      }, {
+        "docCount" : 3,
+        "label" : "Transcript(s)"
+      }, {
+        "docCount" : 2,
+        "label" : "Letter(s)"
+      }, {
+        "docCount" : 2,
+        "label" : "Notice of Intent"
+      }, {
+        "docCount" : 1,
+        "label" : "30 Day Proposed Information Collection"
+      }, {
+        "docCount" : 1,
+        "label" : "60 Day Proposed Information Collection"
+      }, {
+        "docCount" : 1,
+        "label" : "Agenda"
+      }, {
+        "docCount" : 1,
+        "label" : "Extension of Comment Period"
+      }, {
+        "docCount" : 1,
+        "label" : "Hearing/Meeting Transcript"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Approval"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Extension"
+      }, {
+        "docCount" : 1,
+        "label" : "Summary (SUM)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 16,
+        "label" : "Notice"
+      }, {
+        "docCount" : 12,
+        "label" : "Other"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 26,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 28,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 28,
+        "label" : "false"
+      } ],
+      "postedDate" : [ ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 28,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 28,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

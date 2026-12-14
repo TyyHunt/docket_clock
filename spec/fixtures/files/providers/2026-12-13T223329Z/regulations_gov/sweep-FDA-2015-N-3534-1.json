@@ -1,0 +1,1557 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0297",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484ba747c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-06-28T04:00:00Z",
+      "lastModifiedDate" : "2021-06-28T16:19:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-06-28T04:00:00Z",
+      "title" : "Nomination from Austan Sullivan",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0300",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484d94488",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-09-24T04:00:00Z",
+      "lastModifiedDate" : "2021-09-24T15:23:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-09-24T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0302",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484ed3d53",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-12-27T05:00:00Z",
+      "lastModifiedDate" : "2021-12-27T15:34:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-12-27T05:00:00Z",
+      "title" : "Nomination from College Pharmacy",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482607d2a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-05-24T04:00:00Z",
+      "lastModifiedDate" : "2017-05-24T18:52:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-05-24T04:00:00Z",
+      "title" : "Nomination from PCCA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0286",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064849a6161",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-12-17T05:00:00Z",
+      "lastModifiedDate" : "2020-12-17T20:58:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-12-17T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0291",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a5bde1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-03-15T04:00:00Z",
+      "lastModifiedDate" : "2021-03-15T17:55:59Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-03-15T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0498",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9403b3d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-08-24T22:45:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "Nomination from Jeanine Maxwell",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0471",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486747c00",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-09-19T04:00:00Z",
+      "lastModifiedDate" : "2024-09-19T16:53:41Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-09-19T04:00:00Z",
+      "title" : "Withdrawal from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0039",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648301e08c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-20T04:00:00Z",
+      "lastModifiedDate" : "2018-03-20T20:33:48Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-20T04:00:00Z",
+      "title" : "Supplement from McGuff Compounding Pharmacy Services, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Supplement (SUP)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064829a2f60",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-08-04T04:00:00Z",
+      "lastModifiedDate" : "2017-08-04T13:52:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-08-04T04:00:00Z",
+      "title" : "Nomination from Technology and Business Law Advisors, LLC (TBLA)",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0287",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a0b1d1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-02-26T05:00:00Z",
+      "lastModifiedDate" : "2021-02-26T22:20:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-02-26T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0299",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484d9444c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-09-24T04:00:00Z",
+      "lastModifiedDate" : "2021-09-24T15:12:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-09-24T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0283",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648499d2ae",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-12-15T05:00:00Z",
+      "lastModifiedDate" : "2020-12-15T19:25:04Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-12-15T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0305",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485ee8986",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-08-25T04:00:00Z",
+      "lastModifiedDate" : "2023-08-25T17:54:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-08-25T04:00:00Z",
+      "title" : "Withdrawal from BakerHostetler",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0026",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f50e06",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-22T05:00:00Z",
+      "lastModifiedDate" : "2018-02-22T15:27:11Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-22T05:00:00Z",
+      "title" : "Letter from American Association of Naturopathic Physicians and Integrative Medicine Consortium",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0176",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064839a237e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2019-01-31T05:00:00Z",
+      "lastModifiedDate" : "2019-01-31T17:35:35Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2019-01-31T05:00:00Z",
+      "title" : "Nomination from Dennis Saadeh",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0295",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a12203",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-05-18T04:00:00Z",
+      "lastModifiedDate" : "2021-05-18T18:29:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-05-18T04:00:00Z",
+      "title" : "Nomination from Pharmacy Solutions",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f65866",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-05T05:00:00Z",
+      "lastModifiedDate" : "2018-03-05T16:09:11Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-05T05:00:00Z",
+      "title" : "Supplement from PCCA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Supplement (SUP)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0013",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b94c91",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-10-04T04:00:00Z",
+      "lastModifiedDate" : "2017-10-04T20:49:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-10-04T04:00:00Z",
+      "title" : "Nomination from Fagron Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0015",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482c93748",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-11-24T05:00:00Z",
+      "lastModifiedDate" : "2017-11-24T15:38:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-11-24T05:00:00Z",
+      "title" : "Testimony from National Community Pharmacists Association",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Testimony",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0278",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484824c65",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-08-28T04:00:00Z",
+      "lastModifiedDate" : "2020-08-28T16:33:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-08-28T04:00:00Z",
+      "title" : "Nomination from iVitalize, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0466",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064864be1f8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-04-09T04:00:00Z",
+      "lastModifiedDate" : "2024-04-09T18:39:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-04-09T04:00:00Z",
+      "title" : "Nomination from BakerHostetler",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0014",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b9c2d5",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-10-04T04:00:00Z",
+      "lastModifiedDate" : "2017-10-04T20:55:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-10-04T04:00:00Z",
+      "title" : "Nomination from National Community Pharmacists Association (NCPA)",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0281",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484970e4c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-11-25T05:00:00Z",
+      "lastModifiedDate" : "2020-11-25T17:44:11Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-11-25T05:00:00Z",
+      "title" : "Nomination from Empower Pharmacy",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0463",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486426cbb",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-02-22T05:00:00Z",
+      "lastModifiedDate" : "2024-02-22T22:44:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-02-22T05:00:00Z",
+      "title" : "Nomination from Anonymous",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0488",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b929e183",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-04-29T04:00:00Z",
+      "lastModifiedDate" : "2026-04-29T22:15:45Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-04-29T04:00:00Z",
+      "title" : "Withdrawal of Nomination from LDT Health Solutions, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e3f97b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-23T05:00:00Z",
+      "lastModifiedDate" : "2018-01-23T15:18:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-23T05:00:00Z",
+      "title" : "Withdrawal from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0027",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f5496d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-23T05:00:00Z",
+      "lastModifiedDate" : "2018-02-23T15:34:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-23T05:00:00Z",
+      "title" : "Letter from PCCA, NCPA, IACP, and Fagron",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0036",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482fbd5b7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-08T05:00:00Z",
+      "lastModifiedDate" : "2018-03-08T19:37:43Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-08T05:00:00Z",
+      "title" : "Withdrawal of Nomination from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0304",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648528a42a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-08-29T04:00:00Z",
+      "lastModifiedDate" : "2022-08-29T21:03:04Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-29T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0307",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486027980",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-10-05T04:00:00Z",
+      "lastModifiedDate" : "2023-10-05T16:02:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-10-05T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0377",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064860bb449",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-10-12T04:00:00Z",
+      "lastModifiedDate" : "2023-10-12T16:36:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-10-12T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0035",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f8ff1b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-05T05:00:00Z",
+      "lastModifiedDate" : "2018-03-05T16:51:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-05T05:00:00Z",
+      "title" : "Letter from Fagron, Inc. et al",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0033",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f883f0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-05T05:00:00Z",
+      "lastModifiedDate" : "2018-03-05T16:46:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-05T05:00:00Z",
+      "title" : "Supplement from McGuff Compounding Pharmacy Services, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Supplement (SUP)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0022",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f07132",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-09T05:00:00Z",
+      "lastModifiedDate" : "2018-02-09T15:41:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-09T05:00:00Z",
+      "title" : "Nomination from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0075",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483628e31",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-08-16T04:00:00Z",
+      "lastModifiedDate" : "2018-08-16T15:40:33Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-08-16T04:00:00Z",
+      "title" : "Letter from McGuff Compounding Pharmacy Services, Inc. to FDA/CDER",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0293",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a77642",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-04-01T04:00:00Z",
+      "lastModifiedDate" : "2021-04-01T15:08:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-04-01T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0294",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a7b11e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-04-01T04:00:00Z",
+      "lastModifiedDate" : "2021-04-01T15:16:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-04-01T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f88076",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-05T05:00:00Z",
+      "lastModifiedDate" : "2018-03-05T16:27:27Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-05T05:00:00Z",
+      "title" : "Letter from Alliance for Natural Health USA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0485",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b927ce67",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-04-14T04:00:00Z",
+      "lastModifiedDate" : "2026-04-15T00:30:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-04-14T04:00:00Z",
+      "title" : "Withdrawal from LDT Health Solutions, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0306",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485f1e5d2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-08-31T04:00:00Z",
+      "lastModifiedDate" : "2023-08-31T14:20:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-08-31T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0290",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a4bdd2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-03-15T04:00:00Z",
+      "lastModifiedDate" : "2021-03-15T17:47:51Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-03-15T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e6f878",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-30T05:00:00Z",
+      "lastModifiedDate" : "2018-01-30T16:57:38Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-30T05:00:00Z",
+      "title" : "Nomination from American Association of Naturopathic Physicians and Integrative Medicine Consortium",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b4575e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-09-19T04:00:00Z",
+      "lastModifiedDate" : "2017-09-19T15:34:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-09-19T04:00:00Z",
+      "title" : "Nomination from Technology and Business Law Advisors, LLC (TBLA)",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b5c535",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-09-20T04:00:00Z",
+      "lastModifiedDate" : "2017-09-20T14:11:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-09-20T04:00:00Z",
+      "title" : "Amendment from PCCA, NCPA, IACP, Fagron",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Amendment",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0024",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f40aae",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-20T05:00:00Z",
+      "lastModifiedDate" : "2018-02-20T17:15:25Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-20T05:00:00Z",
+      "title" : "Withdrawal from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0025",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f50822",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-22T05:00:00Z",
+      "lastModifiedDate" : "2018-02-22T15:13:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-22T05:00:00Z",
+      "title" : "Letter from Alliance for Natural Health - USA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0034",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f90100",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-05T05:00:00Z",
+      "lastModifiedDate" : "2018-03-05T16:49:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-05T05:00:00Z",
+      "title" : "Letter from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0303",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648521b5a7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2022-08-08T04:00:00Z",
+      "lastModifiedDate" : "2022-08-08T17:59:48Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-08T04:00:00Z",
+      "title" : "Nomination from BakerHostetler",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0284",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648499d752",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-12-15T05:00:00Z",
+      "lastModifiedDate" : "2020-12-15T19:33:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-12-15T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0285",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064849a2198",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-12-17T05:00:00Z",
+      "lastModifiedDate" : "2020-12-17T20:53:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-12-17T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0467",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064864d2abf",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-04-18T04:00:00Z",
+      "lastModifiedDate" : "2024-04-18T14:55:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-04-18T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0465",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064864ba7a0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-04-05T04:00:00Z",
+      "lastModifiedDate" : "2024-04-05T19:13:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-04-05T04:00:00Z",
+      "title" : "Nomination from Anonymous",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0472",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648674dc6c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-09-20T04:00:00Z",
+      "lastModifiedDate" : "2024-09-20T19:56:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-09-20T04:00:00Z",
+      "title" : "Withdrawal from LDT Health Solutions, Inc",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0464",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648648f1f4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-03-25T04:00:00Z",
+      "lastModifiedDate" : "2024-03-25T20:47:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-03-25T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0487",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9299a0c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-04-29T04:00:00Z",
+      "lastModifiedDate" : "2026-04-29T22:17:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-04-29T04:00:00Z",
+      "title" : "Withdrawal of Nomination from LDT Health Solutions, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0484",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b927cafe",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-04-14T04:00:00Z",
+      "lastModifiedDate" : "2026-04-15T00:29:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-04-14T04:00:00Z",
+      "title" : "Withdrawal from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006481cf1710",
+      "frDocNum" : "2015-27271",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2050-02-22T04:59:59Z",
+      "commentStartDate" : "2015-10-27T04:00:00Z",
+      "lastModifiedDate" : "2026-09-20T09:00:16Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2015-10-27T04:00:00Z",
+      "title" : "Bulk Drug Substances That Can Be Used To Compound Drug Products in\nAccordance With Section 503A of the Federal Food, Drug, and Cosmetic Act; Establishment of a Public Docket",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0023",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f3bed8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-20T05:00:00Z",
+      "lastModifiedDate" : "2018-02-20T17:01:41Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-20T05:00:00Z",
+      "title" : "Withdrawal from Fagron, Inc.",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0279",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648496253a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-11-19T05:00:00Z",
+      "lastModifiedDate" : "2020-11-19T19:26:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-11-19T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0280",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484962551",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-11-19T05:00:00Z",
+      "lastModifiedDate" : "2020-11-19T19:30:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-11-19T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0470",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648673ba0b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-09-19T04:00:00Z",
+      "lastModifiedDate" : "2024-09-19T16:52:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-09-19T04:00:00Z",
+      "title" : "Withdrawal from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0469",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648660f2d4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-08-06T04:00:00Z",
+      "lastModifiedDate" : "2024-08-06T17:56:38Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-08-06T04:00:00Z",
+      "title" : "Nomination from XeCare LLC",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0038",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648301cc89",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-03-20T04:00:00Z",
+      "lastModifiedDate" : "2018-03-20T20:08:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-03-20T04:00:00Z",
+      "title" : "Letter from PCCA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Letter(s)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0029",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482f5bb6c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-02-26T05:00:00Z",
+      "lastModifiedDate" : "2018-02-26T16:39:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-02-26T05:00:00Z",
+      "title" : "Supplement from American Association of Naturopathic Physicians and the Integrative Medicine Consortium",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Supplement (SUP)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482b6343a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-09-21T04:00:00Z",
+      "lastModifiedDate" : "2017-09-21T14:44:04Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-09-21T04:00:00Z",
+      "title" : "Nomination from PCCA",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0289",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a328c9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-02-26T05:00:00Z",
+      "lastModifiedDate" : "2021-02-26T22:26:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-02-26T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0288",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a23813",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-02-26T05:00:00Z",
+      "lastModifiedDate" : "2021-02-26T22:24:14Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-02-26T05:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0292",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a75978",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2021-04-01T04:00:00Z",
+      "lastModifiedDate" : "2021-04-01T15:03:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-04-01T04:00:00Z",
+      "title" : "Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0468",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486596beb",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-06-06T04:00:00Z",
+      "lastModifiedDate" : "2024-06-06T20:21:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-06-06T04:00:00Z",
+      "title" : "Nomination from Anonymous",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Nomination",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2015-N-3534-0486",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9298b8d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-04-29T04:00:00Z",
+      "lastModifiedDate" : "2026-04-29T22:15:41Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-04-29T04:00:00Z",
+      "title" : "Withdrawal of Nomination from Wells Pharmacy Network",
+      "docketId" : "FDA-2015-N-3534",
+      "subtype" : "Withdrawal",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 43,
+        "label" : "Nomination"
+      }, {
+        "docCount" : 13,
+        "label" : "Withdrawal"
+      }, {
+        "docCount" : 8,
+        "label" : "Letter(s)"
+      }, {
+        "docCount" : 4,
+        "label" : "Supplement (SUP)"
+      }, {
+        "docCount" : 1,
+        "label" : "Amendment"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Availability"
+      }, {
+        "docCount" : 1,
+        "label" : "Testimony"
+      } ],
+      "documentType" : [ {
+        "docCount" : 70,
+        "label" : "Other"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 70,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 71,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 71,
+        "label" : "false"
+      } ],
+      "postedDate" : [ ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 71,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 71,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

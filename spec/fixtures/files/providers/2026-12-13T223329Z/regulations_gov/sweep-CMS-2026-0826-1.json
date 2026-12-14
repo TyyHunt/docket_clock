@@ -1,0 +1,99 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-0826-0562",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b972e1e7",
+      "frDocNum" : "2026-23461",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-19T05:00:00Z",
+      "lastModifiedDate" : "2026-12-12T23:40:11Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-19T05:00:00Z",
+      "title" : "Medicare, Medicaid, and Marketplace Programs: Comprehensive Regulations to Uncover Suspicious Healthcare",
+      "docketId" : "CMS-2026-0826",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-0826-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b91e32a0",
+      "frDocNum" : "2026-03968",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-03-31T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-07-15T09:00:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "Request for Information: Comprehensive Regulations to Uncover Suspicious Healthcare",
+      "docketId" : "CMS-2026-0826",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ ],
+      "documentType" : [ {
+        "docCount" : 2,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2,
+        "value" : "CMS"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 2,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 2,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

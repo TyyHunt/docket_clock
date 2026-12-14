@@ -1,0 +1,1127 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0039",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433466d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:24:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 21 - 108th Meeting of the Blood Products Advisory Committee Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0023",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433439e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:17:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "07 Reference 5 - Global epidemiology of HTLV-1 infection Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484333f56",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:17:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 1 - Human T-cell leukemia virus type 1 and 2 Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0043",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484335288",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:25:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Draft Guidance List of References Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376fcdb",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2018-12-25T04:59:59Z",
+      "commentStartDate" : "2018-09-25T04:00:00Z",
+      "lastModifiedDate" : "2024-11-12T06:18:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "Draft Guidance for Industry Recommendations for Requalification of Blood Donors Deferred Because of Reactive Test Results for anti-HTLV-I-II",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0050",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97655be",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-12-02T19:12:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "03 Reference 2 - Fields Virology 7th edition HTLV chapter",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0053",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97655c1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-12-02T19:15:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "06 Reference 12 - Options for human T-lymphotropic virus HTLV screening within the UK Blood Services",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376fcde",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:52:17Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "03 Reference 1 - Guidelines for Counseling Persons Infected with Human T-Lymphotropic Virus Type I (HTLV-I) and Type II (HTLV-II)",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0037",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b9",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:23:38Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 19 - Accuracy of Supplementary Serologic Testing for Human T-Lymphotropic Virus Types I and II in US Blood Donors Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b2",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:20:01Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 13 - Human T-lymphotropic virus type I and II infections Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0035",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b7",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:21:13Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 17 - Effectiveness of human T-lymphotropic virus recipient Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0022",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484333f5a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:17:46Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 4 - The risk of development of HTLV-I-associated Myelopathy Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0028",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:18:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 10 - The introduction of anti-HTLV testing of blood donations Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0036",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b8",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:21:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 18 Transfusion-transmitted human T-lymphotropic virus Type 1 infection Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0051",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97655bf",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-12-02T19:13:39Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "04 Reference 9 -  Vox Sanguinis - 2009 - Laperche - Blood safety strategies for human Tcell lymphotropic virus in Europe",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484333f55",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:16:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Final Guidance List of References Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0025",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a0",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:18:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 7 - Endemic human T cell lymphotropic virus type II Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0042",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484334438",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:25:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 24 -Draft Guidance for Industry Recommendations for Requalification of Blood Donors Deferred Because of Reactive Test Results for anti-HTLV-I-II Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0033",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b4",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:20:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 15 - Human T-lymphotropic virus lookback in NHS Blood and Transplant Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843339e8",
+      "frDocNum" : "2020-02373",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-02-06T05:00:00Z",
+      "lastModifiedDate" : "2020-02-06T14:29:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Use of Serological Tests To Reduce the Risk of Transfusion-Transmitted\nHuman T-Lymphotropic Virus Types I and II; Guidance for Industry;\nAvailability",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770205",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T16:00:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "11 Reference 9 - MP Diagnostics HTLV Blot 2.4 Western Blot Assay",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:20:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 14 - Human T-Lymphotropic Virus Antibody Screening of Blood Donors Rates of False-Positive Results and Evaluation of a Potential Donor Reentry Algorithm Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0045",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433528a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:26:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 3 Draft Guidance - Memorandum HTLV-I Antibody Testing Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0027",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a2",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:18:44Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 9 - Spread of HTLV-1 between lymphocytes Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0029",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a4",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:19:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 11 - Donor testing and risk Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0030",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a7",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:19:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 12 - The epidemiology of human T-cell lymphotropic Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770201",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:56:34Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "07 Reference 5 - Development of a Multisystem Surveillance Database for Transfusion-Transmitted Infections Among Blood Donors in the United States",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770200",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:55:35Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "06 Reference 4 - Accuracy of Supplementary Serologic Testing for Human T-Lymphotropic Virus Types I and II in US Blood Donors",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0040",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433466e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:24:50Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 22 - MP Diagnostics HTLV Blot 2.4 Western Blot Assay Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0024",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433439f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:18:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 6 - A new subtype of human T-cell leukemia virus (HTLV-II) Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0038",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433466c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:23:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 20 - Guidelines for Counseling Persons Infected with Human T-Lymphotropic Virus Type I (HTLV-I) and Type II (HTLV-II) Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0047",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9765d6d",
+      "frDocNum" : "2026-24392",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-02T04:59:59Z",
+      "commentStartDate" : "2026-12-02T05:00:00Z",
+      "lastModifiedDate" : "2026-12-02T19:03:22Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376fcdd",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:51:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "02 List of References",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376fce0",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:54:40Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "05 Reference 3 - HTLV-I Antibody Testing",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0009",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770202",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:57:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "08 Reference 6 - Human T-Lymphotropic Virus Antibody Screening of Blood Donors Rates of False-Positive Results and Evaluation of a Potential Donor Reentry Algorithm",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0044",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484335289",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:25:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 1 Draft Guidance - Donor Screening for Antibodies to HTLV-II Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484333f57",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:17:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 2 - Detection and isolation of type c retrovirus Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0034",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843345b6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:20:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 16 - A prospective study of transmission by transfusion Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376d94a",
+      "frDocNum" : "2018-20775",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2018-12-25T04:59:59Z",
+      "commentStartDate" : "2018-09-25T04:00:00Z",
+      "lastModifiedDate" : "2018-09-25T14:14:43Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "Recommendations for Requalification of Blood Donors Deferred Because of Reactive Test Results for Antibodies to Human T-Lymphotropic Virus Types I and II; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0021",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484333f59",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:17:31Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 3 - Modelling the risk of adult T-cell Leukemia Lymphoma Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770203",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:58:32Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "09 Reference 7 - Discordant Human T-Lymphotropic Virus Screening with Western Blot Confirmation Evaluation of the Dual-Test Algorithm for US Blood Donations",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843342db",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2020-02-06T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:16:42Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0048",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9765cf8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-02T04:59:59Z",
+      "commentStartDate" : "2026-12-02T05:00:00Z",
+      "lastModifiedDate" : "2026-12-02T19:07:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0046",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433528b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:26:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 3 Draft Guidance - Discordant Human T-Lymphotropic Virus Screening with Western Blot Confirmation Evaluation of the Dual-Test Algorithm for US Blood Donations Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0026",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064843343a1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:18:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 8 - Epidemiologic features of HTLV-II Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0041",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648433466f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2020-02-06T19:25:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2020-02-06T05:00:00Z",
+      "title" : "Reference 23 - Development of a Multisystem Surveillance Database for Transfusion-Transmitted Infections Among Blood Donors in the United States Re: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II) Guidance for Industry",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0005",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648376fcdf",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:53:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "04 Reference 2 - Donor Screening for Antibodies to HTLV-II",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006483770204",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2018-09-25T15:59:22Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-09-25T04:00:00Z",
+      "title" : "10 Reference 8 - 108th Meeting of the Blood Products Advisory Committee",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0049",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97655bd",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-12-02T19:11:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "02 Guidance list of References",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2018-D-3324-0052",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97655c0",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-12-02T19:14:25Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "05 Reference 10 - Vox Sanguinis - 2018 - O'Brien - Human Tcell lymphotropic virus  A simulation model to estimate residual risk with",
+      "docketId" : "FDA-2018-D-3324",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 44,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 3,
+        "label" : "Guidance"
+      }, {
+        "docCount" : 3,
+        "label" : "Notice of Availability"
+      } ],
+      "documentType" : [ {
+        "docCount" : 44,
+        "label" : "Supporting & Related Material"
+      }, {
+        "docCount" : 3,
+        "label" : "Notice"
+      }, {
+        "docCount" : 3,
+        "label" : "Other"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 48,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 50,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 48,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 7
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 7
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 7
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 50,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 50,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

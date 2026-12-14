@@ -1,0 +1,104 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-2971-0003",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9752dee",
+      "frDocNum" : "2026-24024",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-29T04:59:59Z",
+      "commentStartDate" : "2026-11-27T05:00:00Z",
+      "lastModifiedDate" : "2026-11-30T18:47:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-27T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-2971",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-2971-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b94b9d58",
+      "frDocNum" : "2026-17875",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-11-03T04:59:59Z",
+      "commentStartDate" : "2026-09-01T04:00:00Z",
+      "lastModifiedDate" : "2026-11-22T00:20:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-09-01T04:00:00Z",
+      "title" : "Solicitation for Applications for Medicare Prescription Drug Plan 2028 Contracts (CMS-10137)",
+      "docketId" : "CMS-2026-2971",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ ],
+      "documentType" : [ {
+        "docCount" : 2,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2,
+        "value" : "CMS"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 2,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 2,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

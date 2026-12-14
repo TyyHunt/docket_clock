@@ -1,0 +1,129 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-N-13135-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f2a4d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-06T04:59:59Z",
+      "commentStartDate" : "2026-11-06T05:00:00Z",
+      "lastModifiedDate" : "2026-12-11T10:00:32Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-06T05:00:00Z",
+      "title" : "Evaluating Benefit-Risk in Robotic Medical Devices with Autonomous or Remote Teleoperation Capabilities: Discussion Paper and Request for Feedback",
+      "docketId" : "FDA-2026-N-13135",
+      "subtype" : "Request",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2026-N-13135-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f2a4f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-06T04:59:59Z",
+      "commentStartDate" : "2026-11-06T05:00:00Z",
+      "lastModifiedDate" : "2026-12-12T10:00:35Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-06T05:00:00Z",
+      "title" : "Public Workshop: Evaluating Benefit-Risk in Robotic Medical Devices with Autonomous or Remote Teleoperation Capabilities",
+      "docketId" : "FDA-2026-N-13135",
+      "subtype" : "Meeting",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2026-N-13135-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f2a51",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-06T05:00:00Z",
+      "lastModifiedDate" : "2026-11-06T22:14:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-06T05:00:00Z",
+      "title" : "Instructions for Submitting Comments",
+      "docketId" : "FDA-2026-N-13135",
+      "subtype" : "General Correspondence",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "General Correspondence"
+      }, {
+        "docCount" : 1,
+        "label" : "Meeting"
+      }, {
+        "docCount" : 1,
+        "label" : "Request"
+      } ],
+      "documentType" : [ {
+        "docCount" : 3,
+        "label" : "Other"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 1,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 3,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 2
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 3,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 3
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 3,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 3,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

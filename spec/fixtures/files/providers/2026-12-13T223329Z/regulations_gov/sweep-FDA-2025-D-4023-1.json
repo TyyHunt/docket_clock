@@ -1,0 +1,578 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0014",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688532",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:31:25Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 11 - Chatterjee, M. and A. Kortenkamp. 2022. Cadmium exposures and deteriorations of cognitive abilities: estimation of a reference dose for mixture risk assessments based on a systematic review and confidence rating",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688535",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:35:07Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 14 - FDA, 2024. Analytical Results for Cadmium in Food Intended for Babies and Young Children Sampled under the FDA’s Toxic Elements in Food and Foodware and Radionuclides in Food – Import and Domestic Compliance Program, FY 2009 to FY 2024",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688537",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:36:53Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 16 - FDA Survey FY 2020-22. Analytical Results for Cadmium in Processed Food Intended for Babies and Young Children",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0009",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:25:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 6 - Ferri, R., D. Hashim, D.R. Smith, S. Guazzetti, F. Donna, E. Ferretti, M. Curatolo, C. Moneta, G.M. Beone, R.G. Lucchini. 2015. Metal Contamination of Home Garden Soils and Cultivated Vegetables in the Province of Brescia, Italy. Science of the Total Environment",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0013",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:29:53Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 10 - Schaefer, H.R., B.M. Flannery, L.M. Crosby, R. Pouillot, S.M. Santillana Farakos, J.M Van Doren, S. Dennis, S. Fitzpatrick, K. Middleton. 2023. Reassessment of the Cadmium Toxicological Reference Value for Use in Human Health Assessments. Regulatory Toxicology and Pharmacology",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b969a7c2",
+      "frDocNum" : "2026-21670",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-23T04:59:59Z",
+      "commentStartDate" : "2026-10-23T04:00:00Z",
+      "lastModifiedDate" : "2026-10-24T09:01:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "GDL Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688529",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:04:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 4 - Schaefer, H.R., S. Dennis, S. Fitzpatrick. 2020. Cadmium: Mitigation Strategies to Reduce Dietary Exposure. Journal of Food Science",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:26:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 7 - Morgan, J.N. 1999. Effects of Processing on Heavy Metal Content of Foods. In Impact of Processing on Food Safety",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0033",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97826e4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-12-08T05:00:00Z",
+      "lastModifiedDate" : "2026-12-09T02:12:53Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-08T05:00:00Z",
+      "title" : "Request for Extension from Juice Products Association",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0021",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688539",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:38:34Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 18 - Kabata-Pendias, A. and H. Pendias. 2001. Trace Elements in Soils and Plants. Third Edition. CRC Press.",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:27:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 8 - FDA, 2018. Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688528",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:01:35Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 3 - Schaefer, H.R., B.M. Flannery, L. Crosby, O.E. Jones-Dominic, C. Punzalan, K. Middleton. 2022. A Systematic Review of Adverse Health Effects Associated with Oral Cadmium Exposure. Regulatory Toxicology and Pharmacology",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0015",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688533",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:32:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 12 - Huang N., B. Wang, S. Liu, K. Wang, R. Wang, F. Liu, C. Chen. 2025. Cadmium exposure in infants and children: toxicity, health effects, dietary risk assessment and mitigation strategies",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688536",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:35:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 15 - FDA Survey FY 2013-14",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688538",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:37:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 17 - FDA Survey FY 2023-24. Analytical Results for Cadmium in Processed Food Intended for Babies and Young Children",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0034",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97826f9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-12-08T05:00:00Z",
+      "lastModifiedDate" : "2026-12-09T02:13:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-08T05:00:00Z",
+      "title" : "Request for Extension from National Pasta Association",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0005",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688527",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T19:59:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 2 - Pouillot, R., S. Santillana Farakos, J. Spungen, H.R. Schaefer, B.M. Flannery, J.M. Van Doren. 2022. Cadmium Physiologically Based Pharmacokinetic (PBPK) Models for Forward and Reverse Dosimetry: Review, Evaluation, and Adaptation to the U.S. Population",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96860c1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T19:26:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference Index",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:28:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 9 - FDA, 2021. Closer to Zero: Initiative for Baby Foods",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688526",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T19:56:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 1 - Agency for Toxic Substances and Disease Registry. 2012. Toxicological Profile for Cadmium. Atlanta, GA: U.S. Department of Health and Human Services, Public Health Service",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9688534",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:33:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 13 - Liu C, G. Park. 2024. The association of cadmium heavy metal with growth failure in children: A systematic review and meta-analysis",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968852a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-23T20:06:43Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Reference 5 - Norton, G.J., C.M. Deacon, A. Mestrot, J. Feldmann, P. Jenkins, C. Baskaran, A. A. Meharg. 2015. Cadmium and Lead in Vegetable and Fruit Produce Selected from Specific Regional Areas of the UK. Science of the Total Environment",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-D-4023-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9687f85",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-23T04:59:59Z",
+      "commentStartDate" : "2026-10-23T04:00:00Z",
+      "lastModifiedDate" : "2026-12-12T10:00:32Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children: Draft Guidance for Industry; Draft Guidance",
+      "docketId" : "FDA-2025-D-4023",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 19,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 2,
+        "label" : "Request for Extension"
+      }, {
+        "docCount" : 1,
+        "label" : "GDL Guidance"
+      }, {
+        "docCount" : 1,
+        "label" : "Guidance"
+      } ],
+      "documentType" : [ {
+        "docCount" : 19,
+        "label" : "Supporting & Related Material"
+      }, {
+        "docCount" : 3,
+        "label" : "Other"
+      }, {
+        "docCount" : 1,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 21,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 23,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 15 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-27 23:59:58",
+        "docCount" : 2
+      }, {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 2
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 23,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 7 Days",
+        "fromDate" : "2026-12-07 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 23
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 23,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 23,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}
