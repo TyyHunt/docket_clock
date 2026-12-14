@@ -1,0 +1,559 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0070",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064840489c1",
+      "frDocNum" : "2019-21643",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2020-02-05T04:59:59Z",
+      "commentStartDate" : "2019-10-07T04:00:00Z",
+      "lastModifiedDate" : "2024-05-31T13:17:40Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2019-10-07T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "GDL Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-3578",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648656a8b1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-05-31T04:00:00Z",
+      "lastModifiedDate" : "2024-05-31T20:25:00Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-05-31T04:00:00Z",
+      "title" : "Request for Extension from National Coffee Association of USA, Inc.",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064821976fc",
+      "frDocNum" : "2016-20177",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-02-22T04:59:59Z",
+      "commentStartDate" : "2016-08-24T04:00:00Z",
+      "lastModifiedDate" : "2017-02-22T02:00:59Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-08-24T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food;\nDraft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0092",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064863d772b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-08-03T03:59:59Z",
+      "commentStartDate" : "2024-02-02T05:00:00Z",
+      "lastModifiedDate" : "2025-07-15T09:01:15Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-02-02T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry; Appendix 1: Known or Reasonably Foreseeable Hazards (“Potential Hazards”)",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0095",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486473425",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-03-12T04:00:00Z",
+      "lastModifiedDate" : "2024-03-12T16:40:51Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-03-12T04:00:00Z",
+      "title" : "Request for Extension from Consumer Brands Association",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0038",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e4eb5c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-23T05:00:00Z",
+      "lastModifiedDate" : "2018-04-05T16:10:45Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-23T05:00:00Z",
+      "title" : "Guidance for Industry on Hazard Analysis and Risk-Based Preventive Controls for Food for Animals",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0037",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e4a6db",
+      "frDocNum" : "2018-01126",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2018-04-05T03:59:59Z",
+      "commentStartDate" : "2018-01-23T05:00:00Z",
+      "lastModifiedDate" : "2018-04-05T16:11:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-23T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Food for Animals; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482afab5b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2018-02-28T04:59:59Z",
+      "commentStartDate" : "2017-08-31T04:00:00Z",
+      "lastModifiedDate" : "2024-11-07T01:10:44Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-08-31T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0091",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064863d76de",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-06-04T03:59:59Z",
+      "commentStartDate" : "2024-02-02T05:00:00Z",
+      "lastModifiedDate" : "2025-04-17T16:24:55Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-02-02T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry; Introduction and General Information Applicable to This Guidance",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-3655",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b969a7c0",
+      "frDocNum" : "2026-21669",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-22T04:59:59Z",
+      "commentStartDate" : "2026-10-23T04:00:00Z",
+      "lastModifiedDate" : "2026-10-24T09:01:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "GDL Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-3656",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b969688b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-22T04:59:59Z",
+      "commentStartDate" : "2026-10-23T04:00:00Z",
+      "lastModifiedDate" : "2026-12-12T10:00:32Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-23T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry - Chapter 12: Control of Chemical Hazards",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0085",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485ffc478",
+      "frDocNum" : "2023-20738",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-09-27T04:00:00Z",
+      "lastModifiedDate" : "2023-09-27T14:50:11Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-09-27T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0072",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648405bd84",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2019-10-07T04:00:00Z",
+      "lastModifiedDate" : "2023-09-27T14:58:59Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2019-10-08T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry Chapter 14: Recall Plan",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0097",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648648d77d",
+      "frDocNum" : "2024-06118",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-03-22T04:00:00Z",
+      "lastModifiedDate" : "2024-03-22T14:06:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-03-22T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Extension of Comment Period",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Extension of Comment Period",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648219ce48",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-02-22T04:59:59Z",
+      "commentStartDate" : "2016-08-25T04:00:00Z",
+      "lastModifiedDate" : "2024-11-11T21:30:01Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2016-08-25T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food-Draft Guidance for Industry",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0042",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e6461c",
+      "frDocNum" : "2018-01299",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2018-05-26T03:59:59Z",
+      "commentStartDate" : "2018-01-25T05:00:00Z",
+      "lastModifiedDate" : "2024-05-31T13:17:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-25T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food;\nDraft Guidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "GDL Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0090",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064863d7b13",
+      "frDocNum" : "2024-01911",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2024-05-31T13:17:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-02-02T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry;\nAvailability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Notice of Proposed Rulemaking (NPRM)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0036",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e311d7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-19T05:00:00Z",
+      "lastModifiedDate" : "2018-01-19T18:49:53Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-19T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food Draft Guidance for Industry",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482af9a62",
+      "frDocNum" : "2017-18464",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2017-08-31T04:00:00Z",
+      "lastModifiedDate" : "2017-08-31T15:24:17Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2017-08-31T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food:\nGuidance for Industry; Availability",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-3131",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648658e1c0",
+      "frDocNum" : "2024-11987",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-05-31T04:00:00Z",
+      "lastModifiedDate" : "2024-05-31T13:19:17Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-05-31T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Appendix\n1; Extension of Comment Period",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Extension of Comment Period",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0086",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485ffd7c7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-05-25T03:59:59Z",
+      "commentStartDate" : "2023-09-27T04:00:00Z",
+      "lastModifiedDate" : "2025-01-20T02:01:01Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-09-27T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry1; Chapter 11",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0087",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485ffd88e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-05-25T03:59:59Z",
+      "commentStartDate" : "2023-09-27T04:00:00Z",
+      "lastModifiedDate" : "2024-12-19T02:01:17Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-09-27T04:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food: Draft Guidance for Industry1; Chapter 16",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2016-D-2343-0043",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006482e69037",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2018-01-25T05:00:00Z",
+      "lastModifiedDate" : "2025-06-17T09:01:06Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2018-01-25T05:00:00Z",
+      "title" : "Hazard Analysis and Risk-Based Preventive Controls for Human Food Draft Guidance for Industry",
+      "docketId" : "FDA-2016-D-2343",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 11,
+        "label" : "Guidance"
+      }, {
+        "docCount" : 4,
+        "label" : "Notice of Availability"
+      }, {
+        "docCount" : 3,
+        "label" : "GDL Guidance"
+      }, {
+        "docCount" : 2,
+        "label" : "Extension of Comment Period"
+      }, {
+        "docCount" : 2,
+        "label" : "Request for Extension"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Proposed Rulemaking (NPRM)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 13,
+        "label" : "Other"
+      }, {
+        "docCount" : 5,
+        "label" : "Notice"
+      }, {
+        "docCount" : 5,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 21,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 23,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 7,
+        "label" : "true"
+      }, {
+        "docCount" : 16,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 23,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 23,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

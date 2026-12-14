@@ -1,0 +1,613 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0015",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811dd",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:03Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 13 - de Araújo, T.P., de Moraes, M.M., et al., “Food Processing: Comparison of Different Food Classification Systems,” Nutrients",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e8120b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 16 - Monteiro, C.A., Cannon, G., et al., “Ultra-Processed Foods: What They Are and How to Identify Them.” Public Health Nutrition",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e8120e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 18 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020-2025",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0107",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8f21979",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-08-28T04:00:00Z",
+      "lastModifiedDate" : "2025-08-28T23:21:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-08-28T04:00:00Z",
+      "title" : "Request for Extension of Comment Period: Ultra-Processed Foods: Request for Information",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e81195",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 2 - Lane M.M., Davis, J.A., et al., “Ultra processed food and chronic noncommunicable diseases: a systematic review and meta-analysis of 43 observational studies.” Obesity Reviews",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811da",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:38Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 10 - U.S. Food and Drug Administration and National Institutes for Health (NIH). “FDA and NIH Announce Innovative Joint Nutrition Regulatory Science Program.”",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0172",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fbd54a",
+      "frDocNum" : "2025-18169",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-09-19T04:00:00Z",
+      "lastModifiedDate" : "2025-09-19T17:24:19Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-09-19T04:00:00Z",
+      "title" : "Ultra-Processed Foods; Request for Information; Extension of Comment Period",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Extension of Comment Period",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811a1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 5 - Hall, K.D., Ayuketah, A., et al., “Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake.” Cell Metabolism",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811df",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 14 - Monteiro, C.A., “Nutrition and Health. The Issue Is Not Food, nor Nutrients, so Much as Processing.” Public Health Nutrition",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-5129",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b976ad03",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-12-02T05:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:30Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "Proposed Research Definition of Ultra-Processed Food",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "General Correspondence",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e81193",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:03Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 1 - Murphy, S.L., Kochanek, K.D., et al., “Mortality in the United States, 2023.” NCHS Data Brief, No. 521",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0005",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e8119e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 3 - Cordova R., Viallon, V., et al., “Consumption of ultra-processed foods and risk of multimorbidity of cancer and cardiometabolic diseases: a multinational cohort study.” Lancet Regional Health Europe",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811c8",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:33Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 8 - Juul, F., Parekh, N., Martinez-Steele, E., et al., “Ultra-processed food consumption among US adults from 2001 to 2018,” The American Journal of Clinical Nutrition",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e9cb3e",
+      "frDocNum" : "2025-14089",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-10-24T03:59:59Z",
+      "commentStartDate" : "2025-07-25T04:00:00Z",
+      "lastModifiedDate" : "2025-11-22T10:00:14Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Ultra-Processed Foods; Request for Information",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Requests for Information (RFI)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e8119f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:19Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 4 - Lane M.M., Gamage, E., et al., “Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses.” BMJ",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0009",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811c3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 7 - Make America Healthy Again Commission, “The MAHA Report: Make Our Children Healthy Again,” The White House",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0014",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811dc",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 12 - Crino, M., Barakat T., et al., “Systematic Review and Comparison of Classification Frameworks Describing the Degree of Food Processing,” Nutrition and Food Technology",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e8120d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:13Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 17 - Monteiro C.A., Cannon G., et al., “The UN Decade of Nutrition, the NOVA food classification and the trouble with ultra-processing,” Public Health Nutrition",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0191",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8f90e0b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-09-22T04:00:00Z",
+      "lastModifiedDate" : "2025-09-22T20:46:31Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-09-22T04:00:00Z",
+      "title" : "Request for Extension of the Comment Period from Consumer Healthcare Products Association (CHPA)",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e81190",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:09:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference List",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811b6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 6 - Popkin, B., Miles, D., et al., “A policy approach to identifying food and beverage products that are ultra-processed and high in added salt, sugar and saturated fat in the United States: a cross-sectional analysis of packaged foods,” The Lancet Regional Health – Americas",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811c9",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:35Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 9 - Wang, L., Martinez-Steele, E., et al., “Trends in Consumption of Ultraprocessed Foods Among US Youths Aged 2-19 Years, 1999-2018,” Journal of the American Medical Association",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0013",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811db",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:10:45Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 11 - Gibney, M.J., “Ultra-Processed Foods: Definitions and Policy Issues.” Current developments in nutrition",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8e811e1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-07-25T16:11:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-07-25T04:00:00Z",
+      "title" : "Reference 15 - Monteiro, C.A., Cannon, G., et al., “Ultra-processed foods, diet quality, and health using the NOVA classification system,” Food and Agriculture Organization of the United Nations",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-1793-0101",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8efeea9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-08-21T04:00:00Z",
+      "lastModifiedDate" : "2025-09-22T19:40:02Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-08-15T04:00:00Z",
+      "title" : "Request for Extension from International Food Additives Council (IFAC)‎",
+      "docketId" : "FDA-2025-N-1793",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 19,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 3,
+        "label" : "Request for Extension"
+      }, {
+        "docCount" : 1,
+        "label" : "Extension of Comment Period"
+      }, {
+        "docCount" : 1,
+        "label" : "General Correspondence"
+      }, {
+        "docCount" : 1,
+        "label" : "Requests for Information (RFI)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 19,
+        "label" : "Supporting & Related Material"
+      }, {
+        "docCount" : 4,
+        "label" : "Other"
+      }, {
+        "docCount" : 2,
+        "label" : "Notice"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 24,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 25,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 25,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 25,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 25,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

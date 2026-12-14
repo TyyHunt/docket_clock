@@ -1,0 +1,3573 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0798",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a9ae3a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2023-03-29T21:02:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-03-29T04:00:00Z",
+      "title" : "PSG_022465 - Draft Guidance on Pazopanib Hydrochloride re Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0814",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a9c8f6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2023-03-29T21:12:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-03-29T04:00:00Z",
+      "title" : "PSG_212273 - Draft Guidance on Elexacaftor, Ivacaftor, Tezacaftor; Ivacaftor re Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0822",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484a9d2bf",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2023-03-29T21:13:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-03-29T04:00:00Z",
+      "title" : "PSG_213491 - Draft Guidance on Cysteamine Bitartrate re Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1058",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648656bcbb",
+      "frDocNum" : "2024-10896",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-05-17T04:00:00Z",
+      "lastModifiedDate" : "2024-05-17T13:40:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-05-17T04:00:00Z",
+      "title" : "Product-Specific Guidances; Draft and Revised Draft Guidances for Industry;\nAvailability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0558",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006484c14747",
+      "frDocNum" : "2021-16046",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2021-09-28T03:59:59Z",
+      "commentStartDate" : "2021-07-28T04:00:00Z",
+      "lastModifiedDate" : "2021-09-25T01:00:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2021-07-28T04:00:00Z",
+      "title" : "Product-Specific Guidance for Olodaterol Hydrochloride; Tiotropium Bromide; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1041",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064864b7d5c",
+      "frDocNum" : "2024-06985",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2024-04-03T14:03:02Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-04-03T04:00:00Z",
+      "title" : "Product-Specific Guidance for Oxymetazoline Hydrochloride; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0636",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064852092de",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-10-04T03:59:59Z",
+      "commentStartDate" : "2022-08-05T04:00:00Z",
+      "lastModifiedDate" : "2024-11-07T00:41:16Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-05T04:00:00Z",
+      "title" : "Draft Guidance on Azelastine Hydrochloride - PSG_020114",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0646",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648520a00f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-10-04T03:59:59Z",
+      "commentStartDate" : "2022-08-05T04:00:00Z",
+      "lastModifiedDate" : "2024-11-07T00:41:17Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-05T04:00:00Z",
+      "title" : "Draft Guidance on Nicotine - PSG_020385",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0675",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648520a081",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-10-04T03:59:59Z",
+      "commentStartDate" : "2022-08-05T04:00:00Z",
+      "lastModifiedDate" : "2024-11-07T00:41:22Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-05T04:00:00Z",
+      "title" : "Draft Guidance on Mometasone Furoate; Olopatadine Hydrochloride - PSG_211746",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0650",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648520a017",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2022-10-04T03:59:59Z",
+      "commentStartDate" : "2022-08-05T04:00:00Z",
+      "lastModifiedDate" : "2024-11-07T00:41:18Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-05T04:00:00Z",
+      "title" : "Draft Guidance on Ethinyl Estradiol; Norethindrone - PSG_021490",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0828",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485a1bddd",
+      "frDocNum" : "2023-10604",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2023-05-18T04:00:00Z",
+      "lastModifiedDate" : "2023-05-18T15:17:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-05-18T04:00:00Z",
+      "title" : "Product-Specific Guidance for Ethinyl Estradiol; Segesterone Acetate; Draft\nGuidance for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1920",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f23c7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:04Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_050533 - Draft Guidance on Doxycycline Hyclate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1929",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f23d9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:07Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_050162 - Draft Guidance on Clindamycin Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1993",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2459",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_202258-Draft Guidance on Boceprevir",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1611",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f24a1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:44:55Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_204384 - Draft Guidance on Bedaquiline Fumarate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1618",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f24af",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:44:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_205836 - Draft Guidance on Brivaracetam",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1895",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2395",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:44:57Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_022418 - Draft Guidance on Fenofibric Acid",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1912",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f23b7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:03Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_022577 - Draft Guidance on Tenofovir Disoproxil Fumarate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1634",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f24cf",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:01Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_205755 - Draft Guidance on Certinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1793",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee4f2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:24Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_019892 - Draft Guidance on Hydromorphone Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1803",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2107",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:25Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_020033 - Draft Guidance on Benazepril Hydrochloride; Hydrochlorothiazide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1814",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f211d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_020125 - Draft Guidance on Hydrochlorothiazide; Quinapril Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1849",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2163",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:37Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_020471 - Draft Guidance on Zileuton",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1866",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2185",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_020572 - Draft Guidance on Sodium Phenylbutyrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1387",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21ce",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:50Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020757 - Draft Guidance on Irbesartan",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1391",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21d6",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020801 - Draft Guidance on Famotidine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1392",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21d8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020780 - Draft Guidance on Ciprofloxacin",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1396",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21e0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020796 - Draft Guidance on Entacapone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1399",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21e6",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:54Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020768 - Draft Guidance on Zolmitriptan",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1400",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21e8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:54Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020844 - Draft Guidance on Topiramate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1404",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21f0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:55Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020815 - Draft Guidance on Raloxifene Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1405",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21f2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020818 - Draft Guidance on Hydrochlorothiazide; Valsartan",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1411",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2208",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:57Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020855 - Draft Guidance on Mesna",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1415",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2210",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:45:58Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020825 - Draft Guidance on Ziprasidone Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1419",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2218",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:46:00Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020864 - Draft Guidance on Rizatriptan Benzoate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1421",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f221c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T22:46:01Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020974 - Draft Guidance on Fluoxetine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0635",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485212b32",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2017-09-13T03:59:59Z",
+      "commentStartDate" : "2022-08-04T04:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:43:11Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-08-04T04:00:00Z",
+      "title" : "Draft Guidance on Deferiprone - PSG 021825",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0715",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d0dd8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_050704 - Draft Guidance on Daunorubicin Citrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0697",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d2544",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_019155 - Draft Guidance on Ammonium Lactate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0708",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d0dd4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:27Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_021065 - Draft Guidance on Ethinyl Estradiol; Norethindrone Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0738",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d2071",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:31Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_214383 - Draft Guidance on Melphalan Flufenamide Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0720",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d2083",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:33Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_207924 - Draft Guidance on Baricitinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0730",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d206d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:31Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_213138 - Draft Guidance on Fidaxomicin",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0733",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d2075",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:32Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_213978 - Draft Guidance on Varenicline Tartrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0694",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064854d2540",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-04-19T03:59:59Z",
+      "commentStartDate" : "2022-11-18T05:00:00Z",
+      "lastModifiedDate" : "2024-11-12T23:47:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2022-11-18T05:00:00Z",
+      "title" : "PSG_016199 - Draft Guidance on Hydrocortisone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1240",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee485",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T18:53:44Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_018668 - Draft Guidance on Ethinyl Estradiol; Levonorgestrel",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1251",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee49c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T18:59:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_018977 - Draft Guidance on Ethinyl Estradiol; Norethindrone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1459",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2268",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T20:14:38Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_021204 - Draft Guidance on Nateglinide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1617",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f24ad",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T13:43:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_205422 - Draft Guidance on Brexpiprazole",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1349",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee3e1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T17:27:14Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_016848 - Draft Guidance on Oxymetholone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1370",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee40b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T18:21:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_017122 - Draft Guidance on Acetaminophen; Propoxyphene Napsylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1364",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee3ff",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T18:23:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_017354 - Draft Guidance on Ethinyl Estradiol; Norethindrone Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1792",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee4f0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T19:12:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_019865 - Draft Guidance on Sotalol Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1271",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee4c6",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T19:06:21Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_019583 - Draft Guidance on Nabumetone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1867",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2187",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T19:37:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_020623 - Draft Guidance on Dolasetron Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1395",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21de",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T19:52:59Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_020764 - Draft Guidance on Lamotrigine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1796",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee4f8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-13T19:17:54Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_019898 - Draft Guidance on Pravastatin Sodium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1984",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2447",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T13:22:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_200796 - Draft Guidance on Azilsartan Kamedoxomil",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1685",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2d35",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T13:52:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_209092 - Draft Guidance on Ribociclib Succinate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1780",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f2e0e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T14:07:12Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_216718-Draft Guidance on Omaveloxolone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1188",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee35d",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-19T14:10:21Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_008578 - Draft Guidance on Pyrimethamine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1187",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee35b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-19T14:10:14Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_009149 - Draft Guidance on Chlorpromazine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1189",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867ee35f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-11-08T05:00:00Z",
+      "lastModifiedDate" : "2024-11-19T14:10:34Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-08T05:00:00Z",
+      "title" : "PSG_007883 - Draft Guidance on Disulfiram",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829367",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:14:05Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_022150 - Draft Guidance on Icatibant Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829369",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:14:36Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_022180 - Draft Guidance on Ferumoxytol",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2030",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829343",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:13:34Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_020386 - Draft Guidance on Losartan Potassium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2047",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648682939e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:23:01Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_211413 - Draft Guidance on Cefazolin Sodium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2043",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829396",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:20:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_206947 - Draft Guidance on Lenvatinib Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829325",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T19:53:05Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_010104 - Draft Guidance on Phytonadione",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2062",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064868293d0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2024-11-21T21:32:46Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_217064 - Draft Guidance on Phentolamine Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829347",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2025-01-17T02:01:07Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_020831 - Draft Guidance on Formoterol Fumarate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "090000648682934b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2025-01-17T02:01:14Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_021077 - Draft Guidance on Fluticasone Propionate; Salmeterol Xinafoate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2029",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006486829365",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2025-01-17T02:01:10Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_021929 - Draft Guidance on Budesonide; Formoterol Fumarate Dihydrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2052",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064868293a8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-01-22T04:59:59Z",
+      "commentStartDate" : "2024-11-20T05:00:00Z",
+      "lastModifiedDate" : "2025-01-17T02:01:14Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-20T05:00:00Z",
+      "title" : "PSG_214324 - Draft Guidance on Treprostinil",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f21ca",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-14T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T21:10:38Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-14T05:00:00Z",
+      "title" : "PSG_011808 - Draft Guidance on Thioridazine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-1902",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064867f23a3",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-12-31T04:59:59Z",
+      "commentStartDate" : "2024-11-12T05:00:00Z",
+      "lastModifiedDate" : "2024-11-14T13:09:27Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-11-12T05:00:00Z",
+      "title" : "PSG_022426 - Draft Guidance on Alogliptin Benzoate; Pioglitazone Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2102",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8da6c30",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-07-22T09:00:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_214070 - Draft Guidance on Albuterol Sulfate; Budesonide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2116",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db120f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-07-22T09:00:14Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_205920 - Draft Guidance on Epinephrine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2167",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8ff069e",
+      "frDocNum" : "2025-19345",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T16:39:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2161",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8ef0c0c",
+      "frDocNum" : "2025-15082",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2025-08-08T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T16:29:02Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-08-08T04:00:00Z",
+      "title" : "Product-Specific Guidance on Iron Sucrose; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2231",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fece28",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:41:25Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_017100 - Draft Guidance on Prednisolone Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2236",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fed566",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:42:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_217347 - Draft Guidance on Sofpironium Bromide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2217",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fecdf2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:31:52Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_019599 - Draft Guidance on Naftifine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2222",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fece16",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:33:46Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_217677 - Draft Guidance on Nirogacestat Hydrobromide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2244",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fed58c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:43:50Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_020699 - Draft Guidance on Venlafaxine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2202",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fed554",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:25:14Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_217564 - Draft Guidance on Fruquintinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2208",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fecd5b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:28:16Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_211280 - Draft Guidance on Lasmiditan Succinate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Background Material",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2190",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fec8a3",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:20:27Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_017619 - Draft Guidance on Clotrimazole",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2168",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fe8755",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T16:58:40Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_202379 - Draft Guidance on Abiraterone Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2189",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fec8a1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:19:51Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_022156 - Draft Guidance on Clevidipine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2171",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8fed180",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-12-02T04:59:59Z",
+      "commentStartDate" : "2025-10-02T04:00:00Z",
+      "lastModifiedDate" : "2025-10-03T17:00:04Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-10-02T04:00:00Z",
+      "title" : "PSG_205636 - Draft Guidance on Albuterol Sulfate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-0849",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "0900006485a16d46",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2023-07-19T03:59:59Z",
+      "commentStartDate" : "2023-05-19T04:00:00Z",
+      "lastModifiedDate" : "2025-08-09T09:00:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2023-05-18T04:00:00Z",
+      "title" : "PSG_208352 Draft Guidance on Citric Acid; Lactic Acid; Potassium Bitartrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Background Material",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2261",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908c9a8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:06:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_215358 - Draft Guidance on Asciminib Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2271",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908c9bc",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:07:17Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_217186 - Draft Guidance on Carbidopa; Levodopa",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2298",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908baca",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:09:45Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_021527 - Draft Guidance on Ipratropium Bromide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2300",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908bace",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:09:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_219008 - Draft Guidance on Lazertinib Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2257",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908c9a0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:05:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_022081 - Draft Guidance on Ambrisentan",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2269",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908c9b8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:07:05Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_207932 - Draft Guidance on Buprenorphine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2275",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908ab94",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:07:39Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_218037 - Draft Guidance on Danicopan",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2293",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908bac0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:09:18Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_207923 - Draft Guidance on Glycopyrrolate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2295",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908bac4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:09:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_009768 - Draft Guidance on Hydroxychloroquine Sulfate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2284",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908baae",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T20:08:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_020955 - Draft Guidance on Sodium Ferric Gluconate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2255",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b908be89",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-01-21T04:59:59Z",
+      "commentStartDate" : "2025-11-21T05:00:00Z",
+      "lastModifiedDate" : "2025-11-21T19:39:34Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-11-21T05:00:00Z",
+      "title" : "PSG_202450 - Draft Guidance on Aclidinium Bromide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2107",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db11f3",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:32:39Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_008955-ODT - Draft Guidance on Carbinoxamine Maleate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2148",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db1283",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:44:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_214273 - Draft Guidance on Zonisamide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2103",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db117c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:31:23Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_202971 - Draft Guidance on Aripiprazole",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2108",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db11f5",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:32:55Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_218275 - Draft Guidance on Ceftobiprole Medocaril Sodium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2133",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db125e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:40:12Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_208746 - Draft Guidance on Pemetrexed Ditromethamine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2118",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b8db1213",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2025-07-22T03:59:59Z",
+      "commentStartDate" : "2025-05-23T04:00:00Z",
+      "lastModifiedDate" : "2025-05-23T19:35:47Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-05-23T04:00:00Z",
+      "title" : "PSG_209803 - Draft Guidance on Ertugliflozin",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2337",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90b00b7",
+      "frDocNum" : "2025-22131",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2025-12-05T19:22:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2346",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90ae57a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:44:46Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_020929 - Draft Guidance on Budesonide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2415",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee78",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T23:12:48Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_214324 - Draft Guidance on Treprostinil",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2386",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee3e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T23:09:46Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_022341 - Draft Guidance on Liraglutide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2396",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee52",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T23:10:38Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_019561 - Draft Guidance on Potassium chloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2416",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee7a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T23:12:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_017340 - Draft Guidance on Tretinoin",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2394",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee4e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T23:10:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_216483 - Draft Guidance on Pivmecillinam Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2349",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90af592",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:45:35Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_017769 - Draft Guidance on Calcitonin Salmon",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2378",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee29",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:56:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_018303 - Draft Guidance on Hydrochlorothiazide; Metoprolol Tartrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2354",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90ae588",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:46:46Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_218808 - Draft Guidance on Crinecerfont",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2348",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90ae57e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:45:11Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_020664 - Draft Guidance on Cabergoline",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2355",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90ae58a",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-05T20:46:59Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_218820 - Draft Guidance on Crinecerfont",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2403",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b90aee60",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-02-04T04:59:59Z",
+      "commentStartDate" : "2025-12-05T05:00:00Z",
+      "lastModifiedDate" : "2025-12-23T10:00:12Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2025-12-05T05:00:00Z",
+      "title" : "PSG_217242 - Draft Guidance on Roflumilast",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2487",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e016c",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:39:03Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_210136 - Draft Guidance on Buprenorphine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2502",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e0194",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:44:20Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_214826 - Draft Guidance on Lorazepam",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2504",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e0198",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:44:51Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_215110 - Draft Guidance on Glecaprevir; Pibrentasvir",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2474",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e013e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:34:51Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_202155 - Draft Guidance on Apixaban",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2499",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e018e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:43:04Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_214187 - Draft Guidance on Sofosbuvir; Velpatasvir",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2471",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e0138",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:33:45Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_022549 - Draft Guidance on Loxapine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2463",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e0127",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:30:34Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_021590 - Draft Guidance on Clozapine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2452",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e0106",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:25:03Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_020870 - Draft Guidance on Estradiol; Norethindrone Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2433",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91df467",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:19:11Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_018731 - Draft Guidance on Buspirone Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2437",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91df4ce",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:20:28Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_019758 - Draft Guidance on Clozapine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2519",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e01d1",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:49:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_218316 - Draft Guidance on Semaglutide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2521",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e01d5",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:50:35Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_218550 - Draft Guidance on Entrectinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2524",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e01db",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:51:42Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_219097 - Draft Guidance on Imatinib Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2525",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e01dd",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-02-27T19:52:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_219104 - Draft Guidance on Letermovir",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2537",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eace9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:32:07Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_218643 - Draft Guidance on Articaine Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2545",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb923",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:32:23Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_209819 - Draft Guidance on Buprenorphine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2553",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb93e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:32:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_203389 - Draft Guidance on Cysteamine Bitartrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2557",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb948",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:33:02Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_022122 - Draft Guidance on Diclofenac Sodium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2564",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb96f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:33:18Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_215341 - Draft Guidance on Finerenone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2602",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb9de",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:34:51Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_218785 - Draft Guidance on Zanubrutinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2590",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb9c6",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:34:21Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_020658 - Draft Guidance on Ropinirole Hydrochloride",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2594",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb9ce",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-05-22T19:34:34Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_204096 - Draft Guidance on Tacrolimus",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2445",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91df4ee",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-04-25T09:00:23Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_020310 - Draft Guidance on Ketoconazole",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2572",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb989",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-07-18T09:00:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_021527 - Draft Guidance on Ipratropium Bromide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2532",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92e8daa",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-07-18T09:00:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_020503 - Draft Guidance on Albuterol Sulfate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2544",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb917",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-07-18T09:00:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_212122 - Draft Guidance on Budesonide; Formoterol Fumarate; Glycopyrrolate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2568",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b92eb981",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-07-22T03:59:59Z",
+      "commentStartDate" : "2026-05-22T04:00:00Z",
+      "lastModifiedDate" : "2026-07-18T09:00:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-05-22T04:00:00Z",
+      "title" : "PSG_021254 - Draft Guidance on Fluticasone Propionate; Salmeterol Xinafoate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2526",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b91e01f3",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-04-29T03:59:59Z",
+      "commentStartDate" : "2026-02-27T05:00:00Z",
+      "lastModifiedDate" : "2026-03-20T09:00:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-02-27T05:00:00Z",
+      "title" : "PSG_220073 - Draft Guidance on Apixaban",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2653",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b94706ae",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-08-24T20:08:45Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_020732 - Draft Guidance on Buprenorphine",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2666",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b94706c8",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-08-24T20:10:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_021379 - Draft Guidance on Leuprolide Acetate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2694",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9470843",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-08-24T20:13:19Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_021997 - Draft Guidance on Zolpidem Tartrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2644",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b94705f7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-10-24T09:00:58Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_219696 - Draft Guidance on Avatrombopag Maleate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2614",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b93d5902",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-09-29T03:59:59Z",
+      "commentStartDate" : "2026-07-29T04:00:00Z",
+      "lastModifiedDate" : "2026-10-27T09:00:15Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-07-29T04:00:00Z",
+      "title" : "PSG_214938 - Draft Guidance on Vosoritide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2616",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b93d5907",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-09-29T03:59:59Z",
+      "commentStartDate" : "2026-07-29T04:00:00Z",
+      "lastModifiedDate" : "2026-10-27T09:00:15Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-07-29T04:00:00Z",
+      "title" : "PSG_215256 - Draft Guidance on Semaglutide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2619",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b93d5911",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-09-29T03:59:59Z",
+      "commentStartDate" : "2026-07-29T04:00:00Z",
+      "lastModifiedDate" : "2026-10-27T09:00:15Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-07-29T04:00:00Z",
+      "title" : "PSG_217806 - Draft Guidance on Tirzepatide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2645",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b94705f9",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-09-29T20:51:48Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_207924 - Draft Guidance on Baricitinib",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2648",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b94705ff",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-09-29T20:51:33Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_217307 - Draft Guidance on Bimatoprost",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2651",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9470605",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-24T03:59:59Z",
+      "commentStartDate" : "2026-08-24T04:00:00Z",
+      "lastModifiedDate" : "2026-09-29T20:51:16Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-24T04:00:00Z",
+      "title" : "PSG_204251 - Draft Guidance on Brimonidine Tartrate; Brinzolamide",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2767",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972f0b7",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-11-20T21:42:24Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "PSG_208462 - Draft Guidance on Ixazomib Citrate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2770",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972f0c3",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-11-20T21:43:16Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "PSG_206947 - Draft Guidance on Lenvatinib Mesylate",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2771",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972f0c6",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-11-20T21:43:31Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "PSG_021897 - Draft Guidance on Naltrexone",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2007-D-0369-2774",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972f0d4",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-11-20T21:44:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "PSG_220934 - Draft Guidance on Orforglipron Calcium",
+      "docketId" : "FDA-2007-D-0369",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1932,
+        "label" : "Guidance"
+      }, {
+        "docCount" : 110,
+        "label" : "Notice of Availability"
+      }, {
+        "docCount" : 81,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 7,
+        "label" : "NAD-Notice of Availability of Data"
+      }, {
+        "docCount" : 4,
+        "label" : "C-Comment (Supporting and Related Material)"
+      }, {
+        "docCount" : 4,
+        "label" : "Request for Extension"
+      }, {
+        "docCount" : 4,
+        "label" : "Supplement (SUP)"
+      }, {
+        "docCount" : 3,
+        "label" : "Notice of Data Availability"
+      }, {
+        "docCount" : 2,
+        "label" : "Electronic Regulation from Form"
+      }, {
+        "docCount" : 2,
+        "label" : "LET-Letter"
+      }, {
+        "docCount" : 2,
+        "label" : "Letter(s)"
+      }, {
+        "docCount" : 2,
+        "label" : "Supplemental Comment"
+      }, {
+        "docCount" : 2,
+        "label" : "Transcript"
+      }, {
+        "docCount" : 1,
+        "label" : "Application"
+      }, {
+        "docCount" : 1,
+        "label" : "BKG-Background Material"
+      }, {
+        "docCount" : 1,
+        "label" : "Correction"
+      }, {
+        "docCount" : 1,
+        "label" : "Electronic Comment (EC)"
+      }, {
+        "docCount" : 1,
+        "label" : "Extension of Comment Period"
+      }, {
+        "docCount" : 1,
+        "label" : "GDL-Guidance"
+      }, {
+        "docCount" : 1,
+        "label" : "General Notice"
+      }, {
+        "docCount" : 1,
+        "label" : "Request for Comments"
+      }, {
+        "docCount" : 1,
+        "label" : "Studies and Reports"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1927,
+        "label" : "Other"
+      }, {
+        "docCount" : 126,
+        "label" : "Notice"
+      }, {
+        "docCount" : 111,
+        "label" : "Supporting & Related Material"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 30,
+        "label" : "true"
+      }, {
+        "docCount" : 2134,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2164,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 30
+      } ],
+      "openForComment" : [ {
+        "docCount" : 1859,
+        "label" : "true"
+      }, {
+        "docCount" : 305,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 30
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 30
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : true,
+    "numberOfElements" : 164,
+    "pageNumber" : 9,
+    "pageSize" : 250,
+    "totalElements" : 2164,
+    "totalPages" : 9,
+    "firstPage" : false,
+    "lastPage" : true
+  }
+}

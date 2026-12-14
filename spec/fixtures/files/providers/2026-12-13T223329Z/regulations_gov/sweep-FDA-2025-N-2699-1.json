@@ -1,0 +1,549 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218a9",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:22:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 4 - FDA ONLDS Letter to Tiara Pharmaceuticals Oct 2010",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218ac",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:23:56Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 6 - FDA CFSAN Warning Letter to Happy Hour Vitamins July 2020",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218c1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:43:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 10 - Senate Congressional Record Vol 140 Part 16 Aug 1994",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b972320a",
+      "frDocNum" : "2026-23351",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-17T05:00:00Z",
+      "lastModifiedDate" : "2026-12-08T10:00:50Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Notice of Proposed Rulemaking (NPRM)",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218a7",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:20:40Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 2 - Townsend Letter AugSept 1991",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0015",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218c8",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:52:48Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 13 - FDA NAC Safety Assessment",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97217fe",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:19:39Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "NAC NPRM and PRIA Reference List",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218ab",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:23:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 5 - FDA CFSAN Warning Letter Vita Heaven July 2020",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218cd",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:17:45Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "PRIA Reference 2 - US Bureau of Labor Statistics May 2024 Industry Specific Employment Wage Estimates",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218ca",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:13:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 15 - ClinicalTrials.gov NAC search",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0022",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218d0",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:31:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "PRIA Reference 4 - US HHS Guidance Small Entities in Rulemakings",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0023",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218d1",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:32:14Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "PRIA Reference 5 - US SBA Table of Size Standards",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0014",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218c3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:51:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 12 - Senate Conference Report S 784 Oct 1994",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0005",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218a8",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:21:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 3 - FDA ONPLDS Letter 2001",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218bc",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:38:48Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 9 - FDA Guidance NAC Policy August 2022",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218cc",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:15:59Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "PRIA Reference 1 - ASPE Guidelines for Regulatory Impact Analysis",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0021",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218cf",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:18:33Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "PRIA Reference 3 - US Census Bureau 2022 SUSB Annual Data Tables",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218ae",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:37:13Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 8 - FDA CFSAN Warning Letter to Purple Biosciences July 2020",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218c9",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:57:07Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 14 - Jahnke et al First Five Years Feb 2005",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218cb",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T20:14:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 16 - FDA-NAC-PRIA-09242026",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0013",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218c2",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:44:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 11 - Senate 140 Cong. Rec. 23036 Aug 1994",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218a6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:19:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 1 - Vegetarian Times_Feb 1995",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-2699-0009",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b97218ad",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-11-17T19:24:44Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-17T05:00:00Z",
+      "title" : "Reference 7 - FDA CFSAN Warning Letter to LES Labs July 2020",
+      "docketId" : "FDA-2025-N-2699",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 22,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Proposed Rulemaking (NPRM)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 22,
+        "label" : "Supporting & Related Material"
+      }, {
+        "docCount" : 1,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 22,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 23,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 23,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 23
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 23
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 23,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 23,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

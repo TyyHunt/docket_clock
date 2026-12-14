@@ -1,0 +1,1044 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-3763-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96d7174",
+      "frDocNum" : "2026-21151",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-16T04:59:59Z",
+      "commentStartDate" : "2026-11-04T05:00:00Z",
+      "lastModifiedDate" : "2026-11-05T00:38:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-04T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-3763",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3796-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96ed17f",
+      "frDocNum" : "2026-22612",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-11-05T05:00:00Z",
+      "lastModifiedDate" : "2026-11-05T22:42:35Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-05T05:00:00Z",
+      "title" : "The Medicare Advantage and Prescription Drug Programs: Part C and Part D Medicare Advantage Prescription Drug (MARx) System Updates for the Medicare Prescription Payment Plan Program (CMS-10887)",
+      "docketId" : "CMS-2026-3796",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4225-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b97537fa",
+      "frDocNum" : "2026-24026",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-26T04:59:59Z",
+      "commentStartDate" : "2026-11-30T05:00:00Z",
+      "lastModifiedDate" : "2026-11-30T19:53:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-30T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4225",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3928-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b970f32c",
+      "frDocNum" : "2026-23037",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-12T04:59:59Z",
+      "commentStartDate" : "2026-11-12T05:00:00Z",
+      "lastModifiedDate" : "2026-11-19T10:01:08Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-12T05:00:00Z",
+      "title" : "CMS-10856 (Medicaid Managed Care and Supporting Regulations)",
+      "docketId" : "CMS-2026-3928",
+      "subtype" : "60 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-0826-0562",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b972e1e7",
+      "frDocNum" : "2026-23461",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-19T05:00:00Z",
+      "lastModifiedDate" : "2026-12-12T23:40:11Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-19T05:00:00Z",
+      "title" : "Medicare, Medicaid, and Marketplace Programs: Comprehensive Regulations to Uncover Suspicious Healthcare",
+      "docketId" : "CMS-2026-0826",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4159-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9720571",
+      "frDocNum" : "2026-23237",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-17T04:59:59Z",
+      "commentStartDate" : "2026-11-16T05:00:00Z",
+      "lastModifiedDate" : "2026-11-25T19:12:58Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-16T05:00:00Z",
+      "title" : "Privacy Act; Matching Program",
+      "docketId" : "CMS-2026-4159",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-2971-0003",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9752dee",
+      "frDocNum" : "2026-24024",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-29T04:59:59Z",
+      "commentStartDate" : "2026-11-27T05:00:00Z",
+      "lastModifiedDate" : "2026-11-30T18:47:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-27T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-2971",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4291-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9766eaa",
+      "frDocNum" : "2026-24026",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-26T04:59:59Z",
+      "commentStartDate" : "2026-12-02T05:00:00Z",
+      "lastModifiedDate" : "2026-12-02T20:58:44Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-02T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4291",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4390-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b977db05",
+      "frDocNum" : "2026-24756",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-06T04:59:59Z",
+      "commentStartDate" : "2026-12-07T05:00:00Z",
+      "lastModifiedDate" : "2026-12-08T18:44:52Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-07T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4390",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3697-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96c7fc3",
+      "frDocNum" : "2026-22326",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-11-02T05:00:00Z",
+      "lastModifiedDate" : "2026-11-03T17:17:31Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-02T05:00:00Z",
+      "title" : "Inpatient Psychiatric Unit Criteria Work Sheet (CMS-437)",
+      "docketId" : "CMS-2026-3697",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-2740-0002",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b971b314",
+      "frDocNum" : "2026-23146",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-15T04:59:59Z",
+      "commentStartDate" : "2026-11-13T05:00:00Z",
+      "lastModifiedDate" : "2026-11-13T20:14:20Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-13T05:00:00Z",
+      "title" : "Electronic Funds Transfer Authorization Agreement (CMS-588)",
+      "docketId" : "CMS-2026-2740",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3862-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b971b316",
+      "frDocNum" : "2026-23189",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-13T04:59:59Z",
+      "commentStartDate" : "2026-11-13T05:00:00Z",
+      "lastModifiedDate" : "2026-11-13T20:08:54Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-13T05:00:00Z",
+      "title" : "Supporting Regulations Contained in 42 CFR 424.5 for the Uniform Institutional Providers Form (CMS-1450)",
+      "docketId" : "CMS-2026-3862",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4226-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9752e8a",
+      "frDocNum" : "2026-24026",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-26T04:59:59Z",
+      "commentStartDate" : "2026-11-27T05:00:00Z",
+      "lastModifiedDate" : "2026-11-30T19:52:10Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-27T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4226",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3730-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96c910e",
+      "frDocNum" : "2026-22370",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-11-03T05:00:00Z",
+      "lastModifiedDate" : "2026-11-16T18:50:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-03T05:00:00Z",
+      "title" : "CMS-304/-304a (Reconciliation of State Invoice (ROSI) and Prior Quarter Adjustment Statement (PQAS))",
+      "docketId" : "CMS-2026-3730",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3598-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b967623e",
+      "frDocNum" : "2026-21150",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-16T04:59:59Z",
+      "commentStartDate" : "2026-10-16T04:00:00Z",
+      "lastModifiedDate" : "2026-12-09T10:00:33Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-16T04:00:00Z",
+      "title" : "State Data for the Medicare Modernization Act (MMA)(CMS-10143)",
+      "docketId" : "CMS-2026-3598",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3994-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96faa48",
+      "frDocNum" : "2026-22794",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-09T04:59:59Z",
+      "commentStartDate" : "2026-11-09T05:00:00Z",
+      "lastModifiedDate" : "2026-11-19T21:41:45Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-09T05:00:00Z",
+      "title" : "CMS-R-21 (Withholding Medicare Payments to Recover Medicaid Overpayments)",
+      "docketId" : "CMS-2026-3994",
+      "subtype" : "60 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-2344-2189",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96f28f1",
+      "frDocNum" : "2026-22739",
+      "documentType" : "Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-11-06T05:00:00Z",
+      "lastModifiedDate" : "2026-12-09T10:00:36Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-06T05:00:00Z",
+      "title" : "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems, and Quality Reporting Programs, etc.  CMS-1850-FC",
+      "docketId" : "CMS-2026-2344",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0002",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9684f85",
+      "frDocNum" : "2026-21420",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-16T04:59:59Z",
+      "commentStartDate" : "2026-10-20T04:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:20Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-20T04:00:00Z",
+      "title" : "Medicare Program: Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026.  CMS-4214-P",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS_FRDOC_0001-4470",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9676368",
+      "frDocNum" : "2026-21151",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-16T04:59:59Z",
+      "commentStartDate" : "2026-10-16T04:00:00Z",
+      "lastModifiedDate" : "2026-10-16T16:25:56Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-16T04:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS_FRDOC_0001",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3268-0002",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b975ab34",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-31T04:59:59Z",
+      "commentStartDate" : "2026-11-30T05:00:00Z",
+      "lastModifiedDate" : "2026-12-05T10:00:45Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-30T05:00:00Z",
+      "title" : "Annual Update to the List of CPT HCPCS Codes effective January 1 2027",
+      "docketId" : "CMS-2026-3268",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3896-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b971b35f",
+      "frDocNum" : "2026-23119",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-15T04:59:59Z",
+      "commentStartDate" : "2026-11-13T05:00:00Z",
+      "lastModifiedDate" : "2026-11-16T17:27:38Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-13T05:00:00Z",
+      "title" : "CMS-10510 (Basic Health Program Supporting Regulations)",
+      "docketId" : "CMS-2026-3896",
+      "subtype" : "30 Day Proposed Information Collection",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3731-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96c0784",
+      "frDocNum" : "2026-22370",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-05T04:59:59Z",
+      "commentStartDate" : "2026-11-03T05:00:00Z",
+      "lastModifiedDate" : "2026-11-16T18:50:41Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-03T05:00:00Z",
+      "title" : "CMS-368 and -R-144 (Medicaid Drug Rebate Program (MDRP) Forms: State Quarterly State Invoice and State Agency Contact Form)",
+      "docketId" : "CMS-2026-3731",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4060-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b97315a0",
+      "frDocNum" : "2026-23146",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-15T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-12-05T23:50:13Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
+      "docketId" : "CMS-2026-4060",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-4391-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9784623",
+      "frDocNum" : "2026-24756",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-02-06T04:59:59Z",
+      "commentStartDate" : "2026-12-08T05:00:00Z",
+      "lastModifiedDate" : "2026-12-08T18:50:34Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-12-08T05:00:00Z",
+      "title" : "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+      "docketId" : "CMS-2026-4391",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3631-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9700b6c",
+      "frDocNum" : "2026-22812",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-12T04:59:59Z",
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:24Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Medicare and Medicaid Programs: Cutting Administrative Requirements for Excellence in Patient Care",
+      "docketId" : "CMS-2026-3631",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0005",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b974ba87",
+      "frDocNum" : "2026-23960",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-25T05:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-25T05:00:00Z",
+      "title" : "Medicare Program: Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All Inclusive Care for the Elderly",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 2,
+        "label" : "60 Day Proposed Information Collection"
+      }, {
+        "docCount" : 1,
+        "label" : "30 Day Proposed Information Collection"
+      } ],
+      "documentType" : [ {
+        "docCount" : 20,
+        "label" : "Notice"
+      }, {
+        "docCount" : 4,
+        "label" : "Proposed Rule"
+      }, {
+        "docCount" : 1,
+        "label" : "Other"
+      }, {
+        "docCount" : 1,
+        "label" : "Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 26,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 99,
+        "value" : "FAA"
+      }, {
+        "docCount" : 86,
+        "value" : "FDA"
+      }, {
+        "docCount" : 59,
+        "value" : "EPA"
+      }, {
+        "docCount" : 33,
+        "value" : "FCC"
+      }, {
+        "docCount" : 28,
+        "value" : "HUD"
+      }, {
+        "docCount" : 27,
+        "value" : "NARA"
+      }, {
+        "docCount" : 26,
+        "value" : "CMS"
+      }, {
+        "docCount" : 25,
+        "value" : "FMCSA"
+      }, {
+        "docCount" : 25,
+        "value" : "NOAA"
+      }, {
+        "docCount" : 24,
+        "value" : "FRA"
+      }, {
+        "docCount" : 23,
+        "value" : "FWS"
+      }, {
+        "docCount" : 23,
+        "value" : "VA"
+      }, {
+        "docCount" : 22,
+        "value" : "NCUA"
+      }, {
+        "docCount" : 22,
+        "value" : "NRC"
+      }, {
+        "docCount" : 20,
+        "value" : "DOL"
+      }, {
+        "docCount" : 19,
+        "value" : "APHIS"
+      }, {
+        "docCount" : 18,
+        "value" : "DOD"
+      }, {
+        "docCount" : 18,
+        "value" : "FEMA"
+      }, {
+        "docCount" : 16,
+        "value" : "OPM"
+      }, {
+        "docCount" : 15,
+        "value" : "DEA"
+      }, {
+        "docCount" : 13,
+        "value" : "NHTSA"
+      }, {
+        "docCount" : 12,
+        "value" : "AMS"
+      }, {
+        "docCount" : 12,
+        "value" : "CDC"
+      }, {
+        "docCount" : 11,
+        "value" : "USCBP"
+      }, {
+        "docCount" : 10,
+        "value" : "ED"
+      }, {
+        "docCount" : 10,
+        "value" : "PHMSA"
+      }, {
+        "docCount" : 10,
+        "value" : "USCG"
+      }, {
+        "docCount" : 10,
+        "value" : "USCIS"
+      }, {
+        "docCount" : 9,
+        "value" : "FHWA"
+      }, {
+        "docCount" : 9,
+        "value" : "MARAD"
+      }, {
+        "docCount" : 9,
+        "value" : "MSHA"
+      }, {
+        "docCount" : 8,
+        "value" : "ARTS"
+      }, {
+        "docCount" : 8,
+        "value" : "CFTC"
+      }, {
+        "docCount" : 8,
+        "value" : "DOS"
+      }, {
+        "docCount" : 8,
+        "value" : "FNA"
+      }, {
+        "docCount" : 8,
+        "value" : "STB"
+      }, {
+        "docCount" : 7,
+        "value" : "FAR"
+      }, {
+        "docCount" : 7,
+        "value" : "FDIC"
+      }, {
+        "docCount" : 7,
+        "value" : "FERC"
+      }, {
+        "docCount" : 6,
+        "value" : "DOE"
+      }, {
+        "docCount" : 6,
+        "value" : "FTC"
+      }, {
+        "docCount" : 6,
+        "value" : "NSF"
+      }, {
+        "docCount" : 6,
+        "value" : "TTB"
+      }, {
+        "docCount" : 5,
+        "value" : "CFPB"
+      }, {
+        "docCount" : 5,
+        "value" : "DARS"
+      }, {
+        "docCount" : 5,
+        "value" : "EIB"
+      }, {
+        "docCount" : 5,
+        "value" : "FAS"
+      }, {
+        "docCount" : 5,
+        "value" : "FISCAL"
+      }, {
+        "docCount" : 5,
+        "value" : "FTA"
+      }, {
+        "docCount" : 5,
+        "value" : "OSHA"
+      }, {
+        "docCount" : 5,
+        "value" : "USBC"
+      }, {
+        "docCount" : 5,
+        "value" : "USC"
+      }, {
+        "docCount" : 5,
+        "value" : "USN"
+      }, {
+        "docCount" : 5,
+        "value" : "WCPO"
+      }, {
+        "docCount" : 4,
+        "value" : "COLC"
+      }, {
+        "docCount" : 4,
+        "value" : "CPPBSD"
+      }, {
+        "docCount" : 4,
+        "value" : "DHS"
+      }, {
+        "docCount" : 4,
+        "value" : "FS"
+      }, {
+        "docCount" : 4,
+        "value" : "GSA"
+      }, {
+        "docCount" : 4,
+        "value" : "IRS"
+      }, {
+        "docCount" : 4,
+        "value" : "ITC"
+      }, {
+        "docCount" : 4,
+        "value" : "NMB"
+      }, {
+        "docCount" : 4,
+        "value" : "PBGC"
+      }, {
+        "docCount" : 4,
+        "value" : "SSA"
+      }, {
+        "docCount" : 4,
+        "value" : "TSA"
+      }, {
+        "docCount" : 3,
+        "value" : "ACF"
+      }, {
+        "docCount" : 3,
+        "value" : "CDFI"
+      }, {
+        "docCount" : 3,
+        "value" : "CNCS"
+      }, {
+        "docCount" : 3,
+        "value" : "FMC"
+      }, {
+        "docCount" : 3,
+        "value" : "FSA"
+      }, {
+        "docCount" : 3,
+        "value" : "NASA"
+      }, {
+        "docCount" : 3,
+        "value" : "SEC"
+      }, {
+        "docCount" : 3,
+        "value" : "USGS"
+      }, {
+        "docCount" : 2,
+        "value" : "BOEM"
+      }, {
+        "docCount" : 2,
+        "value" : "CISA"
+      }, {
+        "docCount" : 2,
+        "value" : "CPSC"
+      }, {
+        "docCount" : 2,
+        "value" : "DOJ"
+      }, {
+        "docCount" : 2,
+        "value" : "DOT"
+      }, {
+        "docCount" : 2,
+        "value" : "EBSA"
+      }, {
+        "docCount" : 2,
+        "value" : "EIA"
+      }, {
+        "docCount" : 2,
+        "value" : "ETA"
+      }, {
+        "docCount" : 2,
+        "value" : "FHFA"
+      }, {
+        "docCount" : 2,
+        "value" : "FINCEN"
+      }, {
+        "docCount" : 2,
+        "value" : "FRS"
+      }, {
+        "docCount" : 2,
+        "value" : "HHS"
+      }, {
+        "docCount" : 2,
+        "value" : "ICEB"
+      }, {
+        "docCount" : 2,
+        "value" : "IHS"
+      }, {
+        "docCount" : 2,
+        "value" : "ITA"
+      }, {
+        "docCount" : 2,
+        "value" : "MSPB"
+      }, {
+        "docCount" : 2,
+        "value" : "NASS"
+      }, {
+        "docCount" : 2,
+        "value" : "NIFA"
+      }, {
+        "docCount" : 2,
+        "value" : "NLRB"
+      }, {
+        "docCount" : 2,
+        "value" : "NPS"
+      }, {
+        "docCount" : 2,
+        "value" : "OCC"
+      }, {
+        "docCount" : 2,
+        "value" : "SAMHSA"
+      }, {
+        "docCount" : 2,
+        "value" : "USAF"
+      }, {
+        "docCount" : 2,
+        "value" : "USDA"
+      }, {
+        "docCount" : 2,
+        "value" : "USPS"
+      }, {
+        "docCount" : 1,
+        "value" : "ACUS"
+      }, {
+        "docCount" : 1,
+        "value" : "ATF"
+      }, {
+        "docCount" : 1,
+        "value" : "ATSDR"
+      }, {
+        "docCount" : 1,
+        "value" : "BIA"
+      }, {
+        "docCount" : 1,
+        "value" : "BIS"
+      }, {
+        "docCount" : 1,
+        "value" : "BLM"
+      }, {
+        "docCount" : 1,
+        "value" : "BSEE"
+      }, {
+        "docCount" : 1,
+        "value" : "COE"
+      }, {
+        "docCount" : 1,
+        "value" : "DEPO"
+      }, {
+        "docCount" : 1,
+        "value" : "DFC"
+      }, {
+        "docCount" : 1,
+        "value" : "DOI"
+      }, {
+        "docCount" : 1,
+        "value" : "EAC"
+      }, {
+        "docCount" : 1,
+        "value" : "EEOC"
+      }, {
+        "docCount" : 1,
+        "value" : "FASAB"
+      }, {
+        "docCount" : 1,
+        "value" : "FMCS"
+      }, {
+        "docCount" : 1,
+        "value" : "GEO"
+      }, {
+        "docCount" : 1,
+        "value" : "LMSO"
+      }, {
+        "docCount" : 1,
+        "value" : "LSC"
+      }, {
+        "docCount" : 1,
+        "value" : "MCC"
+      }, {
+        "docCount" : 1,
+        "value" : "MMA"
+      }, {
+        "docCount" : 1,
+        "value" : "OMB"
+      }, {
+        "docCount" : 1,
+        "value" : "OSHRC"
+      }, {
+        "docCount" : 1,
+        "value" : "PC"
+      }, {
+        "docCount" : 1,
+        "value" : "PTO"
+      }, {
+        "docCount" : 1,
+        "value" : "RBS"
+      }, {
+        "docCount" : 1,
+        "value" : "RITA"
+      }, {
+        "docCount" : 1,
+        "value" : "RUS"
+      }, {
+        "docCount" : 1,
+        "value" : "SBA"
+      }, {
+        "docCount" : 1,
+        "value" : "SLSDC"
+      }, {
+        "docCount" : 1,
+        "value" : "TREAS"
+      }, {
+        "docCount" : 1,
+        "value" : "TVA"
+      }, {
+        "docCount" : 1,
+        "value" : "USA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 3 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-15 23:59:58",
+        "docCount" : 3
+      }, {
+        "label" : "Next 7 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-19 23:59:58",
+        "docCount" : 8
+      }, {
+        "label" : "Next 15 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-27 23:59:58",
+        "docCount" : 8
+      }, {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 16
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 26
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 26,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 7 Days",
+        "fromDate" : "2026-12-07 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 5
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 11
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 26
+      } ]
+    },
+    "filters" : {
+      "commentEndDate" : {
+        "fromDate" : "2026-12-13",
+        "toDate" : null
+      },
+      "agencyId" : [ {
+        "label" : "CMS",
+        "value" : "CMS"
+      } ]
+    },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 26,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 26,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

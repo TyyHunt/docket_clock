@@ -1,0 +1,145 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2024-D-2560-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064865d501e",
+      "frDocNum" : "2024-14409",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2024-07-01T04:00:00Z",
+      "lastModifiedDate" : "2024-07-01T13:35:32Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-07-01T04:00:00Z",
+      "title" : "Essential Drug Delivery Outputs for Devices Intended To Deliver Drugs and Biological Products; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2024-D-2560",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2024-D-2560-0035",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96bf3a4",
+      "frDocNum" : "2026-22203",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-29T04:59:59Z",
+      "commentStartDate" : "2026-10-30T04:00:00Z",
+      "lastModifiedDate" : "2026-10-30T18:34:42Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-30T04:00:00Z",
+      "title" : "Essential Drug Delivery Performance Characteristics for Devices Intended To Deliver Drugs and Biological Products; Revised Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2024-D-2560",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2024-D-2560-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064865d4bf0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2024-10-01T03:59:59Z",
+      "commentStartDate" : "2024-07-01T04:00:00Z",
+      "lastModifiedDate" : "2026-10-30T19:16:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2024-07-01T04:00:00Z",
+      "title" : "Essential Drug Delivery Outputs for Devices Intended To Deliver Drugs and Biological Products; Draft Guidance for Industry",
+      "docketId" : "FDA-2024-D-2560",
+      "subtype" : "Guidance",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2024-D-2560-0036",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96bf48f",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-29T04:59:59Z",
+      "commentStartDate" : "2026-10-30T04:00:00Z",
+      "lastModifiedDate" : "2026-12-02T10:00:49Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-30T04:00:00Z",
+      "title" : "Essential Drug Delivery Performance Characteristics for Devices Intended to Deliver Drugs and Biological Products;\nGuidance for Industry - Draft Guidance",
+      "docketId" : "FDA-2024-D-2560",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 2,
+        "label" : "Guidance"
+      }, {
+        "docCount" : 2,
+        "label" : "Notice of Availability"
+      } ],
+      "documentType" : [ {
+        "docCount" : 2,
+        "label" : "Notice"
+      }, {
+        "docCount" : 2,
+        "label" : "Other"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 4,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 4,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 4,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 4,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

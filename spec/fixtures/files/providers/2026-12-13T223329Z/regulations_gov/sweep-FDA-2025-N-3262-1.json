@@ -1,0 +1,1755 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0043",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f640",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:27Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 41_FDA_Human Food Made with Cultured Animal Cells Inventory",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0045",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f642",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:33Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 43_FDA_AFIC Guidance for Industry #294",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0047",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f644",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:43Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 45_FDA_Memorandum of Understanding between USFDA and AAFCO",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0038",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f637",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 36_FDA_Letter to Retailers Distributors and Importers of Dinnerware",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0046",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f643",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 44_FDA_FDA Enforcement Policy for AAFCO Guidance for Industry #293",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0058",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f675",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:03Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 10_BLS Occupational Employment and Wages Industry Basic Chemical Manufacturing May 2024",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0060",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f67d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:07Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 12_OPM 2024 General Schedule Pay Tables",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0064",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f68c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 16_FDA Reformulation Cost Model",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0024",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea1c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 22_FDA_Post-market Determinations that the Use of a Substance is not GRAS -Tara flour",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0010",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea03",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:57:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 8_U.S. Congress_House Report No. 82-2356",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0019",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea17",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:00Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 17_FDA_Letter re Caffeinated Alcoholic Beverages",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0023",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea1b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 21_FDA_FDA FTC Continue Joint Effort to Protect Consumers",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0012",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea07",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 10_FDA_How FDA Regulates Food Contact",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0769",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968853a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:13Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB A- GRAS_Mandatory_Notices- NPRM- Original to OMB (version 12-01-2025)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0889",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f3132",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-11-11T01:48:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Request for Extension from The National Association of Manufacturers (NAM)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0888",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f30a2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-11-17T01:59:23Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Request for Extension from Anonymous",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-1329",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b978a145",
+      "frDocNum" : "2026-24900",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-08-12T03:59:59Z",
+      "commentStartDate" : "2026-12-09T05:00:00Z",
+      "lastModifiedDate" : "2026-12-10T02:33:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-12-09T05:00:00Z",
+      "title" : "Substances Generally Recognized as Safe; Extension of Comment Period",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Extension of Comment Period",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0005",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9e8",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:53:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 3_FDA_GRAS Notices",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0020",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea18",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:04Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 18_Diane McEnroe_Letter re Caffeinated Alcoholic Beverages",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9e4",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:52:51Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "GRAS NPRM Reference List memo",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0015",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea0d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:45Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 13_FDA_Import Alert 45-06",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0049",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f646",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:07Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 1_FDA Post-market Determinations that the Use of a Substance is not GRAS",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0059",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f676",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 11_BLS Occupational Employment and Wages Industry Basic Chemical Manufacturing May 2024 - Copy",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0061",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f67e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:10Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 13_SBA Table of Small Business Size Standards Matched to North American Industry Classification System Codes",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0063",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f680",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 15_FEMA GRAS Publications",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0031",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea23",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 29_IOM_Dietary Reference Intakes for Calcium and Vitamin D Report Brief",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0052",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f66d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:27Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 4_Neltner et al. Navigating the U.S. Food Additive Regulatory Program",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0054",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f670",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:33Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 6_Institute of Medicine Subcommittee on Interpretation and Uses of Dietary Reference Intakes DRI Dietary Reference Intakes",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0056",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f672",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 8_ FDA Substances Generally Recognized as Safe Final Regulatory Impact Analysis",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0772",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968a0b4",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:26Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB B- GRAS- proposed rule- redline compare OMB original to final version",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0775",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968c81e",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-10-21T04:00:00Z",
+      "lastModifiedDate" : "2026-10-21T21:51:28Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "Request for 90-Day Extension from Keller & Heckman LLP",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0767",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b964dee0",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-10-21T04:00:00Z",
+      "lastModifiedDate" : "2026-10-21T21:12:58Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "Request for Extension from American Feed Industry Association (AFIA)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0027",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea20",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:05Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 25_Gallup_Trust in Government Assurance of Food Safety Hits Record Low",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0030",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea24",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:17Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 28_IOM_Dietary Reference Intakes for Calcium and Vitamin D",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0041",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f63e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:16Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 39_FDA_New Plant Variety Consultations",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0051",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f66c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 3_ FDA Current Animal Food GRAS Notices Inventory",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0055",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f671",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:36Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 7_HHS Valuing Time in U.S. Department of Health and Human Services Regulatory Impact Analyses Conceptual Framework and Best Practices",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0057",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f674",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:00Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 9_BLS Occupational Employment and Wages Industry Food Manufacturing May 2024",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0036",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f635",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 34_FDA_Regulatory status and review...Areca catechu",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0040",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f639",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:14Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 38_FDA_Guidance for Industry Preparation of FCNs for FCS in Contact with Infant Formula",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0021",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea19",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:06Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 19_FDA_Agency Response Letter GRAS Notice No. GRN 000347",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0771",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968a0b3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:22Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB B- GRAS- PRIA- redline compare OMB original to final version",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0885",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96bf7a2",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-11-11T01:46:20Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Request for Extension from Enzyme Technical Association",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0886",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96dfb56",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-11-11T01:46:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Request for Extension from Global Organization for EPA and DHA Omega-3s (GOED)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0008",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9f3",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:57:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 6_PEW_Fixing the Oversight of Chemicals Added to Our Food",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0017",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea0f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 15_FDA_Regulatory Framework for Substances",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0025",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea1d",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 23_FDA_Post-market Determinations that the Use of a Substance is not GRAS",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0033",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f631",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:47Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 31_FDA_Agency Response Letter GRAS Notice No. GRN 001126",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0035",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f634",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 33_Zimmermann et al_Are bioplastics and plant-based materials safer than conventional plastics",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0037",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f636",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 35_Mangrum et al_Investigation into the presence of alkaloids in Areca catechu-based single-use food-contact articles",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0039",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f638",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:11Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 37_FDA_Import Alert 23-15 Detention Without Physical Examination of Food Products",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0034",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f632",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 32_Lacourt et al_Recent and emerging food packaging alternatives",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0044",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f641",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 42_Digital.gov_Plain Language Guide Series",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0048",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f645",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:59Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 46_GRAS Mandatory Notices PRIA 080626 (508 compliant)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0062",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f67f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:03:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 14 _FDA Substances Added to Food Inventory",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0014",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea0c",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:42Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 12_NYTimes_Text of President Nixon's Message to Congress on Proposals to Help Consumers from October 1969",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0006",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9e9",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:53:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 4_FDA_Current Animal Food GRAS Notices Inventory",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0018",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea10",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-28T10:07:37Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 16_AED Letter to FDA from Attorneys General",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0022",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea1a",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 20_FDA_Update on Caffeinated Alcoholic Beverages",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0026",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea1f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:59:49Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 24_FDA_Import Alert 99-45 Detention Without Physical Examination of Food Products",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0053",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f66f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 5_USCB CB2200CBP All Sectors County Business Patterns, including ZIP Code Business Patterns, by Legal Form of Organization and Employment Size Class for the U.S., States, and Selected Geographies 2022",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0032",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f630",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:31Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 30_NIH_Calcium Fact Sheet for Health Professionals",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0050",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f647",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:02:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "PRIA Reference 2_FDA GRAS Notices",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0770",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968853b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:18Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB A- GRAS_Mandatory_Notices- PRIA- Original to OMB (version 12-01-2025)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0768",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b9689d51",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-10-21T04:00:00Z",
+      "lastModifiedDate" : "2026-10-21T21:34:48Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "Memo to FDA DMS on GRAS proposed rule",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Memorandum",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0773",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968a0b5",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:30Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB C- GRAS_Mandatory Notices- NPRM- OMB final (version 7-31-2026)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0774",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b968a0b6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-10-21T21:36:34Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-21T04:00:00Z",
+      "title" : "TAB C- GRAS_Mandatory Notices- PRIA- OMB final (version 7-31-2026)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0887",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f1103",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-10T05:00:00Z",
+      "lastModifiedDate" : "2026-11-11T01:47:32Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-10T05:00:00Z",
+      "title" : "Request for Extension from Undersigned members of the Food & Beverage Issue Alliance (FBIA)",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Request for Extension",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0011",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea04",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:22Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 9_U.S. Congress_House Report No. 85-2284 from July 1958",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0016",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea0e",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:53Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 14_FDA_Warning Letter H2 Beverages, Inc.",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0003",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9e6",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:52:54Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 1_FDA_HHS Secretary Kennedy Directs FDA to Explore Rulemaking to Eliminate Pathway",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0013",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea0b",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:58:29Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 11_Price_Bladder Tumors in Rats Fed Cyclohexylamine or High Doses of a Mixture of Cyclamate and Saccharin",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0004",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9e7",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:52:57Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 2_FDA_MAHA Report",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0007",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9ee",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:57:09Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 5_GAO_ FDA Should Strengthen Its Oversight of Food Ingredients Determined to Be GRAS",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0009",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942e9f4",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T19:57:15Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 7_Neltner_Navigating the U.S. Food Additive Regulatory Program",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0028",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea21",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:08Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 26_IFIC_IFIC Food and Health Survey A Focus on Food and Ingredient Safety",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0029",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea22",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:00:12Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 27_IOM_DRI Dietary Reference Intakes Applications in Dietary Assessment",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0042",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942f63f",
+      "frDocNum" : null,
+      "documentType" : "Supporting & Related Material",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : null,
+      "lastModifiedDate" : "2026-08-11T20:01:24Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Reference 40_FDA_Premarket Meetings Regarding Food from Genome Edited Plants",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Background Material",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2025-N-3262-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b942ea41",
+      "frDocNum" : "2026-16296",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-09T04:59:59Z",
+      "commentStartDate" : "2026-08-11T04:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:18Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-08-11T04:00:00Z",
+      "title" : "Substances Generally Recognized as Safe",
+      "docketId" : "FDA-2025-N-3262",
+      "subtype" : "Notice of Proposed Rulemaking (NPRM)",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 69,
+        "label" : "Background Material"
+      }, {
+        "docCount" : 6,
+        "label" : "Request for Extension"
+      }, {
+        "docCount" : 1,
+        "label" : "Extension of Comment Period"
+      }, {
+        "docCount" : 1,
+        "label" : "Memorandum"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Proposed Rulemaking (NPRM)"
+      }, {
+        "docCount" : 1,
+        "label" : "Request"
+      } ],
+      "documentType" : [ {
+        "docCount" : 69,
+        "label" : "Supporting & Related Material"
+      }, {
+        "docCount" : 8,
+        "label" : "Other"
+      }, {
+        "docCount" : 2,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 1,
+        "label" : "true"
+      }, {
+        "docCount" : 78,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 79,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 1
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 79,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 7 Days",
+        "fromDate" : "2026-12-07 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 15 Days",
+        "fromDate" : "2026-11-29 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 1
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 15
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 79,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 79,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

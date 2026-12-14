@@ -1,0 +1,177 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0001",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9676a5b",
+      "frDocNum" : null,
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-10-21T03:59:59Z",
+      "commentStartDate" : "2026-10-16T04:00:00Z",
+      "lastModifiedDate" : "2026-10-21T09:00:52Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-10-16T04:00:00Z",
+      "title" : "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly (CMS-4214-P)",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0004",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b973089b",
+      "frDocNum" : null,
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-11-26T04:59:59Z",
+      "commentStartDate" : "2026-11-20T05:00:00Z",
+      "lastModifiedDate" : "2026-11-26T10:00:39Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-20T05:00:00Z",
+      "title" : "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly (CMS-4214-P2)",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0002",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b9684f85",
+      "frDocNum" : "2026-21420",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-16T04:59:59Z",
+      "commentStartDate" : "2026-10-20T04:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:20Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-10-20T04:00:00Z",
+      "title" : "Medicare Program: Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026.  CMS-4214-P",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0003",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b96fa979",
+      "frDocNum" : "2026-22807",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : null,
+      "commentStartDate" : "2026-11-09T05:00:00Z",
+      "lastModifiedDate" : "2026-12-05T23:48:55Z",
+      "openForComment" : false,
+      "withinCommentPeriod" : false,
+      "postedDate" : "2026-11-09T05:00:00Z",
+      "title" : "Medicare Program: Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026; Correction",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "CMS-2026-3533-0005",
+    "attributes" : {
+      "agencyId" : "CMS",
+      "objectId" : "09000064b974ba87",
+      "frDocNum" : "2026-23960",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-20T04:59:59Z",
+      "commentStartDate" : "2026-11-25T05:00:00Z",
+      "lastModifiedDate" : "2026-12-13T10:00:29Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-25T05:00:00Z",
+      "title" : "Medicare Program: Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All Inclusive Care for the Elderly",
+      "docketId" : "CMS-2026-3533",
+      "subtype" : null,
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ ],
+      "documentType" : [ {
+        "docCount" : 5,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 3,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 5,
+        "value" : "CMS"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 7 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-19 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 15 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2026-12-27 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 1
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 5,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 5
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 5,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 5,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

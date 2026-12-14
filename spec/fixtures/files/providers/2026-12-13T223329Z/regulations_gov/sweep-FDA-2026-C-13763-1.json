@@ -1,0 +1,113 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-C-13763-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b96f322b",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-29T04:59:59Z",
+      "commentStartDate" : "2026-11-25T05:00:00Z",
+      "lastModifiedDate" : "2026-11-26T00:13:51Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-25T05:00:00Z",
+      "title" : "Environmental Assessment - Magnesium Fluoride-Aluminum Flake",
+      "docketId" : "FDA-2026-C-13763",
+      "subtype" : "Assessment Document or Analysis",
+      "allowLateComments" : false
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2026-C-13763-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b974b9f8",
+      "frDocNum" : "2026-24009",
+      "documentType" : "Proposed Rule",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2026-12-29T04:59:59Z",
+      "commentStartDate" : "2026-11-25T05:00:00Z",
+      "lastModifiedDate" : "2026-11-25T23:48:33Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-25T05:00:00Z",
+      "title" : "VIAVI Solutions; Filing of Color Additive Petition",
+      "docketId" : "FDA-2026-C-13763",
+      "subtype" : "Notice of Proposed Rulemaking (NPRM)",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "Assessment Document or Analysis"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Proposed Rulemaking (NPRM)"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Other"
+      }, {
+        "docCount" : 1,
+        "label" : "Proposed Rule"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 30 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-01-11 23:59:58",
+        "docCount" : 2
+      }, {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 30 Days",
+        "fromDate" : "2026-11-14 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      }, {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 2,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 2,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

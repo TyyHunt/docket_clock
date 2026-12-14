@@ -1,0 +1,25 @@
+{
+  "source": "regulations_gov",
+  "mode": "sweep",
+  "request_key": "/v4/documents?filter%5BdocketId%5D=CMS-2026-3796&page%5Bsize%5D=250&page%5Bnumber%5D=1",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:33:31 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "access-control-allow-origin": "*",
+    "age": "0",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "via": "https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])",
+    "x-api-umbrella-request-id": "d2e6531jo2pgu4312li0",
+    "x-cache": "MISS",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "998",
+    "x-vcap-request-id": "cb151d05-644f-4fa3-6ef3-6820ffdc10ab",
+    "x-frame-options": "DENY"
+  },
+  "fetched_at": "2026-12-13T22:33:31Z"
+}

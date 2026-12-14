@@ -1,0 +1,103 @@
+{
+  "data" : [ {
+    "type" : "documents",
+    "id" : "FDA-2026-D-13432-0002",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b970fd58",
+      "frDocNum" : null,
+      "documentType" : "Other",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-12T04:59:59Z",
+      "commentStartDate" : "2026-11-12T05:00:00Z",
+      "lastModifiedDate" : "2026-12-02T10:00:53Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-12T05:00:00Z",
+      "title" : "Early-Phase IND Protocol Recommendations for Solid Tumors; Guidance for Industry - Draft Guidance",
+      "docketId" : "FDA-2026-D-13432",
+      "subtype" : "Guidance",
+      "allowLateComments" : true
+    }
+  }, {
+    "type" : "documents",
+    "id" : "FDA-2026-D-13432-0001",
+    "attributes" : {
+      "agencyId" : "FDA",
+      "objectId" : "09000064b970f43a",
+      "frDocNum" : "2026-22970",
+      "documentType" : "Notice",
+      "withdrawn" : false,
+      "highlightedContent" : "",
+      "commentEndDate" : "2027-01-12T04:59:59Z",
+      "commentStartDate" : "2026-11-12T05:00:00Z",
+      "lastModifiedDate" : "2026-11-12T20:07:17Z",
+      "openForComment" : true,
+      "withinCommentPeriod" : true,
+      "postedDate" : "2026-11-12T05:00:00Z",
+      "title" : "Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry; Availability",
+      "docketId" : "FDA-2026-D-13432",
+      "subtype" : "Notice of Availability",
+      "allowLateComments" : false
+    }
+  } ],
+  "meta" : {
+    "aggregations" : {
+      "subtype" : [ {
+        "docCount" : 1,
+        "label" : "Guidance"
+      }, {
+        "docCount" : 1,
+        "label" : "Notice of Availability"
+      } ],
+      "documentType" : [ {
+        "docCount" : 1,
+        "label" : "Notice"
+      }, {
+        "docCount" : 1,
+        "label" : "Other"
+      } ],
+      "withinCommentPeriod" : [ {
+        "docCount" : 2,
+        "label" : "true"
+      }, {
+        "docCount" : 0,
+        "label" : "false"
+      } ],
+      "agencyId" : [ {
+        "docCount" : 2,
+        "value" : "FDA"
+      } ],
+      "commentEndDate" : [ {
+        "label" : "Next 90 Days",
+        "fromDate" : "2026-12-13 00:00:00",
+        "toDate" : "2027-03-12 23:59:58",
+        "docCount" : 2
+      } ],
+      "openForComment" : [ {
+        "docCount" : 0,
+        "label" : "true"
+      }, {
+        "docCount" : 2,
+        "label" : "false"
+      } ],
+      "postedDate" : [ {
+        "label" : "Last 90 Days",
+        "fromDate" : "2026-09-15 00:00:00",
+        "toDate" : "2026-12-13 23:59:59",
+        "docCount" : 2
+      } ]
+    },
+    "filters" : { },
+    "hasNextPage" : false,
+    "hasPreviousPage" : false,
+    "numberOfElements" : 2,
+    "pageNumber" : 1,
+    "pageSize" : 250,
+    "totalElements" : 2,
+    "totalPages" : 1,
+    "firstPage" : true,
+    "lastPage" : true
+  }
+}

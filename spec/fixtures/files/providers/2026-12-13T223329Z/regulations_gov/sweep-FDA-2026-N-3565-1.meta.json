@@ -1,0 +1,25 @@
+{
+  "source": "regulations_gov",
+  "mode": "sweep",
+  "request_key": "/v4/documents?filter%5BdocketId%5D=FDA-2026-N-3565&page%5Bsize%5D=250&page%5Bnumber%5D=1",
+  "http_status": 200,
+  "headers": {
+    "date": "Sun, 13 Dec 2026 22:33:53 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "access-control-allow-origin": "*",
+    "age": "0",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "via": "https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])",
+    "x-api-umbrella-request-id": "d2e658ablvo7d31k57a0",
+    "x-cache": "MISS",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "944",
+    "x-vcap-request-id": "40300979-d7a0-4da4-529d-2c613fa99785",
+    "x-frame-options": "DENY"
+  },
+  "fetched_at": "2026-12-13T22:33:53Z"
+}
