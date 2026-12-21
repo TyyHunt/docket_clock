@@ -83,7 +83,7 @@ RSpec.describe "Sources page", type: :request do
     expect(rows("fetches").size).to eq(50)
     expect(rows("fetches").first).to eq([ "Fetch #{newest.id}", "Nov 28, 2026, 5:59 p.m.", "Regulations.gov", "window", "unchanged", "", "4", "0", "0", "0" ])
     expect(html).to have_link("Fetch #{newest.id}", href: "/fetches/#{newest.id}")
-    expect(html).to have_no_link("Fetch #{fetches.first.id}")
+    expect(html).to have_no_link("Fetch #{fetches.first.id}", exact: true)
   end
 
   describe "a fetch's page" do

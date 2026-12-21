@@ -49,7 +49,10 @@ RSpec.describe "Replaying captures", type: :system do
     fill_in "Email address", with: "demo@example.com"
     fill_in "Password", with: "correct horse battery staple"
     click_button "Sign in"
+    expect(page).to have_button("Sign out")
+    page.execute_script("addEventListener('turbo:load', () => window.loaded = true)")
     click_link "CMS-2026-4000"
+    page.evaluate_async_script("const done = arguments[0]; (function wait() { window.loaded ? done() : setTimeout(wait, 20) })()")
     expect(page).to have_current_path("/dockets/#{docket.id}")
     click_button "Next capture"
 
